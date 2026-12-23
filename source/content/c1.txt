@@ -1,0 +1,254 @@
+U c1-1 | Precise and formal expression | Präziser Ausdruck | I can use fixed verb and noun combinations confidently in formal contexts. | fvg
+V der Einwand, Einwände = objection
+V die Erwägung, Erwägungen = consideration
+V der Verdacht = suspicion
+V die Rücksicht = consideration / regard
+V der Anspruch, Ansprüche = claim / entitlement / demand
+V die Sorgfalt = care / diligence
+V in Anspruch nehmen = to make use of / to take up
+V zur Verfügung stellen = to provide / to make available
+V in Frage stellen = to question / to call into question
+V Kritik üben = to criticise / to criticize
+V berücksichtigen = to take into account / to consider
+V gewährleisten = to guarantee / to ensure
+V maßgeblich = decisive / significant / significantly
+V gravierend = serious / grave
+S Diese Entscheidung stößt auf heftige Kritik. = This decision is meeting with fierce criticism. / This decision has met with strong criticism.
+S Wir sollten auch andere Möglichkeiten in Betracht ziehen. = We should also consider other options. / We should take other possibilities into consideration too. / We should also take other options into consideration.
+S Er hat seine Zweifel deutlich zum Ausdruck gebracht. = He clearly expressed his doubts. / He made his doubts clear.
+S Das neue Gesetz tritt im Januar in Kraft. = The new law comes into force in January. / The new law takes effect in January.
+S Niemand möchte dafür die Verantwortung übernehmen. = Nobody wants to take responsibility for it. / No one wants to take responsibility for that.
+S Seine Argumente sind nicht von der Hand zu weisen. = His arguments cannot be dismissed. / His arguments can't be denied. / His arguments can't be dismissed out of hand.
+S Die Qualität muss jederzeit gewährleistet sein. = Quality must be guaranteed at all times. / The quality must be ensured at all times.
+S Das Thema steht erneut zur Diskussion. = The topic is up for discussion again. / The topic is once again under discussion.
+X Man kritisiert die Reform. (Kritik üben) => Man übt Kritik an der Reform. / An der Reform wird Kritik geübt. :: Kritik üben an plus dative.
+X Die Firma gibt uns einen Wagen. (zur Verfügung stellen) => Die Firma stellt uns einen Wagen zur Verfügung. :: The fixed part goes to the end, like a separable prefix.
+X Man zweifelt an dem Ergebnis. (in Frage stellen) => Man stellt das Ergebnis in Frage. / Das Ergebnis wird in Frage gestellt. :: "in Frage stellen" takes the accusative.
+D In der Projektsitzung
+A: Kommen wir zum Budget. Frau Aydin, Sie wollten dazu Stellung nehmen. = Let's move on to the budget. Ms Aydin, you wanted to comment on that.
+B: Ja. Ich möchte den Ansatz nicht grundsätzlich in Frage stellen, aber die Zahlen halten einer genaueren Prüfung nicht stand. = Yes. I don't want to question the approach in principle, but the figures don't stand up to closer scrutiny.
+A: Woran machen Sie das fest? = What do you base that on?
+B: Die Personalkosten wurden offenbar außer Acht gelassen. Damit fehlen uns rund vierzigtausend Euro. = Staff costs were evidently disregarded. That leaves us about forty thousand euros short.
+C: Moment, die sind im Anhang aufgeführt. = Just a moment, they are listed in the appendix.
+B: Dann nehme ich das zurück. Allerdings sollte man sie vorne zur Sprache bringen, sonst übersieht sie jeder. = Then I take that back. Still, they ought to be raised at the front, otherwise everyone will overlook them.
+A: Guter Punkt. Das nehmen wir ins Protokoll auf. = Good point. We'll put that in the minutes.
+Q What did Ms Aydin overlook? | The costs listed in the appendix | The date of the meeting | The minutes
+Q What is agreed? | The point goes into the minutes | The budget is rejected | The project is stopped
+R Die Kunst des Widersprechens ;; Wer in einer Besprechung widerspricht, geht ein Risiko ein. Man könnte als Störenfried gelten, die Stimmung kippt, die Sitzung zieht sich in die Länge. Also schweigen viele, und genau darin liegt das Problem: Fehlentscheidungen kommen selten zustande, weil niemand Bedenken hätte, sondern weil sie niemand zur Sprache bringt. Einige Unternehmen haben daraus Konsequenzen gezogen und benennen für wichtige Entscheidungen eigens eine Person, deren Aufgabe es ist, Einwände zu erheben. Der Vorteil liegt auf der Hand. Kritik wird zur Rolle und verliert ihren persönlichen Beigeschmack. Allerdings nutzt sich der Effekt ab, sobald alle wissen, dass der Widerspruch nur pflichtgemäß erfolgt. Auf Dauer führt an einer Kultur, in der abweichende Meinungen ernst genommen werden, wohl kein Weg vorbei.
+P Why do bad decisions often come about, according to the text? | Concerns are not voiced | Nobody has doubts | Meetings are too short
+P What is the advantage of an appointed critic? | Criticism becomes less personal | Decisions are made faster | There are fewer objections
+P What limits the method's success? | It loses its effect once it is routine | It costs too much | It creates more conflict
+W Write a balanced statement of 8 to 10 sentences on this question: should companies introduce a four-day week? Weigh up both sides. :: vier,arbeitszeit,woche ; zwar,einerseits,dafür ; allerdings,andererseits,jedoch,dagegen,dennoch ; betracht,frage,rolle,verfügung,anspruch,kritik,ausdruck ; daher,folglich,insgesamt,schluss,somit,letztlich :: Die Vier-Tage-Woche stößt sowohl auf Zustimmung als auch auf Kritik. Zwar steigt häufig die Zufriedenheit, allerdings kommt das Modell nicht für jede Branche in Frage. In der Pflege etwa muss die Versorgung jederzeit gewährleistet sein. Andererseits sollte man die Gesundheit der Beschäftigten nicht außer Acht lassen. Letztlich spielt die Umsetzung eine entscheidende Rolle.
+T fvg | Fixed noun and verb combinations | style
+what: In formal German, a noun plus a light verb often replaces a simple verb: "eine Entscheidung treffen" for "entscheiden". These are called Funktionsverbgefüge.
+when: In reports, law, meetings and academic writing. They often add a nuance, such as the start of a process (in Gang setzen) or a passive meaning (zur Anwendung kommen).
+how: Learn them as fixed units, with the preposition and article (or no article) included. The verb takes second place and the noun part goes to the end.
+table: Expression|Simple meaning // eine Entscheidung treffen|entscheiden // in Betracht ziehen|erwägen // zum Ausdruck bringen|ausdrücken // in Kraft treten|gültig werden // zur Verfügung stehen|verfügbar sein // Kritik üben an|kritisieren // außer Acht lassen|ignorieren // eine Rolle spielen|wichtig sein
+ex: Wir müssen eine Entscheidung treffen. = We have to make a decision.
+ex: Das kommt nicht in Frage. = That's out of the question.
+ex: Sie nahm zu den Vorwürfen Stellung. = She commented on the accusations.
+mis: Wir müssen eine Entscheidung machen. => Wir müssen eine Entscheidung treffen. :: The fixed verb is "treffen" (or "fällen"), not "machen".
+mis: Das Gesetz kommt in Kraft. => Das Gesetz tritt in Kraft. :: The fixed verb is "treten".
+mis: Er übt Kritik auf die Regierung. => Er übt Kritik an der Regierung. :: The fixed preposition is "an" plus dative.
+exc: Don't overdo it. If a simple verb says the same thing, the simple verb is usually better style.
+G Wir müssen bald eine Entscheidung {treffen|machen|tun}. :: The fixed verb is "treffen".
+G Das Gesetz {tritt|kommt|geht} am Montag in Kraft. :: in Kraft treten.
+G Das kommt überhaupt nicht in {Frage|Rede|Antwort}! :: "out of the question".
+G Er hat seinen Dank zum {Ausdruck|Wort|Gefühl} gebracht. :: zum Ausdruck bringen.
+G Geld {spielt|macht|hat} dabei keine Rolle. :: eine Rolle spielen.
+G Man sollte die Kosten nicht außer {Acht|Sicht|Blick} lassen. :: außer Acht lassen: to disregard.
+G Die Opposition übt Kritik {an|auf|über} dem Plan. :: Kritik üben an plus dative.
+G Wir {stellen|geben|setzen} Ihnen die Räume zur Verfügung. :: zur Verfügung stellen.
+G Sie wollte zu dem Vorwurf keine Stellung {nehmen|geben|machen}. :: Stellung nehmen zu.
+G Wir ziehen einen Umzug in {Betracht|Achtung|Sicht}. :: in Betracht ziehen.
+
+U c1-2 | Certainty, doubt and distance | Gewissheit und Zweifel | I can show subtly how certain I am and whether I believe a claim. | subjective
+V die Vermutung, Vermutungen = assumption / guess / suspicion
+V der Zweifel, Zweifel = doubt
+V die Gewissheit, Gewissheiten = certainty
+V das Indiz, Indizien = piece of evidence / indication
+V der Irrtum, Irrtümer = error / mistake
+V der Anschein = appearance / impression
+V vermuten = to suspect / to presume
+V unterstellen = to imply / to accuse / to insinuate
+V zugeben = to admit
+V vortäuschen = to feign / to fake
+V offenkundig = obvious / obviously
+V zweifellos = undoubtedly / without doubt
+V mutmaßlich = suspected / alleged
+V womöglich = possibly
+S Er muss den Schlüssel vergessen haben. = He must have forgotten the key. / He must have forgotten his key. :: müssen plus participle plus haben: you are almost certain, based on evidence.
+S Sie will nichts davon gewusst haben. = She claims to have known nothing about it. / She claims she knew nothing about it. :: "wollen" plus past infinitive: she says so herself, and you have your doubts.
+S Er soll sehr reich sein. = He is said to be very rich. / Supposedly he is very rich. / They say he is very rich. :: "sollen" passes on what others say.
+S Das dürfte ein Irrtum sein. = That is probably a mistake. / That's probably an error. / That is likely to be a mistake.
+S Es könnte an der Verbindung liegen. = It could be due to the connection. / It might be because of the connection. / It could be the connection.
+S Der Zug kann noch nicht abgefahren sein. = The train can't have left yet. / The train cannot have departed yet.
+S Daran besteht nicht der geringste Zweifel. = There is not the slightest doubt about it. / There isn't the slightest doubt about that.
+S Sie mag recht haben, aber ich bin anderer Meinung. = She may be right, but I disagree. / She may be right, but I have a different opinion. / She may well be right, but I'm of a different opinion.
+X Ich bin sicher, dass er krank ist. (müssen) => Er muss krank sein. :: "muss" for a confident conclusion.
+X Man sagt, dass sie in Rom lebt. (sollen) => Sie soll in Rom leben. :: "soll" reports hearsay.
+X Er behauptet, er habe den Dieb gesehen. (wollen) => Er will den Dieb gesehen haben. :: "will" plus past infinitive reports his own claim with some distance.
+D Der verschwundene Laptop
+A: Der Laptop muss gestern Abend noch hier gewesen sein. Ich habe ihn selbst angeschlossen. = The laptop must still have been here last night. I plugged it in myself.
+B: Dann kann ihn nur jemand mit einem Schlüssel genommen haben. = Then only someone with a key can have taken it.
+A: Herr Pohl will um sieben gegangen sein. = Mr Pohl claims to have left at seven.
+B: Du glaubst ihm nicht? = You don't believe him?
+A: Die Reinigungskraft soll ihn gegen neun im Flur gesehen haben. = The cleaner is said to have seen him in the corridor at around nine.
+B: Das mag sein, aber das beweist noch nichts. Er könnte etwas vergessen haben. = That may be, but it doesn't prove anything. He might have forgotten something.
+A: Moment mal. Da kommt die Chefin, und rate mal, was sie unter dem Arm hat. = Hang on. Here comes the boss, and guess what she's got under her arm.
+Q What does A think of Mr Pohl's statement? | A doubts it | A believes it | A hasn't heard it
+Q What is the likely explanation? | The boss had the laptop | Mr Pohl stole it | The cleaner moved it
+R Das Gedächtnis als Erzähler ;; Zwei Geschwister erinnern sich an denselben Weihnachtsabend. Der Baum soll gebrannt haben, sagt die Schwester. Der Bruder will davon nichts mitbekommen haben, dabei hätte er direkt daneben gesessen. Wer von beiden irrt? Womöglich beide. Das Gedächtnis ist kein Archiv, aus dem man unveränderte Dokumente holt. Bei jedem Abruf wird die Erinnerung neu zusammengesetzt, und dabei mag sich manches einschleichen, was man später gehört oder auf Fotos gesehen hat. Besonders tückisch ist, dass sich falsche Erinnerungen genauso echt anfühlen wie richtige. Gewissheit ist folglich kein verlässliches Indiz für Wahrheit. Für Gerichte ist das ein gravierendes Problem, für Familien vielleicht eher ein Segen: So bleibt an jedem Weihnachtsabend etwas zu diskutieren.
+P What does the text say about memories? | They are rebuilt each time | They are stored unchanged | They are always false
+P What is the brother's attitude? | He says he noticed nothing | He confirms the fire | He blames his sister
+P What tone does the ending have? | Gently ironic | Angry | Alarmed
+W Describe a mysterious event or an unsolved question in 8 to 10 sentences. Show different degrees of certainty. :: muss,müsste,dürfte,könnte,kann ; soll,sollen,will ; haben,sein ; vermutlich,womöglich,offenbar,wahrscheinlich,angeblich,zweifellos ; zweifel,vermutung,indiz,gewissheit,sicher,irrtum :: Seit Wochen verschwinden in unserem Haus Pakete. Der Dieb muss einen Schlüssel haben. Eine Nachbarin will nachts Schritte gehört haben. Es soll sogar ein Foto geben. Das dürfte aber ein Gerücht sein. Womöglich ist alles nur ein Irrtum des Paketdienstes.
+T subjective | Modal verbs for guessing and reporting | modal verbs
+what: Modal verbs have a second life: they show how likely something is, or whose claim it is. "Er muss krank sein" can mean "I'm sure he is ill".
+when: For conclusions (müssen, dürfte, könnte), hearsay (sollen) and claims people make about themselves (wollen).
+how: For the present, use modal plus infinitive. For the past, use the modal in the present plus a past infinitive: participle + haben or sein. "Er muss gegangen sein."
+table: Modal|How sure? // muss|almost certain // müsste|very likely // dürfte|probable // könnte / kann|possible // mag|conceded: that may be // kann nicht|ruled out // soll|others say so // will|the person claims it
+ex: Er dürfte schon zu Hause sein. = He's probably home by now.
+ex: Sie soll drei Sprachen sprechen. = She is said to speak three languages.
+ex: Er will Arzt sein. = He claims to be a doctor.
+mis: Er soll krank gewesen haben. => Er soll krank gewesen sein. :: "sein" forms its past with "sein".
+mis: Sie muss den Bus verpasst sein. => Sie muss den Bus verpasst haben. :: "verpassen" forms its past with "haben".
+mis: Sie will Ärztin zu sein. => Sie will Ärztin sein. :: No "zu" after a modal verb.
+exc: Only context separates the two meanings: "Er will Arzt sein" could also mean that he wants to be a doctor.
+G Das Licht brennt. Sie {muss|will|darf} zu Hause sein. :: A confident conclusion from evidence.
+G Er {soll|will|darf} sehr krank sein, habe ich gehört. :: Hearsay: soll.
+G Sie {will|soll|darf} mich nicht gesehen haben, sagt sie. Das glaube ich nicht. :: Her own claim: will.
+G Das {dürfte|darf|durfte} ungefähr stimmen. :: "is probably about right".
+G Er muss nach Hause gegangen {sein|haben|werden}. :: "gehen" takes "sein".
+G Sie {kann|soll|will} es nicht gewesen sein, denn sie war nachweislich im Urlaub. :: Ruled out by a fact: kann nicht.
+G Das {mag|will|darf} sein, aber es ändert nichts. :: A concession: "that may be".
+G Der Täter soll einen Hut getragen {haben|sein|werden}. :: "tragen" takes "haben".
+G Es {könnte|konnte|kannte} später regnen. :: A possibility: könnte.
+G Er will den Film schon gesehen {haben|sein|hat}. :: Past infinitive with haben.
+
+U c1-3 | Shaping sentences | Satzbau mit Stil | I can vary sentence structure for emphasis and flow. | syntax
+V die Betonung, Betonungen = emphasis / stress
+V der Leser, Leser = reader
+V die Wirkung, Wirkungen = effect
+V der Umstand, Umstände = circumstance
+V die Aufmerksamkeit = attention
+V der Absatz, Absätze = paragraph / sales / heel
+V hervorheben = to emphasise / to highlight
+V verdeutlichen = to illustrate / to make clear
+V weglassen = to leave out / to omit
+V abschweifen = to digress
+V ausgerechnet = of all things / of all people
+V geschweige denn = let alone / never mind
+V lediglich = merely / only
+V durchaus = quite / definitely / by all means
+S Ausgerechnet heute ist der Aufzug kaputt. = Today of all days the lift is broken. / Today of all days the elevator is out of order.
+S Schwierig ist nicht der Anfang, sondern das Durchhalten. = The difficult thing is not starting but persevering. / It's not the beginning that is difficult but keeping going. :: Moving the adjective to first place gives it the emphasis.
+S Er kann kaum gehen, geschweige denn laufen. = He can hardly walk, let alone run. / He can barely walk, never mind run.
+S Hätte ich mehr Zeit, schriebe ich einen kürzeren Brief. = If I had more time, I would write a shorter letter. :: Leaving out "wenn" moves the verb to first place.
+S Was mich stört, ist der Ton. = What bothers me is the tone. / What disturbs me is the tone.
+S Verstanden habe ich das nie. = I never understood that. / I have never understood that. :: The participle can take first place for emphasis.
+S Wir gehen los, es sei denn, du hast eine bessere Idee. = We're setting off, unless you have a better idea. / We are leaving, unless you have a better idea.
+S So einfach die Frage klingt, so schwer ist sie zu beantworten. = As simple as the question sounds, it is just as hard to answer. / Simple as the question sounds, it is hard to answer.
+X Wenn du Fragen hast, melde dich. (without wenn) => Solltest du Fragen haben, melde dich. / Hast du Fragen, melde dich. / Solltest du Fragen haben, melde dich bitte. :: The verb moves to first place and replaces "wenn".
+X Der Ton stört mich. (Was ..., ist ...) => Was mich stört, ist der Ton. :: A cleft sentence puts the focus at the end.
+X Ich habe das nie behauptet. (participle first) => Behauptet habe ich das nie. :: The participle in first place, the helper verb second.
+D Beim Lektorat
+A: Ihr Text ist gut, aber jeder Satz fängt mit dem Subjekt an. Das ermüdet. = Your text is good, but every sentence starts with the subject. That's tiring.
+B: Ich dachte, so bleibt es übersichtlich. = I thought it would stay clear that way.
+A: Übersichtlich ist es durchaus. Nur Spannung kommt keine auf. = Clear it certainly is. But it doesn't build any tension.
+B: Was schlagen Sie vor? = What do you suggest?
+A: Stellen Sie nach vorn, worauf es Ihnen ankommt. Nicht „Der Regen begann in diesem Moment“, sondern „In diesem Moment begann der Regen“. = Put what matters to you at the front. Not "The rain began at that moment", but "At that moment the rain began".
+B: Und die langen Sätze? = And the long sentences?
+A: Die dürfen bleiben, solange danach ein kurzer folgt. Zum Luftholen. = They can stay, as long as a short one follows. For catching your breath.
+Q What does the editor criticise? | All sentences begin in the same way | The text is unclear | The sentences are too short
+Q What should follow a long sentence? | A short one | A question | A new paragraph
+R Lob des Nebensatzes ;; Über die deutsche Sprache wird gern gespottet, weil sie das Wichtigste bis zum Schluss aufspart. Man müsse, heißt es, das Verb abwarten, ehe man wisse, ob jemand geliebt, verlassen oder lediglich angerufen worden sei. Mag sein. Doch gerade darin liegt ein Reiz, den andere Sprachen entbehren. Wer Deutsch zuhört, darf nicht zu früh abschalten. Er muss den Satz im Kopf offen halten wie eine Tür, durch die noch jemand kommen könnte. Unterbrechen lässt sich so jemand nur schwer, denn womit wollte man ihm ins Wort fallen, solange man nicht weiß, worauf er hinauswill? Es ist, so gesehen, eine höfliche Grammatik. Dass Talkshows trotzdem laut sind, widerlegt das nicht. Dort wird eben nicht zugehört.
+P What is the author's attitude to the verb at the end? | It has its own charm | It is a serious flaw | It should be abolished
+P Why is German a "polite grammar", in this view? | It makes interrupting difficult | It has many polite forms | Its sentences are short
+P What does the last sentence imply about talk shows? | People there don't listen | People there speak too slowly | They use bad grammar
+W Write a short column of 8 to 10 sentences about something that annoys or delights you in daily life. Vary your sentence openings. :: ausgerechnet,durchaus,lediglich,geschweige,eben ; was,ist ; hätte,wäre,sollte,sei ; dass,wer,ob ; nicht,sondern :: Ausgerechnet montags streikt meine Kaffeemaschine. Was mich daran stört, ist nicht der fehlende Kaffee, sondern ihr Zeitpunkt. Hätte sie samstags Launen, wäre ich nachsichtig. Reparieren lässt sie sich nicht. Dass ich sie trotzdem behalte, ist wohl Liebe.
+T syntax | Emphasis: what goes first and what goes last | word order
+what: German word order is flexible around the fixed verb positions. Whatever you put first sets the topic. Whatever stands late carries the news.
+when: To link sentences smoothly, to stress something, or to create tension.
+how: Almost anything can take first place: an object, an adjective, a participle, a whole clause. You can drop "wenn" by starting with the verb. In the middle, known information comes before new. Long comparisons can move behind the final verb.
+table: Effect|Example // neutral|Ich habe das nie gesagt. // object first|Das habe ich nie gesagt. // participle first|Gesagt habe ich das nie. // cleft|Was ich nie gesagt habe, ist das. // no wenn|Hätte ich das gesagt, wüsste ich es. // after the verb|Er hat mehr gesagt als nötig.
+ex: Schön ist das nicht. = It's certainly not pretty.
+ex: Sollte es regnen, fällt das Fest aus. = Should it rain, the party is cancelled.
+ex: Den Wein bringt Paul mit. = Paul is bringing the wine.
+mis: Hätte ich Zeit, ich käme. => Hätte ich Zeit, käme ich. :: Even without "wenn", the first clause counts as position one, so the main verb follows.
+mis: Nie ich habe das gesagt. => Nie habe ich das gesagt. :: Only one element may stand in front of the verb.
+mis: Er kann nicht kochen, geschweige dann backen. => Er kann nicht kochen, geschweige denn backen. :: The fixed expression is "geschweige denn".
+exc: "es" as an object can't take first place: say "Das weiß ich nicht", not "Es weiß ich nicht".
+G {Sollte|Wenn|Falls} es regnen, bleiben wir hier. :: The verb comes first and replaces "wenn".
+G Hätte ich Geld, {würde ich|ich würde|ich hätte} reisen. :: The main verb follows the first clause directly.
+G Er spricht kaum Englisch, geschweige {denn|dann|als} Chinesisch. :: geschweige denn.
+G Gelesen {habe ich|ich habe|bin ich} das Buch nie. :: Participle first, helper second.
+G {Was|Das|Dass} mich wundert, ist sein Schweigen. :: A cleft sentence with "was".
+G {Ausgerechnet|Geschweige|Andernfalls} mein Chef saß neben mir im Kino! :: "my boss, of all people".
+G {Dass|Das|Was} er lügt, weiß jeder. :: A dass clause in first place.
+G Ich komme, es sei {denn|dann|dass}, ich werde krank. :: Fixed: es sei denn.
+G {Wer|Wen|Was} zu spät kommt, muss warten. :: "whoever": wer.
+G So klein der Raum {ist|sein|sind}, so gemütlich ist er. :: The so clause ends with its verb.
+
+U c1-4 | Making a case | Argumentieren | I can build an argument, concede a point and draw a conclusion. | argument
+V die These, Thesen = thesis / proposition
+V der Beleg, Belege = evidence / proof / receipt
+V der Widerspruch, Widersprüche = contradiction / objection
+V die Schlussfolgerung, Schlussfolgerungen = conclusion
+V der Maßstab, Maßstäbe = standard / scale / yardstick
+V die Tragweite = significance / implications
+V einräumen = to concede / to admit
+V widerlegen = to refute / to disprove
+V abwägen = to weigh up
+V voraussetzen = to presuppose / to require
+V schlüssig = conclusive / coherent
+V fragwürdig = questionable / dubious
+V ungeachtet = regardless of / notwithstanding
+V insofern = in this respect / to that extent
+S Zwar klingt die These plausibel, sie lässt sich jedoch nicht belegen. = The thesis sounds plausible, but it cannot be proven. / Although the thesis sounds plausible, it can't be substantiated.
+S Daraus folgt keineswegs, dass alle unrecht haben. = It by no means follows that everyone is wrong. / It does not follow from this that everyone is wrong.
+S Ungeachtet aller Kritik wurde das Projekt fortgesetzt. = Despite all criticism the project was continued. / Regardless of all the criticism, the project was continued.
+S Dem ist entgegenzuhalten, dass die Kosten steigen. = Against this it must be said that costs are rising. / The counterargument is that costs are rising. :: A formal way to introduce a counterargument.
+S Das setzt voraus, dass alle mitmachen. = That presupposes that everyone takes part. / That requires everyone to take part. / This assumes that everyone joins in.
+S Wie dem auch sei, wir müssen handeln. = Be that as it may, we have to act. / Be that as it may, we must act.
+S Die Folgen sind insofern gravierend, als sie alle betreffen. = The consequences are serious in that they affect everyone. / The consequences are serious insofar as they affect everyone.
+S Er räumte ein, einen Fehler gemacht zu haben. = He admitted having made a mistake. / He conceded that he had made a mistake. / He admitted that he had made a mistake.
+X Es gibt Zweifel. Man hält an dem Plan fest. (ungeachtet) => Ungeachtet der Zweifel hält man an dem Plan fest. / Ungeachtet aller Zweifel hält man an dem Plan fest. :: "ungeachtet" takes the genitive.
+X Er hat gelogen. Er gibt es zu. (zu + past infinitive) => Er gibt zu, gelogen zu haben. :: The past infinitive with "zu": gelogen zu haben.
+X Das Argument ist interessant. Es überzeugt mich nicht. (so ... auch) => So interessant das Argument auch ist, es überzeugt mich nicht. :: "so ... auch" means "however". The main clause keeps normal order.
+D Podiumsdiskussion
+A: Kostenloser Nahverkehr klingt verlockend. Aber wer soll das bezahlen? = Free public transport sounds tempting. But who is supposed to pay for it?
+B: Diese Frage wird bei Autobahnen erstaunlich selten gestellt. = That question is asked remarkably rarely when it comes to motorways.
+A: Zugegeben. Dennoch bleibt die Lücke im Haushalt. = Granted. Nevertheless, the gap in the budget remains.
+B: Ich bestreite gar nicht, dass es teuer wird. Ich behaupte lediglich, dass uns der Stau noch teurer kommt. = I'm not disputing that it will be expensive. I'm merely claiming that traffic jams cost us even more.
+A: Dafür müssten die Leute aber tatsächlich umsteigen. In einigen Versuchen fuhren vor allem diejenigen mehr Bus, die vorher zu Fuß gegangen waren. = But for that, people would actually have to switch. In some trials, it was mainly those who used to walk who took the bus more.
+B: Insofern haben Sie recht: Der Preis allein genügt nicht. Ohne dichteren Takt bleibt es ein Geschenk an die Fußgänger. = To that extent you're right: price alone isn't enough. Without more frequent services it remains a gift to pedestrians.
+Q What does B concede? | Price alone is not enough | Motorways are free | Traffic jams are harmless
+Q Which finding does A mention? | Former pedestrians used the bus more | Drivers switched to the bus | Buses were empty
+R Brauchen wir das Mittelmaß? ;; Kaum ein Wort hat einen schlechteren Ruf als „mittelmäßig“. Dabei setzt jede Spitze eine Mitte voraus, von der sie sich abhebt. Zwar lässt sich schwerlich bestreiten, dass Spitzenleistungen eine Gesellschaft voranbringen. Daraus folgt jedoch keineswegs, dass jeder nach ihnen streben müsse. Wer ein Instrument nur leidlich spielt, hat davon womöglich mehr als der Profi, den vor jedem Konzert die Angst packt. Man könnte einwenden, eine solche Haltung führe geradewegs in die Bequemlichkeit. Dem ist entgegenzuhalten, dass die meisten Menschen gar nicht erst anfangen, sobald nur noch das Beste zählt. Insofern ist das Mittelmaß nicht der Feind der Leistung, sondern ihre Voraussetzung. Es ist der Boden, auf dem man üben darf, ohne gleich beurteilt zu werden.
+P What is the author's main argument? | Mediocrity makes it possible to begin at all | Top performance is harmful | Everyone should strive for the best
+P Which objection does the author anticipate? | The attitude leads to complacency | Music is unimportant | Professionals earn too much
+P What does "Boden" stand for in the last sentence? | A safe space for practice | A low point | A stage
+W Take a position on this statement in 9 to 11 sentences: "Everyone should do a year of community service." Include a counterargument and a conclusion. :: these,meinung,behauptung,standpunkt,position,forderung ; zwar,zugegeben,gewiss,sicherlich ; jedoch,dennoch,entgegenzuhalten,allerdings ; beispiel,etwa,beispielsweise ; folglich,daher,insofern,somit,schluss,insgesamt :: Die Forderung nach einem Pflichtjahr ist umstritten. Zwar lernen junge Menschen dabei viel, etwa in der Pflege. Dem ist jedoch entgegenzuhalten, dass Zwang selten motiviert. Insofern halte ich ein gut bezahltes freiwilliges Jahr für sinnvoller. Es setzt allerdings voraus, dass es genug Plätze gibt. Insgesamt überwiegen für mich die Vorteile der Freiwilligkeit.
+T argument | The language of argument: conceding and concluding | connectors
+what: Good arguments need signposts. German has precise linking words for conceding a point, contradicting it and drawing conclusions, and each one has its own word order.
+when: In essays, discussions, comments and presentations.
+how: Adverbs such as dennoch, folglich and insofern take first place and the verb follows. Conjunctions such as wenngleich, sofern and zumal send the verb to the end.
+table: Function|Adverb (verb 2nd)|Conjunction (verb last) // conceding|dennoch, gleichwohl|obgleich, wenngleich // giving reasons|nämlich (never first)|zumal, da // concluding|folglich, demnach, somit|sodass // conditions|andernfalls, sonst|sofern, falls // limiting|allerdings, freilich|insofern ... als
+ex: Er war krank, dennoch kam er. = He was ill, yet he came.
+ex: Ich bleibe, zumal es regnet. = I'm staying, especially as it's raining.
+ex: Sofern nichts dazwischenkommt, bin ich da. = Provided nothing comes up, I'll be there.
+mis: Dennoch er kam. => Dennoch kam er. :: "dennoch" is an adverb in first place, so the verb follows.
+mis: Nämlich war er krank. => Er war nämlich krank. :: "nämlich" never stands first. It goes after the verb.
+mis: Ich helfe dir, sofern habe ich Zeit. => Ich helfe dir, sofern ich Zeit habe. :: "sofern" is a conjunction, so the verb goes to the end.
+exc: "sondern" only follows a negative statement. Without "nicht" or "kein", use "aber" or "jedoch".
+G Es regnete, {dennoch|obwohl|wenngleich} gingen wir spazieren. :: The verb follows directly, so it is an adverb.
+G {Wenngleich|Dennoch|Jedoch} er müde war, arbeitete er weiter. :: The verb is at the end, so it is a conjunction.
+G Er kommt nicht. Er ist {nämlich|denn|zumal} krank. :: "nämlich" gives a reason after the verb.
+G Ich komme mit, {sofern|sonst|andernfalls} ich Zeit habe. :: A condition with the verb at the end.
+G Beeil dich, {sonst|sofern|falls} verpassen wir den Zug. :: The consequence, with the verb second.
+G Sie bleibt hier, {zumal|daher|folglich} sie krank ist. :: An extra reason, with the verb at the end.
+G Die Daten fehlen. {Folglich|Zumal|Sofern} lässt sich nichts beweisen. :: A conclusion, with the verb second.
+G So klug er auch {ist|sind|sein}, hier irrt er. :: The clause ends with its conjugated verb.
+G Das ist nicht falsch, {sondern|denn|oder} unvollständig. :: After "nicht", a correction takes "sondern".
+G {Ungeachtet|Obwohl|Trotzdem} der Kosten wurde gebaut. :: A genitive noun follows, so it is a preposition.

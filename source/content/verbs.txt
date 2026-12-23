@@ -1,0 +1,78 @@
+sein|ist|war|gewesen|s|to be
+haben|hat|hatte|gehabt|h|to have
+werden|wird|wurde|geworden|s|to become
+können|kann|konnte|gekonnt|h|can, to be able to
+müssen|muss|musste|gemusst|h|must, to have to
+dürfen|darf|durfte|gedurft|h|may, to be allowed to
+wollen|will|wollte|gewollt|h|to want
+sollen|soll|sollte|gesollt|h|should, to be supposed to
+mögen|mag|mochte|gemocht|h|to like
+wissen|weiß|wusste|gewusst|h|to know (a fact)
+kennen|kennt|kannte|gekannt|h|to know (a person or place)
+gehen|geht|ging|gegangen|s|to go
+kommen|kommt|kam|gekommen|s|to come
+fahren|fährt|fuhr|gefahren|s|to go by vehicle, to drive
+laufen|läuft|lief|gelaufen|s|to run, to walk
+fliegen|fliegt|flog|geflogen|s|to fly
+bleiben|bleibt|blieb|geblieben|s|to stay
+fallen|fällt|fiel|gefallen|s|to fall
+steigen|steigt|stieg|gestiegen|s|to climb, to rise
+sterben|stirbt|starb|gestorben|s|to die
+schwimmen|schwimmt|schwamm|geschwommen|s|to swim
+reisen|reist|reiste|gereist|s|to travel
+wandern|wandert|wanderte|gewandert|s|to hike
+essen|isst|aß|gegessen|h|to eat
+trinken|trinkt|trank|getrunken|h|to drink
+sehen|sieht|sah|gesehen|h|to see
+lesen|liest|las|gelesen|h|to read
+schreiben|schreibt|schrieb|geschrieben|h|to write
+sprechen|spricht|sprach|gesprochen|h|to speak
+nehmen|nimmt|nahm|genommen|h|to take
+geben|gibt|gab|gegeben|h|to give
+helfen|hilft|half|geholfen|h|to help
+treffen|trifft|traf|getroffen|h|to meet
+vergessen|vergisst|vergaß|vergessen|h|to forget
+finden|findet|fand|gefunden|h|to find
+denken|denkt|dachte|gedacht|h|to think
+bringen|bringt|brachte|gebracht|h|to bring
+schlafen|schläft|schlief|geschlafen|h|to sleep
+lassen|lässt|ließ|gelassen|h|to let, to leave
+halten|hält|hielt|gehalten|h|to hold, to stop
+stehen|steht|stand|gestanden|h|to stand
+sitzen|sitzt|saß|gesessen|h|to sit
+liegen|liegt|lag|gelegen|h|to lie, to be located
+heißen|heißt|hieß|geheißen|h|to be called
+verstehen|versteht|verstand|verstanden|h|to understand
+beginnen|beginnt|begann|begonnen|h|to begin
+gewinnen|gewinnt|gewann|gewonnen|h|to win
+verlieren|verliert|verlor|verloren|h|to lose
+waschen|wäscht|wusch|gewaschen|h|to wash
+tragen|trägt|trug|getragen|h|to wear, to carry
+singen|singt|sang|gesungen|h|to sing
+schließen|schließt|schloss|geschlossen|h|to close
+bieten|bietet|bot|geboten|h|to offer
+bitten|bittet|bat|gebeten|h|to ask for, to request
+rufen|ruft|rief|gerufen|h|to call
+werfen|wirft|warf|geworfen|h|to throw
+schneiden|schneidet|schnitt|geschnitten|h|to cut
+entscheiden|entscheidet|entschied|entschieden|h|to decide
+tun|tut|tat|getan|h|to do
+ziehen|zieht|zog|gezogen|h|to pull
+machen|macht|machte|gemacht|h|to do, to make
+sagen|sagt|sagte|gesagt|h|to say
+fragen|fragt|fragte|gefragt|h|to ask
+arbeiten|arbeitet|arbeitete|gearbeitet|h|to work
+kaufen|kauft|kaufte|gekauft|h|to buy
+spielen|spielt|spielte|gespielt|h|to play
+wohnen|wohnt|wohnte|gewohnt|h|to live
+lernen|lernt|lernte|gelernt|h|to learn
+hören|hört|hörte|gehört|h|to hear
+warten|wartet|wartete|gewartet|h|to wait
+lieben|liebt|liebte|geliebt|h|to love
+kochen|kocht|kochte|gekocht|h|to cook
+brauchen|braucht|brauchte|gebraucht|h|to need
+suchen|sucht|suchte|gesucht|h|to look for
+besuchen|besucht|besuchte|besucht|h|to visit
+bezahlen|bezahlt|bezahlte|bezahlt|h|to pay
+erzählen|erzählt|erzählte|erzählt|h|to tell
+glauben|glaubt|glaubte|geglaubt|h|to believe

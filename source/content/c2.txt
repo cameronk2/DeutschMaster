@@ -1,0 +1,193 @@
+U c2-1 | Between the lines | Zwischen den Zeilen | I can hear and use the small words that carry attitude. | particles
+V die Andeutung, Andeutungen = hint / allusion
+V der Unterton, Untertöne = undertone
+V die Anspielung, Anspielungen = allusion
+V das Augenzwinkern = wink / tongue-in-cheek tone
+V der Seitenhieb, Seitenhiebe = sideswipe / dig
+V die Zurückhaltung = restraint / reserve
+V beschwichtigen = to appease / to placate
+V sticheln = to make snide remarks / to needle
+V durchblicken lassen = to hint / to let on
+V unverhohlen = undisguised / blatant / openly
+V beiläufig = casual / casually / in passing
+V süffisant = smug / smugly
+V etwas durch die Blume sagen = to say something in a roundabout way / to hint politely
+V kein Blatt vor den Mund nehmen = to speak bluntly / not to mince words
+S Das ist ja eine Überraschung! = Well, that is a surprise! / What a surprise! / Now that's a surprise! :: "ja" shows surprise about something both can see.
+S Du weißt doch, dass ich keinen Kaffee trinke. = But you know I don't drink coffee. / You do know that I don't drink coffee. / You know perfectly well that I don't drink coffee. :: "doch" appeals to shared knowledge, with a hint of reproach.
+S Komm doch mal vorbei! = Why don't you drop by some time! / Do come round some time! / Come by sometime!
+S Es ist halt so. = That's just the way it is. / It is what it is. / That's just how it is. :: "halt" and "eben" show resignation.
+S Was machst du denn hier? = What are you doing here? / What on earth are you doing here?
+S Er hat mir das durch die Blume gesagt. = He told me that in a roundabout way. / He hinted at it politely. / He told me indirectly.
+S Das kannst du ruhig sagen. = You can go ahead and say that. / Feel free to say that. / You can say that, no problem.
+S Sie werden schon wissen, was Sie tun. = I'm sure you know what you're doing. / You surely know what you are doing. :: "schon" sounds reassuring here, but it can also be sceptical.
+X Komm her! (friendlier, with two particles) => Komm doch mal her! :: "doch mal" turns a command into a friendly invitation.
+X Warum lachst du? (interested tone) => Warum lachst du denn? :: "denn" makes a question sound interested instead of abrupt.
+X Ich kann es nicht ändern. (resigned) => Ich kann es eben nicht ändern. / Ich kann es halt nicht ändern. :: "eben" or "halt" accepts the situation.
+D Das Kompliment
+A: Na, du hast dir ja richtig Mühe gegeben mit dem Essen. = Well, you really made an effort with the food.
+B: Ist das jetzt ein Lob oder eine Beschwerde? = Is that praise or a complaint?
+A: Ein Lob natürlich! Die Suppe ist halt so richtig kräftig. = Praise, of course! The soup is just, well, really robust.
+B: Du kannst ruhig sagen, dass sie versalzen ist. = You can go ahead and say it's too salty.
+A: Das hast jetzt du gesagt. = You said that, not me.
+B: Dein Glas ist doch schon zum dritten Mal leer. = Your glass is already empty for the third time, isn't it.
+A: Ich habe eben Durst. Bei der Hitze! = I'm just thirsty. In this heat!
+B: Es hat elf Grad, Bernd. = It's eleven degrees, Bernd.
+Q What does Bernd really think of the soup? | It is too salty | It is excellent | It is too cold
+Q How does B expose the excuse? | By mentioning the temperature | By tasting the soup | By refilling the glass
+R Arbeitszeugnis ;; In deutschen Arbeitszeugnissen darf nichts Negatives stehen, jedenfalls nicht offen. Das hat zu einer eigentümlichen Kunstform geführt. „Er hat sich stets bemüht“ klingt freundlich und bedeutet, dass nichts dabei herauskam. „Ihre gesellige Art trug zur Verbesserung des Betriebsklimas bei“ lässt den Kenner an Sektflaschen denken. Fehlt der Satz, man bedaure das Ausscheiden, so bedauert man es eben nicht. Auch was nicht erwähnt wird, spricht: Lobt ein Zeugnis bei einer Buchhalterin ausschließlich die Pünktlichkeit, so darf man sich über die Bücher seine Gedanken machen. Mittlerweile lassen sich Bewerber ihre Zeugnisse von Fachleuten übersetzen, aus dem Deutschen ins Deutsche. Die Personalchefs wiederum rechnen damit. Und so loben sich alle gegenseitig in Grund und Boden.
+P What does "Er hat sich stets bemüht" really mean? | He achieved nothing | He worked hard and well | He was always punctual
+P What does silence about something in a reference mean? | It is a hidden criticism | It was forgotten | It is confidential
+P What is the author's tone? | Mocking and amused | Neutral and factual | Outraged
+W Write a short dialogue or scene of 8 to 12 sentences in which someone hides criticism politely. Use at least four modal particles. :: ja ; doch ; halt,eben ; denn,schon,ruhig,mal,wohl ; aber,nur,vielleicht :: „Das ist ja mal eine mutige Farbe“, sagte Tante Inge. „Gefällt sie dir denn nicht?“ „Doch, doch. Man gewöhnt sich wohl daran.“ „Du kannst ruhig ehrlich sein.“ „Ich sage ja nur, dass der Flur vorher größer aussah.“ „Er ist halt dunkelgrün.“ „Eben“, sagte Tante Inge und suchte den Lichtschalter.
+T particles | Modal particles: ja, doch, halt, denn, mal, schon | style
+what: Modal particles are small, unstressed words that add attitude: surprise, reproach, reassurance, resignation. They rarely translate directly, but without them spoken German sounds flat.
+when: Constantly in conversation and in lively writing. Avoid them in formal letters and academic texts.
+how: They stand in the middle of the sentence, after the verb and pronouns, never in first place. Many depend on the sentence type: "denn" in questions, "mal" in requests, "ja" in statements.
+table: Particle|Typical effect // ja|we both know this / surprise // doch|reminder, contradiction, friendly push // denn|interest or surprise in a question // mal|makes a request casual // halt / eben|that's just how it is // schon|reassurance, or partial agreement // ruhig|go ahead, no problem // wohl|probably
+ex: Das ist ja toll! = Wow, that's great!
+ex: Wird schon klappen. = It'll work out, don't worry.
+ex: Was ist denn los? = What's the matter?
+mis: Halt es ist so. => Es ist halt so. :: Particles never open the sentence. They follow the verb.
+mis: Hast du keinen Hunger? Ja, ich habe Hunger! => Hast du keinen Hunger? Doch, ich habe Hunger! :: To contradict a negative question, say "doch".
+mis: Das ist denn schön! => Das ist ja schön! :: "denn" belongs in questions. In a statement of surprise, use "ja".
+exc: Stress changes the meaning: a stressed "ja" gives a warning: "Mach das ja nicht!" (Don't you dare!)
+G Was ist {denn|ja|halt} hier passiert? :: Surprise in a question: denn.
+G Setz dich {doch|denn|wohl}! :: A friendly push: doch.
+G Das ist {ja|denn|ruhig} unglaublich! :: Surprise in a statement: ja.
+G Man kann es nicht ändern, es ist {halt|denn|ruhig} so. :: Resignation: halt.
+G Keine Sorge, das wird {schon|denn|ruhig} klappen. :: Reassurance: schon.
+G Du kannst {ruhig|denn|halt} das Fenster öffnen, mich stört es nicht. :: Permission: ruhig.
+G Hast du kein Auto? {Doch|Ja|Eben}, aber es ist kaputt. :: Contradicting a negative question: doch.
+G Kannst du mir {mal|ja|halt} helfen? :: Makes a request casual: mal.
+G Er ist nicht da. Er ist {wohl|denn|ruhig} krank. :: An assumption: wohl.
+G Fass das {ja|denn|wohl} nicht an! Das ist heiß! :: A stressed "ja" gives a warning.
+
+U c2-2 | One language, many voices | Ein Deutsch, viele Stimmen | I can recognise regional, social and stylistic differences. | register
+V die Mundart, Mundarten = dialect
+V die Hochsprache = standard language
+V die Umgangssprache = colloquial language
+V die Redewendung, Redewendungen = idiom / expression / phrase
+V der Sprachwandel = language change
+V die Eigenart, Eigenarten = peculiarity / characteristic
+V gehoben = elevated / refined
+V derb = coarse / crude
+V geschwollen = pompous / swollen
+V verpönt = frowned upon
+V geläufig = common / familiar
+V hierzulande = in this country
+V auf dem Holzweg sein = to be on the wrong track
+V um den heißen Brei herumreden = to beat about the bush
+S In Österreich sagt man Jänner statt Januar. = In Austria people say Jänner instead of Januar. / In Austria they say "Jänner" instead of "Januar".
+S Da bist du leider auf dem Holzweg. = I'm afraid you're on the wrong track there. / Unfortunately you are on the wrong track there.
+S Hör auf, um den heißen Brei herumzureden! = Stop beating about the bush! / Stop beating around the bush!
+S Der Ausdruck gilt als veraltet. = The expression is considered outdated. / The expression is considered dated. / The term is considered old-fashioned.
+S Das ist mir wurst. = I couldn't care less. / I don't care. / It's all the same to me. :: Very colloquial. The neutral version is "Das ist mir egal".
+S Ich verstehe nur Bahnhof. = It's all Greek to me. / I don't understand a thing. / I don't understand a word.
+S Der Text wirkt an manchen Stellen geschwollen. = The text seems pompous in places. / In some places the text comes across as pompous.
+S Man merkt ihm seine Herkunft kaum an. = You can hardly tell where he comes from. / You can hardly tell his origins.
+X Das ist mir wurst. (neutral register) => Das ist mir egal. / Es ist mir egal. :: Same meaning, safe in any situation.
+X Er ist gestorben. (elevated register) => Er ist verstorben. / Er ist verschieden. / Er ist von uns gegangen. :: "verstorben" is formal, "verschieden" very elevated.
+X Krieg ich ein Brötchen? (polite register) => Könnte ich bitte ein Brötchen bekommen? / Könnte ich ein Brötchen bekommen? / Ich hätte gern ein Brötchen. / Dürfte ich bitte ein Brötchen haben? :: "kriegen" is colloquial. "bekommen" plus Konjunktiv II is polite.
+D In der Bäckerei
+A: Grüß Gott! Was darf's sein? = Hello! What can I get you?
+B: Moin! Ich hätte gern vier Brötchen. = Hi! I'd like four rolls.
+A: Semmeln haben wir. Brötchen müssen Sie weiter nördlich suchen. = We have "Semmeln". You'll have to look further north for "Brötchen".
+B: Dann eben vier Semmeln. Und einen Berliner, bitte. = Four "Semmeln" then. And a "Berliner", please.
+A: Einen Krapfen also. Mit Marille oder mit Vanille? = A "Krapfen", then. With apricot or with vanilla?
+B: Marille, das ist Aprikose, richtig? = "Marille", that's apricot, right?
+A: Schau an, Sie lernen ja schnell. In zwei Wochen verstehen wir Sie. = Well, look at that, you're a fast learner. In two weeks we'll understand you.
+Q Where does the customer probably come from? | Northern Germany | Austria | Bavaria
+Q What is a "Krapfen"? | A doughnut | A bread roll | An apricot
+R Drei Länder, eine Sprache? ;; Wer in Zürich „parkieren“ statt „parken“ sagt, macht keinen Fehler, ebenso wenig wie die Wienerin, die sich einen Sessel holt, wo der Hamburger einen Stuhl nähme. Das Deutsche hat nicht ein Zentrum, sondern mehrere, und jedes davon hat seine eigenen Wörterbücher und seinen eigenen Stolz. Gleichwohl hält sich vielerorts die Vorstellung, das eigentliche Deutsch werde in Hannover gesprochen, und alles Übrige sei Folklore. Sprachwissenschaftler winken da ab. Was als Norm gilt, ist weniger eine Frage der Richtigkeit als eine der Macht. Interessanterweise gelten Dialektsprecher inzwischen als im Vorteil. Wer von klein auf zwischen zwei Registern wechselt, dem fällt das Umschalten auch später leichter. Der Makel von gestern ist die Kompetenz von heute.
+P What does the text say about the "real" German from Hanover? | It is a persistent idea that linguists reject | It is linguistically correct | It is a type of folklore
+P What decides what counts as the norm, according to the text? | Power | Correctness | Age
+P What advantage do dialect speakers have? | They switch registers more easily | They have more dictionaries | They speak faster
+W Write 8 to 12 sentences about language and identity: which varieties or registers do you use, when, and what do they say about you? :: sprache,sprechen,spreche,dialekt,mundart,akzent ; register,umgangssprache,hochsprache,gehoben,förmlich ; während,hingegen,dagegen,wohingegen ; gilt,galt,wirkt,klingt,klinge ; heimat,herkunft,identität,zugehörigkeit :: Zu Hause spreche ich anders als im Büro. Meine Umgangssprache verrät sofort meine Herkunft, während ich in Sitzungen beinahe förmlich klinge. Lange galt mein Akzent als Makel. Heute wirkt er auf manche sogar sympathisch. Sprache ist eben auch ein Stück Identität.
+T register | Register and regional variety | style
+what: Register is the level of language you choose: elevated, neutral, colloquial or crude. Regional variety means the different standard words used in Germany, Austria and Switzerland.
+when: Always match the situation. A word can be correct and still wrong for the occasion.
+how: Learn new words with a label. Watch verbs (verscheiden, sterben, abkratzen), grammar (genitive after "wegen" sounds more formal than the dative) and forms of address.
+table: Meaning|formal or regional|neutral|colloquial // to get|erhalten|bekommen|kriegen // face|das Antlitz|das Gesicht|die Visage (crude) // to die|verscheiden|sterben|abkratzen (crude) // money|die Mittel|das Geld|die Kohle // January|Austria: Jänner|Januar|Januar // bread roll|South, Austria: Semmel|Brötchen|Berlin: Schrippe // bicycle|Switzerland: Velo|Fahrrad|Rad
+ex: Sie erhalten in Kürze Bescheid. = You will be notified shortly. (formal)
+ex: Kriegst du das hin? = Can you manage that? (colloquial)
+ex: Er hat das Velo genommen. = He took the bike. (Swiss)
+mis: Sehr geehrte Frau Doktor, ich hab da mal 'ne Frage. => Sehr geehrte Frau Doktor, ich hätte eine Frage. :: A formal greeting calls for formal language throughout.
+mis: Die Oma meines Chefs ist abgekratzt. => Die Oma meines Chefs ist gestorben. :: "abkratzen" is crude and disrespectful.
+mis: Ich wasche mir das Antlitz. => Ich wasche mir das Gesicht. :: "Antlitz" is poetic and sounds comical in daily life.
+exc: Mixing registers on purpose is a classic source of humour. It only works if the reader can tell it is deliberate.
+G In einem Geschäftsbrief schreibt man: Sie {erhalten|kriegen|kriegt} die Ware am Montag. :: Formal register: erhalten.
+G Die Wienerin fährt im {Jänner|Jenner|Januaren} Ski. :: The Austrian word is "Jänner".
+G Unter Freunden: Ich hab keine {Kohle|Mittel|Finanzierung} mehr. :: Colloquial for money.
+G In einer Traueranzeige: Er ist am 3. Mai {verstorben|abgekratzt|draufgegangen}. :: Formal and respectful.
+G In Zürich nimmt man das {Velo|Moped|Schrippe}, also das Fahrrad. :: The Swiss word for bicycle.
+G Red nicht um den heißen {Brei|Topf|Kuchen} herum! :: Fixed idiom.
+G Das neutrale Wort für „Antlitz“ ist {Gesicht|Visage|Fratze}. :: "Visage" and "Fratze" are both disrespectful.
+G In München kauft man meist {Semmeln|Schrippen|Rundstücke}. :: Schrippen is Berlin, Rundstücke is Hamburg.
+G Formell schreibt man: {Wegen des Sturms|Wegen dem Sturm|Wegen den Sturm} fällt die Bahn aus. :: The genitive is standard and more formal.
+G Ich verstehe nur {Bahnhof|Flughafen|Zug}. :: Fixed idiom: I don't understand a thing.
+
+U c2-3 | Irony, imagery and style | Ironie und Bilder | I can appreciate literary style, irony and wordplay, and use them myself. | stylistics
+V die Ironie = irony
+V das Gleichnis, Gleichnisse = parable / simile
+V die Übertreibung, Übertreibungen = exaggeration
+V der Doppelsinn = double meaning
+V das Wortspiel, Wortspiele = pun / play on words
+V die Pointe, Pointen = punchline / point
+V der Überdruss = weariness / surfeit
+V die Beklommenheit = unease / anxiety
+V heraufbeschwören = to conjure up / to evoke
+V schildern = to describe / to depict
+V hintergründig = subtle / enigmatic
+V lakonisch = laconic / laconically
+V beredt = eloquent / eloquently
+V gleichsam = so to speak / as it were
+S Ihr Schweigen war beredter als jede Antwort. = Her silence was more eloquent than any answer. / Her silence spoke louder than any answer.
+S Er war nicht gerade ein Freund des frühen Aufstehens. = He was not exactly a fan of getting up early. / He wasn't exactly fond of getting up early. :: Understatement by negation: he hated it.
+S Die Stadt lag da wie ausgestorben. = The city lay there as if deserted. / The town lay there as though deserted.
+S Das hast du ja wieder großartig hinbekommen. = Well, you've done a great job of that again. / You've made a fine job of that again. :: The praise is ironic. "ja wieder" gives it away.
+S Mit jedem Jahr wurden die Briefe kürzer, die Pausen länger. = With every year the letters grew shorter, the pauses longer. / With each year the letters became shorter and the gaps longer.
+S Was bleibt, ist ein Gefühl leiser Beklommenheit. = What remains is a feeling of quiet unease. / What remains is a sense of quiet unease.
+S Er redete viel und sagte nichts. = He talked a lot and said nothing. / He spoke a lot and said nothing.
+S Dem Autor gelingt ein hintergründiges Porträt seiner Zeit. = The author succeeds in creating a subtle portrait of his time. / The author achieves a subtle portrait of his era.
+X Das Essen war schrecklich. (understatement with "nicht gerade") => Das Essen war nicht gerade gut. / Das Essen war nicht gerade ein Genuss. / Das Essen war nicht gerade köstlich. / Das Essen war nicht gerade lecker. :: Negating the opposite is a classic understatement (Litotes).
+X Der Wind war laut. (personification with "heulen") => Der Wind heulte. :: The wind gets a voice.
+X Er schlief nicht, aber es wirkte so. (Er tat, als ...) => Er tat, als schliefe er. / Er tat, als ob er schliefe. / Er tat so, als ob er schliefe. / Er tat so, als schliefe er. :: After "als" without "ob", the verb comes next.
+D Nach der Lesung
+A: Und, wie fandest du es? = So, what did you think?
+B: Nun, zwei Stunden können sehr lang sein. = Well, two hours can be very long.
+A: Aber die Sprache! Dieser Satz über das Licht, das in den Scheiben ertrinkt. = But the language! That sentence about the light drowning in the window panes.
+B: Schön war er. Beim vierten Mal ist dann allerdings auch das Licht müde geworden. = It was beautiful. By the fourth time, though, even the light had grown tired.
+A: Die Wiederholung war doch Absicht. = But the repetition was intentional.
+B: Das ist bei Zahnschmerzen auch kein Trost. = That's no comfort with toothache either.
+A: Du bist unmöglich. Gekauft hast du das Buch trotzdem. = You're impossible. You bought the book anyway.
+B: Natürlich. Mein Regal wackelt. = Of course. My shelf is wobbly.
+Q What does B think of the reading? | It was too long and repetitive | It was a masterpiece | It was too short
+Q Why did B buy the book, allegedly? | To prop up a shelf | As a present | For the beautiful language
+R Der Schirm ;; Mein Großvater besaß einen Schirm, den er nie aufspannte. Er trug ihn bei Sonne, er trug ihn bei Regen, und wenn es regnete, wurde er nass. Fragte man ihn, wozu er das Ding mit sich herumschleppe, so sah er einen an, als habe man nach dem Zweck des Mondes gefragt. „Man muss vorbereitet sein“, sagte er. Worauf, das sagte er nicht. Erst nach der Beerdigung, die selbstverständlich verregnet war, spannte meine Mutter den Schirm auf. Es fiel ein Foto heraus, klein, an den Rändern gelb. Eine junge Frau, die nicht meine Großmutter war, lachte darauf in eine Kamera. Meine Mutter betrachtete es lange. Dann legte sie es zurück, klappte den Schirm zu und sagte, das Gestänge klemme. So steht er nun bei uns im Flur. Wir werden jetzt auch manchmal nass.
+P Why did the grandfather never open the umbrella? | It hid a photo | It was broken | He liked the rain
+P Why does the mother say the frame is stuck? | To protect the secret | Because it really is stuck | To throw the umbrella away
+P What does the last sentence suggest? | The family keeps the secret too | The family has no money | It rains often there
+W Write a very short story of 10 to 14 sentences in which an object hides a secret. Leave the reader something to work out. :: als,wie ; nie,niemals,niemand,nichts,nicht ; hätte,wäre,habe,sei ; dann,erst,eines,schließlich ; sagte,fragte,schwieg :: Auf dem Schreibtisch meiner Chefin stand eine Uhr, die niemals ging. Niemand fragte danach. Als ich sie eines Abends aufziehen wollte, hielt sie meine Hand fest. „Die geht richtig“, sagte sie. Es war, als hätte ich etwas Kostbares berührt. Erst bei ihrem Abschied erfuhr ich, was um zehn nach vier geschehen war. Seither schweigt die Uhr auf meinem Tisch.
+T stylistics | Style devices: irony, understatement and imagery | style
+what: At C2, grammar turns into style. The question is no longer "is it correct?" but "what effect does it have?"
+when: In literature, columns, speeches and witty conversation, both to understand hidden meaning and to shape your own voice.
+how: Litotes: negate the opposite (nicht übel). Irony: say the opposite and signal it with particles or context. Parallelism: repeat a structure and drop the verb. Comparison: als ob, als or wie. Rhythm: a short sentence after a long one.
+table: Device|Example // Litotes|Das ist nicht dumm. // Irony|Na, das hast du ja toll gemacht! // Personification|Die Stille atmete. // Parallelism|Er kam, sie ging. // Ellipsis|Je älter, desto stiller. // als + verb|Er tat, als schliefe er.
+ex: Nicht übel! = Not bad at all!
+ex: Er sah aus, als hätte er ein Gespenst gesehen. = He looked as if he had seen a ghost.
+ex: Schweigen ist auch eine Antwort. = Silence is an answer too.
+mis: Er tat, als er schliefe. => Er tat, als schliefe er. :: Without "ob", the verb follows "als" directly.
+mis: Sie sah aus, als ob sie hätte geweint. => Sie sah aus, als ob sie geweint hätte. :: With "ob", the verb goes to the end.
+mis: Je älter er wurde, desto stiller er wurde. => Je älter er wurde, desto stiller wurde er. :: After "desto" plus comparative, the verb comes before the subject.
+exc: Irony is risky in writing and with strangers: without tone of voice, it is easily taken literally.
+G Er tat, als {schliefe er|er schliefe|er schläft}. :: als without ob: the verb comes next, in the Konjunktiv.
+G „Nicht übel“ bedeutet: {ziemlich gut|sehr schlecht|langweilig}. :: Litotes: negating the opposite.
+G Je älter er wurde, {desto stiller|desto still|so stiller} wurde er. :: je ... desto plus comparative.
+G Sie sah aus, als ob sie nichts gehört {hätte|haben|wäre}. :: Unreal comparison: hätte.
+G „Der Wind flüsterte“ ist eine {Personifikation|Übertreibung|Verneinung}. :: The wind does something human.
+G Er ist nicht {gerade|knapp|dicht} der Fleißigste. :: Understatement: nicht gerade.
+G Die Tage wurden kürzer, {die Nächte länger|die Nächte wurden|länger Nächte die}. :: Parallel structure without repeating the verb.
+G Er benahm sich, als {sei|ist|sein} er der König. :: als plus Konjunktiv.
+G Ihr {beredtes|beredte|beredten} Schweigen sagte alles. :: Neuter after "ihr": -es.
+G Mir war, als {hätte|hat|haben} jemand meinen Namen gerufen. :: Unreal impression: hätte.

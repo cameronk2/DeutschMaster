@@ -1,0 +1,316 @@
+U b2-1 | News and what people say | Berichten | I can report what others have said without presenting it as fact. | indirect
+V die Aussage, Aussagen = statement
+V der Sprecher, Sprecher = spokesperson / speaker
+V die Behauptung, Behauptungen = claim / assertion
+V der Bericht, Berichte = report
+V die Quelle, Quellen = source
+V der Zeuge, Zeugen = witness
+V das Gerücht, Gerüchte = rumour / rumor
+V bestreiten = to deny / to dispute
+V betonen = to emphasise / to emphasize / to stress
+V bestätigen = to confirm
+V angeblich = allegedly / supposedly
+V umstritten = controversial / disputed
+V glaubwürdig = credible
+V sich äußern = to comment / to express oneself
+S Der Sprecher sagte, die Lage sei unter Kontrolle. = The spokesperson said the situation was under control. / The spokesman said that the situation was under control. :: "sei" marks this as someone else's words. No "dass" is needed.
+S Sie behauptet, sie habe nichts gewusst. = She claims that she knew nothing. / She claims she didn't know anything. / She claims to have known nothing.
+S Angeblich soll das Werk geschlossen werden. = Allegedly the plant is to be closed. / Supposedly the factory is going to be closed.
+S Er fragte, ob wir Zeit hätten. = He asked whether we had time. / He asked if we had time.
+S Die Quelle ist nicht besonders glaubwürdig. = The source is not particularly credible. / The source isn't especially credible.
+S Laut dem Bericht steigen die Preise weiter. = According to the report, prices are continuing to rise. / According to the report prices keep rising.
+S Die Firma hat das Gerücht weder bestätigt noch bestritten. = The company has neither confirmed nor denied the rumour. / The company neither confirmed nor denied the rumor.
+S Der Zeuge sagt, er sei um neun Uhr nach Hause gegangen. = The witness says he went home at nine o'clock. / The witness says that he went home at nine.
+X Er sagt: „Ich habe keine Zeit.“ (indirect speech) => Er sagt, er habe keine Zeit. / Er sagt, dass er keine Zeit habe. :: "habe" (Konjunktiv I) and a change from "ich" to "er".
+X Sie fragt: „Kommt Paul?“ (indirect speech) => Sie fragt, ob Paul komme. / Sie fragt, ob Paul kommt. :: A yes/no question is reported with "ob".
+X Er sagte: „Ich bin krank gewesen.“ (indirect speech) => Er sagte, er sei krank gewesen. / Er sagte, dass er krank gewesen sei. :: Past in indirect speech: sei or habe plus participle.
+D Interview im Radio
+A: Frau Doktor Seidel, in den Zeitungen steht, Ihre Klinik wolle zweihundert Stellen streichen. = Dr Seidel, the papers say your clinic wants to cut two hundred jobs.
+B: Diese Zahl ist frei erfunden. Richtig ist, dass wir über Veränderungen sprechen. = That figure is pure invention. What is true is that we are talking about changes.
+A: Ein Mitarbeiter hat uns gesagt, die Entscheidung sei längst gefallen. = An employee told us the decision had been made long ago.
+B: Das kann ich nicht bestätigen. Wir werden uns im März mit dem Betriebsrat zusammensetzen. = I cannot confirm that. We will sit down with the works council in March.
+A: Sie schließen Kündigungen also nicht aus? = So you are not ruling out redundancies?
+B: Ich habe gesagt, dass nichts entschieden ist. Mehr werde ich dazu heute nicht sagen. = I said that nothing has been decided. I won't say any more about it today.
+Q What does Dr Seidel say about the figure of 200? | It is invented | It is correct | It is too low
+Q How does she respond to the last question? | She avoids a clear answer | She rules out redundancies | She confirms them
+R Wie Gerüchte entstehen ;; Ein Gerücht braucht drei Dinge: ein Thema, das viele betrifft, einen Mangel an gesicherter Information und jemanden, der behauptet, er wisse mehr. So geschah es im vergangenen Herbst in einer Kleinstadt in Niedersachsen. Dort hieß es, das beliebte Freibad werde verkauft. Innerhalb eines Tages hatte sich die Nachricht verbreitet, obwohl die Bürgermeisterin betonte, es gebe keinerlei Pläne dieser Art. Wie sich später herausstellte, war lediglich ein Gutachter über das Gelände gegangen, um den Zustand der Leitungen zu prüfen. Kommunikationsforscher überrascht das nicht. Ein Dementi wirke oft wie eine Bestätigung, sagen sie, denn viele hätten erst dadurch von der Sache erfahren.
+P What was behind the rumour? | An expert had inspected the pipes | The mayor had sold the pool | The pool had closed
+P Why can a denial make things worse? | It spreads the rumour further | It is usually a lie | Nobody reads it
+P What does a rumour need, according to the text? | A lack of reliable information | A photo | A famous person
+W Report on a news story in 6 or 7 sentences. Say who claims what and use indirect speech at least twice. :: laut,zufolge,bericht,sprecher,sprecherin ; sagte,behauptet,behaupten,betonte,erklärte,sagt ; sei,habe,werde,könne,wolle,gebe,hätten,seien ; obwohl,während,allerdings,jedoch :: Laut einem Bericht will die Stadt mehr Radwege bauen. Die Bürgermeisterin erklärte, das Projekt sei längst überfällig. Einige Händler behaupten jedoch, sie würden dadurch Kunden verlieren. Ein Sprecher sagte, es gebe noch keine endgültige Entscheidung.
+T indirect | Indirect speech and Konjunktiv I | konjunktiv
+what: German has a special verb form, the Konjunktiv I, for reporting what someone else said. It signals: these are their words, not mine.
+when: In news, reports and formal writing. In conversation, people normally use the ordinary form with "dass" instead.
+how: Take the infinitive stem and add -e for er/sie/es: er habe, sie komme, es gebe. "sein" is irregular: er sei, sie seien. If the form looks the same as the normal present (sie haben), switch to Konjunktiv II (sie hätten). For the past, use sei or habe plus participle.
+table: Direct|Indirect // „Ich bin müde.“|Er sagt, er sei müde. // „Ich habe Zeit.“|Er sagt, er habe Zeit. // „Ich war dort.“|Er sagt, er sei dort gewesen. // „Wir haben Zeit.“|Sie sagen, sie hätten Zeit. // „Kommst du?“|Er fragt, ob sie komme.
+ex: Sie sagt, sie wisse nichts davon. = She says she knows nothing about it.
+ex: Es heißt, er sei sehr reich. = People say he is very rich.
+ex: Er meinte, das könne nicht stimmen. = He said that couldn't be right.
+mis: Der Minister sagte, er seie zufrieden. => Der Minister sagte, er sei zufrieden. :: "sein" is irregular in the Konjunktiv I: er sei, with no extra -e.
+mis: Sie fragte, dass ich komme. => Sie fragte, ob ich komme. :: Reported yes/no questions take "ob".
+mis: Er sagte, er habe nach Hause gegangen. => Er sagte, er sei nach Hause gegangen. :: "gehen" takes "sein", so it is "sei gegangen".
+exc: Reported commands use "sollen" or "mögen": "Er sagte, ich solle warten."
+G Er sagt, er {sei|seie|seit} krank. :: Konjunktiv I of "sein": sei.
+G Sie behauptet, sie {habe|haben|habt} kein Geld. :: Konjunktiv I: stem plus -e.
+G Der Zeuge sagte, er {sei|habe|hätte} weggelaufen. :: "weglaufen" takes "sein".
+G Sie sagen, sie {hätten|habten|seien} keine Zeit. :: "haben" looks like the normal form, so switch to "hätten".
+G Er fragte, {ob|dass|wenn} ich mitkomme. :: A reported yes/no question.
+G Laut Polizei {gebe|gäbt|geben} es keine Verletzten. :: "es gebe" is Konjunktiv I.
+G Sie sagte, ich {solle|sollst|sollt} warten. :: Reported command: solle.
+G Der Autor meint, das {könne|kannst|könnt} nicht stimmen. :: Konjunktiv I of "können".
+G Es heißt, die Firma {werde|werdet|werden} verkauft. :: Passive in Konjunktiv I: werde.
+G Er erklärte, er {wisse|weiße|wissen} nichts davon. :: Konjunktiv I of "wissen": wisse.
+
+U b2-2 | Problems and solutions at work | Probleme lösen | I can discuss technical and work problems and say what can or must be done. | passivealt
+V die Störung, Störungen = fault / disruption / disturbance
+V die Anleitung, Anleitungen = instructions / manual
+V der Vorgang, Vorgänge = process / procedure
+V die Frist, Fristen = deadline / time limit
+V der Auftrag, Aufträge = order / assignment
+V die Lieferung, Lieferungen = delivery
+V die Beschwerde, Beschwerden = complaint
+V beheben = to fix / to remedy / to rectify
+V erledigen = to deal with / to get done
+V überprüfen = to check / to verify
+V ersetzen = to replace
+V dringend = urgent / urgently
+V vergeblich = in vain
+V zuständig = responsible / in charge
+S Der Fehler lässt sich leicht beheben. = The fault can easily be fixed. / The error is easy to fix. / The mistake can easily be fixed. :: "sich lassen" plus infinitive means "can be done".
+S Die Unterlagen sind bis Freitag einzureichen. = The documents must be submitted by Friday. / The documents are to be submitted by Friday. :: "sein + zu + infinitive" means "must be done" or "can be done". The context tells you which.
+S Das Gerät ist nicht mehr zu reparieren. = The device can no longer be repaired. / The device is beyond repair. / The appliance can't be repaired any more.
+S Diese Schrift ist kaum lesbar. = This writing is barely legible. / This handwriting is hardly readable. / This writing is hardly legible.
+S Wer ist dafür zuständig? = Who is responsible for that? / Who is in charge of that? / Who is responsible for this?
+S Ich habe vergeblich versucht, Sie zu erreichen. = I tried in vain to reach you. / I have tried to reach you without success. / I tried to reach you in vain.
+S Das muss dringend erledigt werden. = That urgently needs to be dealt with. / That urgently has to be done. / This urgently needs to be done.
+S Die Lieferung ist beschädigt angekommen. = The delivery arrived damaged. / The delivery arrived in a damaged condition.
+X Man kann das Problem lösen. (sich lassen) => Das Problem lässt sich lösen. :: "lässt sich" plus infinitive replaces "kann gelöst werden".
+X Man muss das Formular ausfüllen. (sein + zu) => Das Formular ist auszufüllen. :: "zu" goes inside a separable verb.
+X Man kann die Jacke waschen. (-bar) => Die Jacke ist waschbar. :: Verb stem plus -bar means "can be done".
+D Beschwerde am Telefon
+A: Kundenservice, Sie sprechen mit Herrn Yilmaz. = Customer service, you're speaking to Mr Yilmaz.
+B: Guten Tag. Ich habe letzte Woche eine Waschmaschine bekommen, und sie lässt sich nicht öffnen. = Hello. I got a washing machine last week and it can't be opened.
+A: Das tut mir leid. Blinkt die rote Lampe? = I'm sorry about that. Is the red light flashing?
+B: Ja, ununterbrochen. In der Anleitung ist dazu nichts zu finden. = Yes, constantly. There's nothing to be found about it in the manual.
+A: Dann ist die Tür elektronisch gesperrt. Ziehen Sie bitte für zehn Minuten den Stecker. = Then the door is locked electronically. Please unplug it for ten minutes.
+B: Und wenn das nicht hilft? = And if that doesn't help?
+A: Dann schicken wir einen Techniker. Das ist bis Donnerstag machbar, und für Sie entstehen keine Kosten. = Then we'll send a technician. That's doable by Thursday, and there'll be no cost to you.
+Q What is the problem? | The door won't open | The machine is loud | The manual is missing
+Q What should the customer do first? | Unplug the machine | Call a technician | Press the red lamp
+R Reparieren statt wegwerfen ;; Der Toaster ist kaputt, die Garantie abgelaufen. Früher war klar, was dann passiert: Müll. In den mittlerweile zahlreichen Repair-Cafés sieht man das anders. Dort helfen Ehrenamtliche dabei, defekte Geräte wieder in Gang zu bringen. „Die meisten Störungen sind mit einfachen Mitteln zu beheben“, sagt der pensionierte Elektriker Konrad Voss. Ärgerlich sei allerdings, dass viele neuere Geräte so gebaut seien, dass sie sich ohne Spezialwerkzeug nicht einmal öffnen ließen. Neue Regeln sollen das ändern: Hersteller müssen Ersatzteile künftig länger bereithalten. Voss begrüßt das, warnt aber vor zu großen Hoffnungen. Eine Reparatur, die teurer ist als ein Neukauf, werde sich kaum jemand leisten.
+P What annoys Voss? | Many devices can't be opened | Volunteers know too little | Guarantees last too long
+P What will manufacturers have to do? | Keep spare parts available for longer | Repair devices for free | Run repair cafés
+P What doubt does Voss have? | Repairs may cost more than a new device | The rules come too late | Nobody visits the cafés
+W Write a formal complaint of 6 or 7 sentences: what you bought, what is wrong, and what you expect by when. :: geehrte,geehrter ; gekauft,bestellt,geliefert,erhalten ; leider,funktioniert,defekt,kaputt,beschädigt,lässt ; bitte,erwarte,fordere,ersetzen ; bis ; grüßen :: Sehr geehrte Damen und Herren, am 3. März habe ich bei Ihnen eine Lampe bestellt. Leider ist sie beschädigt angekommen und lässt sich nicht einschalten. Ich bitte Sie, das Gerät bis zum 20. März zu ersetzen. Andernfalls trete ich vom Kauf zurück. Mit freundlichen Grüßen, R. Shah
+T passivealt | Alternatives to the passive | passive
+what: German has short, elegant ways to say that something can or must be done, without using "werden".
+when: In instructions, business letters and everyday comments: "Das lässt sich machen."
+how: 1. sich lassen + infinitive: can be done. 2. sein + zu + infinitive: can or must be done. 3. Adjectives ending in -bar: can be done. 4. "man" plus an active verb.
+table: Passive|Alternative // Das kann erklärt werden.|Das lässt sich erklären. // Das kann erklärt werden.|Das ist erklärbar. // Das muss erledigt werden.|Das ist zu erledigen. // Hier wird getanzt.|Hier tanzt man.
+ex: Das Fenster lässt sich nicht schließen. = The window can't be closed.
+ex: Hunde sind an der Leine zu führen. = Dogs must be kept on a lead.
+ex: Das Wasser ist trinkbar. = The water is drinkable.
+mis: Das Problem lässt sich gelöst. => Das Problem lässt sich lösen. :: "sich lassen" is followed by an infinitive, not a participle.
+mis: Die Tür ist zu geöffnet. => Die Tür ist zu öffnen. :: "sein + zu" also takes the infinitive.
+mis: Das Formular ist zu ausfüllen. => Das Formular ist auszufüllen. :: "zu" goes between the prefix and the verb.
+exc: Not every verb can take -bar. "essbar" (edible) and "hörbar" (audible) exist, but for many verbs you need "lässt sich".
+G Das {lässt|lasst|lassen} sich leicht erklären. :: "das" takes "lässt".
+G Der Text ist schwer {zu verstehen|verstehen|verstanden}. :: sein + zu + infinitive.
+G Das Gerät ist nicht {reparierbar|repariert|reparieren}. Es gibt keine Ersatzteile mehr. :: Verb stem plus -bar: it can't be repaired.
+G Die Miete ist bis zum Dritten {zu zahlen|gezahlt|zahlen}. :: A duty: sein + zu.
+G Diese Flecken lassen sich nicht {entfernen|entfernt|zu entfernen}. :: "sich lassen" takes a bare infinitive.
+G Das Formular ist {auszufüllen|zu ausfüllen|ausfüllen}. :: "zu" goes inside a separable verb.
+G Der Pilz ist giftig, er ist nicht {essbar|esslich|gegessen}. :: "edible" is "essbar".
+G Hier {arbeitet man|man arbeitet|arbeiten man} viel. :: "man" plus an active verb, and the verb stays second.
+G Die Folgen {sind|haben|werden} noch nicht abzusehen. :: sein + zu + infinitive.
+G Der Termin {lässt sich|lässt|lassen sich} leider nicht verschieben. :: sich lassen: can be done.
+
+U b2-3 | Regrets and missed chances | Hätte, wäre, könnte | I can talk about how things could have gone differently. | k2past
+V das Bedauern = regret
+V die Gelegenheit, Gelegenheiten = opportunity / occasion
+V der Zufall, Zufälle = coincidence / chance
+V die Voraussetzung, Voraussetzungen = requirement / precondition / prerequisite
+V das Schicksal, Schicksale = fate / destiny
+V der Umweg, Umwege = detour
+V bereuen = to regret
+V vorwerfen = to reproach / to accuse
+V verzeihen = to forgive
+V scheitern = to fail
+V rechtzeitig = in time / on time
+V beinahe = almost / nearly
+V ansonsten = otherwise
+V nachträglich = belated / subsequently
+S Wenn ich das gewusst hätte, wäre ich gekommen. = If I had known that, I would have come. / Had I known that, I would have come. :: Each clause takes the helper its verb normally uses: gewusst hätte, wäre gekommen.
+S Du hättest mir früher Bescheid sagen sollen. = You should have told me earlier. / You should have let me know earlier. / You should have let me know sooner. :: Three verbs: hättest, then two infinitives at the end.
+S Beinahe hätte ich den Zug verpasst. = I almost missed the train. / I nearly missed the train.
+S Ich bereue nichts. = I regret nothing. / I don't regret anything.
+S Das hätte schlimmer kommen können. = It could have been worse. / That could have been worse. / It could have turned out worse.
+S Wären wir doch zu Hause geblieben! = If only we had stayed at home! / If only we'd stayed at home! / If only we had stayed home!
+S Ohne deine Hilfe hätte ich es nie geschafft. = Without your help I would never have managed it. / Without your help, I would never have made it. / I would never have managed it without your help.
+S Er tut so, als ob er nichts gehört hätte. = He is acting as if he hadn't heard anything. / He is pretending he didn't hear anything. / He acts as if he had heard nothing.
+X Ich habe nicht aufgepasst. Ich bin gestürzt. (unreal wenn) => Wenn ich aufgepasst hätte, wäre ich nicht gestürzt. / Ich wäre nicht gestürzt, wenn ich aufgepasst hätte. :: "stürzen" takes "sein", so use "wäre".
+X Du hast nicht gefragt. Das war falsch. (hätte ... sollen) => Du hättest fragen sollen. :: hätte + infinitive + sollen.
+X Er war nicht da. Wir haben ihn nicht gesehen. (unreal wenn) => Wenn er da gewesen wäre, hätten wir ihn gesehen. / Wir hätten ihn gesehen, wenn er da gewesen wäre. :: Reverse both facts and use the past form.
+D Nach dem Spiel
+A: So ein Mist! Wenn der Schiedsrichter das gesehen hätte! = Damn it! If only the referee had seen that!
+B: Hätte, hätte. Wir hätten in der ersten Hälfte drei Tore schießen müssen. = Should have, would have. We should have scored three goals in the first half.
+A: Stimmt. Beim ersten Schuss hätte ich abspielen sollen. = True. With the first shot I should have passed.
+B: Ach, dann hätte ich wahrscheinlich danebengeschossen. = Oh, then I would probably have missed.
+A: Wären wir wenigstens in die Verlängerung gekommen! = If only we'd at least got into extra time!
+B: Komm, es hätte schlimmer kommen können. Letztes Jahr sind wir in der ersten Runde rausgeflogen. = Come on, it could have been worse. Last year we went out in the first round.
+Q What does A regret? | Not passing the ball | Not playing | Coming too late
+Q How does B try to cheer A up? | By comparing with last year | By blaming the referee | By inviting A for a drink
+R Der Brief, der zu spät kam ;; Im Jahr 1961 schrieb der junge Heinz einen Brief an eine Frau, die er im Tanzlokal kennengelernt hatte. Er bat sie, am folgenden Sonntag um drei Uhr am Brunnen zu warten. Sie kam nicht. Heinz war gekränkt, zog nach Hamburg, heiratete, wurde Großvater. Fast sechzig Jahre später fand man bei der Renovierung des alten Postamts hinter einem Regal ein Bündel nie zugestellter Briefe. Seiner war darunter. Die Post schickte ihn mit einer Entschuldigung ab, und tatsächlich: Die Empfängerin lebte noch. „Ich wäre gekommen“, sagte sie am Telefon. Dann schwiegen beide. Ob sein Leben anders verlaufen wäre? „Sicher“, meint Heinz. „Aber dann gäbe es meine Enkel nicht. Ich hätte trotzdem gern gewusst, dass sie gekommen wäre.“
+P Why did the woman not come? | She never received the letter | She was offended | She had moved away
+P Where was the letter found? | Behind a shelf in the post office | At a fountain | In Heinz's flat
+P How does Heinz feel about it today? | He accepts his life but wishes he had known | He is angry with the post office | He regrets his marriage
+W Describe a moment when things could have gone differently. Write 6 or 7 sentences with at least two unreal past conditions. :: wenn,ohne,beinahe ; hätte,hätten ; wäre,wären ; sollen,können,müssen ; damals,heute,trotzdem,vielleicht :: Vor zehn Jahren habe ich ein Angebot in Kanada abgelehnt. Wenn ich es angenommen hätte, wäre mein Leben ganz anders verlaufen. Vielleicht hätte ich meinen Mann nie kennengelernt. Ich hätte aber länger überlegen sollen. Trotzdem bereue ich heute nichts.
+T k2past | Konjunktiv II in the past: would have, should have | konjunktiv
+what: This form talks about things that did not happen: "Ich hätte gewartet" (I would have waited).
+when: For regrets, missed chances, reproaches and unreal conditions in the past.
+how: hätte or wäre plus the past participle. There is only one past form, whatever English uses. With a modal verb, use hätte plus two infinitives at the end: "Ich hätte warten sollen."
+table: Real|Unreal // Ich habe gewartet.|Ich hätte gewartet. // Ich bin gegangen.|Ich wäre gegangen. // Ich musste warten.|Ich hätte warten müssen. // Wenn er kam|Wenn er gekommen wäre
+ex: Das hätte ich nie gedacht. = I would never have thought that.
+ex: Du hättest anrufen können. = You could have called.
+ex: Fast wäre ich eingeschlafen. = I almost fell asleep.
+mis: Wenn ich das würde gewusst haben, wäre ich gekommen. => Wenn ich das gewusst hätte, wäre ich gekommen. :: Don't use "würde" here. hätte plus participle is enough.
+mis: Ich hätte gegangen. => Ich wäre gegangen. :: "gehen" takes "sein", so it is "wäre".
+mis: Du hättest gewartet sollen. => Du hättest warten sollen. :: With a modal verb, use two infinitives.
+exc: In a subordinate clause with two infinitives, "hätte" goes in front of them: "..., weil ich hätte warten sollen."
+G Wenn ich Zeit gehabt {hätte|wäre|würde}, wäre ich gekommen. :: "haben" takes "haben": hätte.
+G Er {wäre|hätte|würde} fast gefallen. :: "fallen" takes "sein": wäre.
+G Du hättest mich {fragen sollen|gefragt sollen|fragen gesollt}. :: Two infinitives.
+G Ohne Stau {wären|hätten|würden} wir pünktlich gewesen. :: "sein" takes "sein": wären.
+G {Hätte|Wäre|Würde} ich das nur gewusst! :: "wissen" takes "haben".
+G Sie tut so, als ob sie mich nicht gesehen {hätte|wäre|würde}. :: "als ob" with an unreal past.
+G Ich hätte dir helfen {können|gekonnt|zu können}. :: Infinitive, not participle.
+G Wenn er schneller gelaufen {wäre|hätte|würde}, hätte er gewonnen. :: "laufen" takes "sein".
+G Das {hättest|wärst|würdest} du nicht sagen dürfen. :: Modal verbs use "hätte".
+G Beinahe {hätte|wäre|würde} ich es vergessen. Gut, dass du anrufst! :: "vergessen" takes "haben" (here a participle): hätte.
+
+U b2-4 | Formal and professional German | Formelles Deutsch | I can read and write in a formal, compact style. | nominal
+V die Maßnahme, Maßnahmen = measure / step
+V die Zusammenarbeit = cooperation / collaboration
+V der Antrag, Anträge = application / request / motion
+V die Genehmigung, Genehmigungen = permit / approval / authorisation
+V die Nachfrage, Nachfragen = demand / enquiry
+V der Rückgang, Rückgänge = decline / decrease
+V der Anstieg, Anstiege = increase / rise
+V die Verhandlung, Verhandlungen = negotiation
+V durchführen = to carry out / to conduct
+V genehmigen = to approve / to authorise
+V beantragen = to apply for / to request
+V hinsichtlich = regarding / with regard to
+V aufgrund = due to / because of
+V voraussichtlich = expected / probably
+S Aufgrund des schlechten Wetters wurde die Sitzung abgesagt. = Due to the bad weather the meeting was cancelled. / Because of the bad weather, the meeting was cancelled.
+S Nach Prüfung Ihrer Unterlagen melden wir uns bei Ihnen. = After checking your documents we will contact you. / After reviewing your documents, we will get in touch with you.
+S Zur Verbesserung der Qualität sind weitere Maßnahmen nötig. = Further measures are necessary to improve quality. / To improve the quality, further measures are necessary. :: "zur Verbesserung" does the job of "um ... zu verbessern".
+S Bei Fragen stehen wir Ihnen gern zur Verfügung. = If you have any questions, we are happy to help. / If you have questions, we are at your disposal. / Should you have any questions, we are happy to help.
+S Der Antrag wurde ohne Begründung abgelehnt. = The application was rejected without giving a reason. / The application was rejected without explanation. / The request was rejected without justification.
+S Trotz des Rückgangs bleibt die Nachfrage hoch. = Despite the decline, demand remains high. / In spite of the decrease, demand remains high.
+S Wir danken Ihnen für die gute Zusammenarbeit. = Thank you for the good cooperation. / We thank you for the good collaboration. / We thank you for the good cooperation.
+S Die Bauarbeiten dauern voraussichtlich bis Juni. = The construction work is expected to last until June. / Construction work will probably last until June.
+X Weil die Preise steigen, sparen viele Menschen. (aufgrund) => Aufgrund steigender Preise sparen viele Menschen. / Aufgrund der steigenden Preise sparen viele Menschen. / Aufgrund des Anstiegs der Preise sparen viele Menschen. :: A noun phrase in the genitive replaces the "weil" clause.
+X Nachdem wir angekommen waren, aßen wir. (nach) => Nach unserer Ankunft aßen wir. / Nach der Ankunft aßen wir. :: ankommen becomes die Ankunft.
+X Während ich studierte, wohnte ich in Jena. (während + noun) => Während meines Studiums wohnte ich in Jena. / Während des Studiums wohnte ich in Jena. :: "während" is also a preposition with the genitive.
+D Telefonat mit dem Bauamt
+A: Bauamt, Lindner. = Planning office, Lindner speaking.
+B: Guten Tag, Frau Lindner. Es geht um meinen Antrag auf eine Baugenehmigung vom vierten März. = Good morning, Ms Lindner. It's about my application for a building permit dated the fourth of March.
+A: Einen Moment. Hier habe ich ihn. Es fehlt noch der Nachweis zum Brandschutz. = One moment. Here it is. The fire safety certificate is still missing.
+B: Den habe ich vor zwei Wochen nachgereicht. = I submitted that two weeks ago.
+A: Bei uns ist nichts eingegangen. Könnten Sie ihn mir per E-Mail zukommen lassen? = We haven't received anything. Could you send it to me by email?
+B: Selbstverständlich. Mit welcher Bearbeitungszeit muss ich rechnen? = Of course. How long should I expect the processing to take?
+A: Nach Eingang aller Unterlagen etwa vier Wochen. = About four weeks after receipt of all the documents.
+Q What is missing from the application? | The fire safety certificate | The signature | The payment
+Q How long will processing take? | About four weeks after everything has arrived | Two weeks | Until the fourth of March
+R Mitteilung an alle Beschäftigten ;; Aufgrund der gestiegenen Energiekosten hat die Geschäftsleitung in Abstimmung mit dem Betriebsrat folgende Maßnahmen beschlossen: Ab dem 1. November werden die Büroräume auf höchstens zwanzig Grad beheizt. Die Nutzung privater Heizgeräte ist aus Gründen des Brandschutzes untersagt. Zur Senkung des Stromverbrauchs sind sämtliche Bildschirme bei Verlassen des Arbeitsplatzes auszuschalten. Beschäftigte, deren Tätigkeit dies zulässt, können freitags von zu Hause aus arbeiten. Ein formloser Antrag bei der jeweiligen Abteilungsleitung genügt. Wir bitten um Verständnis und danken Ihnen für Ihre Mithilfe. Die Regelung gilt zunächst bis zum 31. März und wird anschließend überprüft.
+P Why are private heaters forbidden? | Because of the fire risk | They use too much electricity | The works council objects
+P What is needed to work from home on Fridays? | An informal request to the head of department | A doctor's note | The approval of the works council
+P How long do the rules apply? | Until the end of March for now | Permanently | Until November
+W Write a formal email of 6 or 7 sentences to an office or company, asking for information or a decision. :: geehrte,geehrter ; bezug,bezüglich,hinsichtlich,geht,anfrage,antrag ; könnten,würden,wäre,bitte ; aufgrund,nach,zur,bei,trotz ; danke,dank,voraus,dankbar ; grüßen :: Sehr geehrte Frau Lindner, ich nehme Bezug auf meinen Antrag vom 4. März. Aufgrund einer Frist meiner Bank benötige ich bald eine Entscheidung. Könnten Sie mir mitteilen, wann mit einer Antwort zu rechnen ist? Bei Fragen erreichen Sie mich telefonisch. Vielen Dank im Voraus. Mit freundlichen Grüßen, T. Evans
+T nominal | Noun style: from clauses to noun phrases | style
+what: Formal German likes to pack a whole clause into a noun phrase: "weil es regnet" becomes "wegen des Regens". This is called Nominalstil.
+when: In official letters, contracts, news and academic texts. In conversation, use clauses with verbs. Too much noun style sounds stiff.
+how: Turn the verb into a noun (ankommen, die Ankunft) and the conjunction into a preposition (nachdem, nach). The old subject or object usually becomes a genitive.
+table: Clause|Noun phrase // weil|wegen / aufgrund + gen. // obwohl|trotz + gen. // nachdem|nach + dat. // bevor|vor + dat. // während|während + gen. // wenn|bei + dat. // um ... zu|zu + dat. // indem|durch + acc.
+ex: Bei Regen fällt das Fest aus. = If it rains, the party is cancelled.
+ex: Vor Beginn der Reise = before the start of the trip
+ex: Durch tägliches Üben wird man besser. = You get better by practising every day.
+mis: Aufgrund es regnet, bleiben wir hier. => Aufgrund des Regens bleiben wir hier. :: "aufgrund" is a preposition and needs a noun, not a clause.
+mis: Nach ich angekommen war, rief ich an. => Nachdem ich angekommen war, rief ich an. :: "nach" needs a noun. For a clause, use "nachdem".
+mis: Trotzdem des Wetters gingen wir. => Trotz des Wetters gingen wir. :: "trotzdem" is an adverb. The preposition is "trotz".
+exc: Any infinitive can become a neuter noun: das Lesen, beim Kochen, zum Essen.
+G {Aufgrund|Obwohl|Weil} des Streiks fahren keine Züge. :: Preposition plus genitive.
+G {Nach|Nachdem|Danach} dem Essen gehen wir los. :: A noun follows, so use "nach".
+G {Bei|Wenn|Ob} schlechtem Wetter bleiben wir hier. :: "bei" plus dative replaces a "wenn" clause.
+G {Zur|Um|Damit} Verbesserung des Klimas pflanzen wir Bäume. :: "zu" plus dative noun: purpose.
+G Trotz {ihrer|ihre|ihrem} Krankheit kam sie. :: "trotz" plus genitive feminine.
+G {Vor|Bevor|Vorher} Beginn der Sitzung gab es Kaffee. :: A noun follows: vor.
+G Beim {Kochen|kochen|gekocht} höre ich Musik. :: A verb used as a noun takes a capital letter.
+G {Durch|Indem|Dadurch} regelmäßiges Üben lernt man schneller. :: "durch" plus accusative noun: means.
+G Während {des Studiums|das Studium|der Studium} arbeitete er viel. :: "während" plus genitive.
+G Die {Durchführung|Durchführen|Durchgeführt} des Projekts dauert ein Jahr. :: The noun from "durchführen" ends in -ung.
+
+U b2-5 | Science, technology and society | Wissenschaft und Technik | I can follow complex texts with long noun phrases and discuss new developments. | participial
+V die Untersuchung, Untersuchungen = study / investigation / examination
+V der Fortschritt, Fortschritte = progress / advance
+V die Auswirkung, Auswirkungen = effect / impact
+V das Verfahren, Verfahren = procedure / process / method
+V der Zusammenhang, Zusammenhänge = connection / context
+V die Erkenntnis, Erkenntnisse = finding / insight
+V der Datenschutz = data protection / data privacy
+V untersuchen = to examine / to investigate
+V beeinflussen = to influence
+V ermöglichen = to make possible / to enable
+V zunehmen = to increase / to put on weight
+V zunehmend = increasingly / increasing
+V erheblich = considerable / considerably / significantly
+V fortgeschritten = advanced
+S Die steigenden Kosten beunruhigen viele Menschen. = The rising costs worry many people. / Rising costs are worrying many people. :: "steigend" (present participle) is happening now. "gestiegen" is finished.
+S Das ist ein häufig unterschätztes Problem. = That is a frequently underestimated problem. / This is an often underestimated problem.
+S Die im Mai veröffentlichte Studie sorgte für Aufsehen. = The study published in May caused a stir. / The study that was published in May caused a sensation. :: Everything between "die" and "Studie" describes the study.
+S Es besteht ein enger Zusammenhang zwischen Schlaf und Gedächtnis. = There is a close connection between sleep and memory. / There is a close link between sleep and memory.
+S Neue Verfahren ermöglichen genauere Ergebnisse. = New methods make more precise results possible. / New procedures enable more accurate results. / New methods enable more precise results.
+S Die Zahl der Nutzer hat erheblich zugenommen. = The number of users has increased considerably. / The number of users has increased significantly.
+S Welche Auswirkungen hat das auf den Alltag? = What effects does this have on everyday life? / What impact does that have on everyday life?
+S Der Forschung sind klare Grenzen gesetzt. = Clear limits are set on research. / There are clear limits to research.
+X Das ist ein Kind. Es schläft. (participle) => Das ist ein schlafendes Kind. :: Present participle: infinitive plus -d, then the adjective ending.
+X Der Brief, der gestern angekommen ist, liegt hier. (participle) => Der gestern angekommene Brief liegt hier. :: The past participle works as an adjective, and "gestern" goes in front of it.
+X Die Regeln, die für alle gelten, sind einfach. (participle) => Die für alle geltenden Regeln sind einfach. :: "gelten" becomes "geltend" plus an ending.
+D Diskussion nach einem Vortrag
+A: Vielen Dank für den spannenden Vortrag. Sie haben gesagt, die App erkenne Krankheiten an der Stimme? = Thank you for the fascinating talk. You said the app recognises illnesses from the voice?
+B: Sie erkennt Auffälligkeiten. Die endgültige Diagnose stellt weiterhin eine Ärztin. = It recognises irregularities. A doctor still makes the final diagnosis.
+A: Und was passiert mit den aufgenommenen Daten? = And what happens to the recorded data?
+B: Sie werden ausschließlich auf dem Gerät gespeichert. Das war uns von Anfang an wichtig. = They are stored solely on the device. That was important to us from the start.
+A: Trotzdem frage ich mich, ob ältere Menschen damit zurechtkommen. = Even so, I wonder whether older people can cope with it.
+B: Ein berechtigter Einwand. In unserer Untersuchung waren es allerdings gerade die über Siebzigjährigen, die die App am regelmäßigsten nutzten. = A fair objection. In our study, however, it was precisely the over-seventies who used the app most regularly.
+Q What does the app do? | It detects irregularities in the voice | It makes a final diagnosis | It sends data to doctors
+Q What was surprising in the study? | Older people used the app most regularly | Older people couldn't use it | The data was lost
+R Der unterschätzte Mittagsschlaf ;; Wer nach dem Essen den Kopf auf den Schreibtisch legt, gilt hierzulande schnell als faul. Zu Unrecht, wie eine an einer kleinen Hochschule durchgeführte Untersuchung nahelegt. Die Teilnehmenden mussten sich am Vormittag eine Liste von Wortpaaren einprägen. Eine Gruppe durfte anschließend bis zu fünfundvierzig Minuten schlafen, die andere sah einen Film. Bei der darauffolgenden Prüfung schnitten die ausgeschlafenen Versuchspersonen deutlich besser ab. Offenbar festigt das Gehirn neu gelernte Inhalte im Schlaf. Allerdings warnen die Forschenden vor voreiligen Schlüssen: Ein zu langer Mittagsschlaf könne den nächtlichen Schlaf stören, und wer ohnehin schlecht schlafe, solle eher darauf verzichten. Für alle anderen gilt: Zwanzig Minuten genügen.
+P What did the other group do? | Watched a film | Learned more words | Went for a walk
+P What does the study suggest? | Sleep strengthens new knowledge | Films improve memory | Long naps are best
+P Who should avoid napping? | People who sleep badly at night | Older people | People with desk jobs
+W How does a technology change our daily life? Write 7 or 8 sentences with advantages, risks and your conclusion. :: technik,technologie,app,internet,intelligenz,handy,smartphone,computer ; vorteil,ermöglicht,einerseits,hilft ; risiko,nachteil,gefahr,andererseits,datenschutz ; allerdings,jedoch,dennoch,trotzdem ; insgesamt,fazit,schluss,meinung :: Künstliche Intelligenz beeinflusst zunehmend unseren Alltag. Einerseits ermöglicht sie schnellere Übersetzungen. Andererseits bleibt der Datenschutz ein häufig unterschätztes Problem. Allerdings lassen sich viele Risiken durch klare Regeln verringern. Insgesamt überwiegen meiner Meinung nach die Vorteile.
+T participial | Participles as adjectives and long noun phrases | syntax
+what: Participles can stand in front of a noun like adjectives, and they can carry their own details with them: "die gestern veröffentlichte Studie".
+when: Mostly in newspapers, science and official texts. In conversation, a relative clause sounds more natural.
+how: Present participle (infinitive + d): active, happening at the same time: das spielende Kind. Past participle: passive or finished: das gekochte Ei. Both take normal adjective endings. To read a long phrase, find the article, jump to the noun, then read what is in between.
+table: Relative clause|Participle phrase // das Kind, das schläft|das schlafende Kind // der Brief, der geschrieben wurde|der geschriebene Brief // die Preise, die ständig steigen|die ständig steigenden Preise // das Haus, das 1900 gebaut wurde|das 1900 gebaute Haus
+ex: Vorsicht, kochendes Wasser! = Careful, boiling water!
+ex: ein gut bezahlter Beruf = a well-paid job
+ex: die von mir gelesenen Bücher = the books I have read
+mis: Das ist ein schlafende Kind. => Das ist ein schlafendes Kind. :: After "ein", the adjective shows the neuter: -es.
+mis: Ich habe ein kochendes Ei gegessen. => Ich habe ein gekochtes Ei gegessen. :: A finished result takes the past participle.
+mis: Die veröffentlichte im Mai Studie ist gut. => Die im Mai veröffentlichte Studie ist gut. :: All the details go in front of the participle.
+exc: "zu" plus present participle means "to be done": die zu lösende Aufgabe, the task to be solved.
+G Das {weinende|weinte|geweinte} Kind sucht seine Mutter. :: Happening now: infinitive plus -d.
+G Ich esse gern hart {gekochte|kochende|kochte} Eier. :: Finished: past participle.
+G Die {steigenden|gestiegen|steigende} Preise machen Sorgen. :: Plural after "die": -en.
+G Ein gut {bezahlter|bezahlte|bezahlender} Job ist selten. :: "Job" is masculine after "ein": -er. Passive meaning.
+G Die {im Mai veröffentlichte|veröffentlichte im Mai|im Mai veröffentlichende} Studie ist umstritten. :: Details go before the participle.
+G Vorsicht vor dem {bellenden|gebellten|bellende} Hund! :: Active, dative: -en.
+G Das {1890 gebaute|gebaute 1890|1890 bauende} Haus steht leer. :: Passive and finished: gebaut.
+G Die {zu lösende|lösende zu|zu gelöste} Aufgabe ist schwer. :: "zu" plus present participle: still to be done.
+G Der {verletzte|verletzende|verletzt} Spieler musste gehen. :: Passive: he was injured.
+G Wir suchen {passende|gepasste|passend} Schuhe. :: Present participle plus plural ending -e.

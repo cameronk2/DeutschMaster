@@ -1,0 +1,705 @@
+U b1-1 | Experiences and memories | Erlebnisse | I can tell a story about something that happened, in a clear order. | pluperfect
+V das Erlebnis, Erlebnisse = experience / event
+V der Unfall, Unfälle = accident
+V das Abenteuer, Abenteuer = adventure
+V die Überraschung, Überraschungen = surprise
+V der Eindruck, Eindrücke = impression
+V das Ereignis, Ereignisse = event
+V die Erinnerung, Erinnerungen = memory
+V passieren = to happen
+V erleben = to experience
+V sich erinnern = to remember
+V bemerken = to notice
+V verpassen = to miss
+V verlieren = to lose
+V sich verlaufen = to get lost
+V plötzlich = suddenly
+V schließlich = finally / in the end / eventually
+V zuerst = first / at first
+V unterwegs = on the way / on the road
+S Nachdem wir gegessen hatten, gingen wir spazieren. = After we had eaten, we went for a walk. :: The earlier event takes the past perfect (gegessen hatten), the later one the simple past.
+S Als ich ankam, war der Zug schon abgefahren. = When I arrived, the train had already left. / When I arrived, the train had already departed.
+S Ich erinnere mich gut an diesen Tag. = I remember that day well. / I remember this day well. :: "sich erinnern" goes with "an" plus the accusative.
+S Plötzlich ging das Licht aus. = Suddenly the light went out. / Suddenly the lights went out.
+S Während ich kochte, klingelte das Telefon. = While I was cooking, the phone rang.
+S Zum Glück ist niemand verletzt worden. = Luckily no one was injured. / Fortunately nobody was hurt. / Luckily nobody was injured.
+S Wir hatten uns im Wald verlaufen. = We had got lost in the forest. / We had gotten lost in the woods.
+S So etwas habe ich noch nie erlebt. = I have never experienced anything like that. / I've never experienced anything like it.
+S Bevor ich losfuhr, hatte ich alles kontrolliert. = Before I set off, I had checked everything. / Before I left, I had checked everything.
+S Schließlich haben wir den Weg doch gefunden. = In the end we found the way after all. / Finally we found the way after all.
+X Er hatte den Bus verpasst. Er ging zu Fuß. (nachdem) => Nachdem er den Bus verpasst hatte, ging er zu Fuß. / Er ging zu Fuß, nachdem er den Bus verpasst hatte. :: "nachdem" needs the earlier tense in its own clause.
+X Ich wartete auf dich. Ich las die Zeitung. (während) => Während ich auf dich wartete, las ich die Zeitung. / Ich las die Zeitung, während ich auf dich wartete. :: "während" shows that two things happen at the same time.
+X Ich hatte schon gegessen. Er kam nach Hause. (als) => Als er nach Hause kam, hatte ich schon gegessen. / Ich hatte schon gegessen, als er nach Hause kam. :: The eating was finished first, so it is in the past perfect.
+D Verpasster Flug
+A: Du siehst ja furchtbar aus! Ich dachte, du bist in Lissabon. = You look awful! I thought you were in Lisbon.
+B: Dachte ich auch. Wir haben den Flug verpasst. = So did I. We missed the flight.
+A: Wie ist das denn passiert? = How on earth did that happen?
+B: Nachdem wir schon auf der Autobahn waren, merkte Jan, dass er seinen Pass vergessen hatte. = Once we were already on the motorway, Jan noticed that he had forgotten his passport.
+A: Oh nein! Und dann seid ihr zurückgefahren? = Oh no! And then you drove back?
+B: Ja, und auf dem Rückweg gab es einen Unfall. Als wir endlich am Flughafen ankamen, war das Flugzeug seit zehn Minuten in der Luft. = Yes, and on the way back there was an accident. When we finally got to the airport, the plane had been in the air for ten minutes.
+A: Und jetzt? = And now?
+B: Jetzt fliegen wir morgen früh. Der Pass liegt schon im Auto! = Now we're flying tomorrow morning. The passport is already in the car!
+Q Why did they turn back? | Jan had forgotten his passport | There was an accident | They had the wrong airport
+Q What is happening now? | They are flying tomorrow | They are staying at home | They are driving to Lisbon
+R Die Nacht im Museum ;; Es war kurz vor sechs, als Helga Brunner sich im Keller des Stadtmuseums auf eine Bank setzte. Sie wollte sich nur kurz ausruhen, denn sie war seit dem Morgen unterwegs gewesen. Als sie die Augen wieder öffnete, war alles dunkel. Man hatte das Museum geschlossen und sie nicht bemerkt. Ihr Handy hatte sie an der Garderobe abgegeben. „Zuerst hatte ich Angst“, erzählt die 71-Jährige, „aber dann habe ich mir gedacht: So eine Führung bekommt sonst niemand.“ Mit einer Taschenlampe, die sie in einer Schublade gefunden hatte, sah sie sich in Ruhe die ganze Sammlung an. Erst als am nächsten Morgen der Hausmeister kam, konnte sie nach Hause gehen. Das Museum hat ihr inzwischen eine Jahreskarte geschenkt.
+P Why was Helga locked in? | She had fallen asleep unnoticed | She had hidden herself | She had lost her way
+P Why couldn't she phone anyone? | Her phone was in the cloakroom | The battery was empty | There was no signal in the cellar
+P How did she spend the night? | Looking at the exhibits | Sleeping on the bench | Searching for an exit
+W Tell the story of something surprising or annoying that happened to you, in 5 or 6 sentences. Use "als", "nachdem" and "plötzlich". :: als ; nachdem ; plötzlich ; hatte,war,waren ; schließlich,dann,zuerst,danach,endlich :: Letztes Jahr wollte ich nach Rom fliegen. Nachdem ich am Flughafen angekommen war, suchte ich meinen Pass. Plötzlich merkte ich, dass er zu Hause lag. Als ich ihn geholt hatte, war das Flugzeug schon weg. Schließlich bin ich mit dem Zug gefahren.
+T pluperfect | The past perfect: what had happened before | past tense
+what: The past perfect (Plusquamperfekt) shows that something happened before another moment in the past: "ich hatte gegessen", "ich war gegangen".
+when: In stories, whenever you step back in time, and nearly always in clauses with "nachdem". The later event is in the simple past or perfect.
+how: Take the perfect tense and put haben or sein into the simple past: hatte or war plus the participle.
+table: Tense|haben verb|sein verb // perfect|ich habe gelesen|ich bin gefahren // past perfect|ich hatte gelesen|ich war gefahren // Example|Er hatte alles vergessen.|Sie war schon gegangen.
+ex: Nachdem er bezahlt hatte, ging er. = After he had paid, he left.
+ex: Sie war müde, weil sie schlecht geschlafen hatte. = She was tired because she had slept badly.
+ex: Der Film hatte schon begonnen. = The film had already started.
+mis: Nachdem ich aß, ging ich ins Bett. => Nachdem ich gegessen hatte, ging ich ins Bett. :: "nachdem" needs a tense one step earlier than the main clause.
+mis: Als wir ankamen, hatte er schon gegangen. => Als wir ankamen, war er schon gegangen. :: "gehen" takes "sein", so the past perfect is "war gegangen".
+mis: Nachdem hatte er gegessen, schlief er. => Nachdem er gegessen hatte, schlief er. :: "nachdem" is a subordinate clause, so the verb goes to the end.
+exc: If the main clause is in the present, "nachdem" takes the perfect: "Nachdem ich gegessen habe, gehe ich ins Bett."
+G Nachdem er gegessen {hatte|hat|war}, schlief er ein. :: The eating came first, so use the past perfect.
+G Als ich kam, {war|hatte|ist} sie schon gegangen. :: "gehen" takes "sein": war gegangen.
+G Ich war müde, weil ich zu wenig geschlafen {hatte|war|habe gehabt}. :: "schlafen" takes "haben": hatte.
+G {Nachdem|Bevor|Während} wir getankt hatten, fuhren wir weiter. :: The refuelling came first: after.
+G {Während|Nachdem|Bis} ich duschte, klingelte es. :: Both things happened at the same time.
+G Sie zeigte mir das Bild, das sie {gemalt hatte|malt hatte|gemalt war}. :: hatte plus participle.
+G Bevor wir losfuhren, {hatten|waren|haben} wir gefrühstückt. :: The breakfast was earlier: hatten.
+G Der Bus {war|hatte|wurde} schon abgefahren. :: "abfahren" is movement: war.
+G Nachdem sie {angekommen war|angekommen hatte|ankam}, rief sie an. :: "ankommen" takes "sein".
+G Er wusste nicht, was {passiert war|passiert hatte|passieren war}. :: "passieren" takes "sein".
+
+U b1-2 | People and relationships | Menschen und Beziehungen | I can describe people in detail and talk about relationships. | relative
+V die Beziehung, Beziehungen = relationship
+V das Vertrauen = trust
+V der Streit = argument / quarrel
+V der Charakter, Charaktere = character / personality
+V die Eigenschaft, Eigenschaften = quality / characteristic / trait
+V der Verwandte, Verwandten = relative
+V die Ehe, Ehen = marriage
+V die Geduld = patience
+V sich verstehen = to get on / to get along
+V sich streiten = to argue / to quarrel
+V sich verlieben = to fall in love
+V kennenlernen = to get to know / to meet
+V vertrauen = to trust
+V sich trennen = to split up / to separate
+V ehrlich = honest
+V zuverlässig = reliable
+V neugierig = curious / nosy
+V großzügig = generous
+S Das ist die Frau, die mir geholfen hat. = That is the woman who helped me. / This is the woman who helped me. :: "die" refers to "Frau" and is the subject of its own clause.
+S Der Mann, den du gesehen hast, ist mein Onkel. = The man you saw is my uncle. / The man that you saw is my uncle. / The man whom you saw is my uncle.
+S Ich habe eine Freundin, mit der ich über alles reden kann. = I have a friend I can talk to about everything. / I have a friend with whom I can talk about everything. :: The preposition moves to the front of the clause, and "mit" takes the dative.
+S Wir verstehen uns sehr gut. = We get on very well. / We get along very well.
+S Er ist jemand, dem man vertrauen kann. = He is someone you can trust. / He is somebody you can trust.
+S Sie haben sich im Studium kennengelernt. = They met at university. / They met while studying. / They got to know each other at university.
+S Ich streite mich selten mit meiner Schwester. = I rarely argue with my sister. / I seldom argue with my sister.
+S Die Leute, deren Hund immer bellt, ziehen aus. = The people whose dog always barks are moving out.
+S Das ist alles, was ich weiß. = That is all I know. / That's everything I know. / That is everything that I know. :: After alles, nichts, etwas and vieles, use "was".
+S Sie hat mehr Geduld als ich. = She has more patience than I do. / She is more patient than me. / She has more patience than me.
+X Das ist der Kollege. Ich arbeite mit ihm. (relative clause) => Das ist der Kollege, mit dem ich arbeite. :: "mit" stays in front of the relative pronoun: mit dem.
+X Ich habe ein Buch. Es ist sehr spannend. (relative clause) => Ich habe ein Buch, das sehr spannend ist. :: "das" agrees with "Buch" and the verb goes to the end.
+X Kennst du die Frau? Sie wohnt oben. (relative clause) => Kennst du die Frau, die oben wohnt? :: "die" is the subject of the relative clause.
+D Der neue Mitbewohner
+A: Und, wie ist der Typ, der jetzt bei euch wohnt? = So, what's the guy like who lives with you now?
+B: Ganz nett. Er ist einer von denen, die immer gute Laune haben. = Quite nice. He's one of those people who are always in a good mood.
+A: Klingt doch super. = Sounds great, doesn't it?
+B: Um sechs Uhr morgens nicht. Er singt in der Küche, die direkt neben meinem Zimmer liegt. = Not at six in the morning. He sings in the kitchen, which is right next to my room.
+A: Hast du ihm das mal gesagt? = Have you told him that?
+B: Noch nicht. Er ist halt auch der Einzige, der den Müll runterbringt. = Not yet. He's also the only one who takes the rubbish down, you see.
+A: Dann kauf dir Ohrstöpsel! = Then buy yourself some earplugs!
+Q What annoys B? | The singing early in the morning | The dirty kitchen | The rubbish
+Q Why hasn't B complained? | The flatmate is useful in the household | The flatmate is always in a bad mood | B is afraid of him
+R Freundschaft im Erwachsenenalter ;; In der Schule findet man Freunde fast automatisch. Man sitzt jeden Tag nebeneinander und hat dieselben Probleme. Mit dreißig oder vierzig ist das anders. Viele Menschen, die für den Beruf umgezogen sind, kennen in ihrer neuen Stadt nur Kollegen. Eine amerikanische Studie, die viel diskutiert wurde, kommt zu dem Ergebnis, dass man ungefähr zweihundert gemeinsame Stunden braucht, bis aus einem Bekannten ein enger Freund wird. So viel Zeit hat kaum jemand übrig. Was hilft? Psychologen empfehlen feste Termine: ein Chor, eine Laufgruppe, ein Kochabend, an dem immer dieselben Leute teilnehmen. Entscheidend ist nicht, dass man besonders interessant ist. Entscheidend ist, dass man wiederkommt.
+P Why is it easier to make friends at school? | You see each other every day | Children are more honest | There are more clubs
+P What do psychologists recommend? | Regular activities with the same people | Meeting as many people as possible | Looking up old friends
+P What is the main message? | Regularity matters more than being interesting | Adults don't need friends | Colleagues make the best friends
+W Describe someone who is important to you in 5 or 6 sentences. Use at least two relative clauses. :: der,die,das,den,dem ; kennengelernt,kenne,kennen ; ehrlich,zuverlässig,neugierig,großzügig,nett,lustig,geduldig,ruhig,offen ; weil,obwohl,wenn,dass :: Meine Freundin Ida ist eine Frau, die immer ehrlich ist. Wir haben uns in einem Kurs kennengelernt, den ich fast abgebrochen hätte. Sie ist zuverlässig und sehr lustig. Wenn ich ein Problem habe, rufe ich sie an.
+T relative | Relative clauses: the man who ... | subordinate clauses
+what: A relative clause gives more information about a noun. It starts with a relative pronoun (der, die, das and so on), and its verb goes to the end.
+when: To describe or identify people and things: "der Mann, der dort steht". In German you can never leave the pronoun out, although English often does.
+how: Gender and number come from the noun it refers to. The case comes from its job inside the relative clause. A preposition goes in front of the pronoun. Always use commas.
+table: |masculine|feminine|neuter|plural // nominative|der|die|das|die // accusative|den|die|das|die // dative|dem|der|dem|denen // genitive|dessen|deren|dessen|deren
+ex: Der Film, den wir gesehen haben, war toll. = The film we saw was great.
+ex: Das ist der Freund, dem ich geholfen habe. = That's the friend I helped.
+ex: Die Stadt, in der ich wohne, ist klein. = The town I live in is small.
+mis: Das ist der Mann, wer hier wohnt. => Das ist der Mann, der hier wohnt. :: Use der, die or das, not "wer", for "who" in a relative clause.
+mis: Der Film, der ich gesehen habe, war gut. => Der Film, den ich gesehen habe, war gut. :: Inside the clause the film is the object of "sehen", so it is accusative.
+mis: Das Haus ich gekauft habe ist alt. => Das Haus, das ich gekauft habe, ist alt. :: The pronoun can't be left out, and commas go around the clause.
+exc: After alles, nichts, etwas, or a whole idea, use "was": "Er kam zu spät, was mich ärgerte."
+G Der Mann, {der|den|dem} dort steht, ist mein Chef. :: He is the subject of the clause: der.
+G Der Mann, {den|der|dem} ich gegrüßt habe, ist mein Chef. :: He is the object of "grüßen": den.
+G Die Frau, {der|die|den} ich geholfen habe, war sehr nett. :: "helfen" takes the dative. Feminine: der.
+G Das Kind, {das|dass|den} dort spielt, ist mein Sohn. :: It refers to "das Kind": das, with one s.
+G Die Freunde, mit {denen|den|die} ich reise, kommen aus Kiel. :: Dative plural: denen.
+G Das ist alles, {was|das|dass} ich habe. :: After "alles", use "was".
+G Die Stadt, in {der|die|dem} ich wohne, ist alt. :: Location after "in", feminine dative: der.
+G Der Autor, {dessen|deren|der} Buch ich lese, lebt in Wien. :: Possession, masculine: dessen.
+G Die Leute, {die|den|denen} hier wohnen, sind nett. :: Plural subject: die.
+G Der Zug, {mit dem|mit den|mit der} ich fahre, hat Verspätung. :: "mit" plus masculine dative: dem.
+
+U b1-3 | Style, homes and descriptions | Beschreiben | I can describe things precisely with adjectives. | adjective
+V das Muster, Muster = pattern
+V der Stoff, Stoffe = fabric / material
+V das Holz, Hölzer = wood
+V die Farbe, Farben = colour / color / paint
+V der Teppich, Teppiche = carpet / rug
+V der Schrank, Schränke = cupboard / wardrobe
+V die Qualität, Qualitäten = quality
+V der Geschmack, Geschmäcker = taste
+V die Einrichtung, Einrichtungen = furnishings / decor
+V beschreiben = to describe
+V einrichten = to furnish
+V passen = to fit / to suit / to match
+V gemütlich = cosy / cozy
+V schmal = narrow / slim
+V breit = wide / broad
+V gebraucht = used / second-hand
+V modern = modern
+V hässlich = ugly
+S Ich suche einen alten Tisch aus Holz. = I am looking for an old wooden table. / I'm looking for an old table made of wood. :: After "einen", a masculine accusative adjective ends in -en.
+S Das ist ein sehr gemütliches Zimmer. = That is a very cosy room. / This is a very cozy room. :: "ein" doesn't show the gender of "das Zimmer", so the adjective does: -es.
+S Der rote Teppich passt nicht zum Sofa. = The red rug doesn't go with the sofa. / The red carpet doesn't match the sofa.
+S Sie trägt gern bunte Kleider. = She likes wearing colourful dresses. / She likes to wear colorful dresses.
+S Wir wohnen in einem alten Haus mit hohen Fenstern. = We live in an old house with high windows. / We live in an old house with tall windows.
+S Mit neuen Möbeln sieht alles anders aus. = Everything looks different with new furniture. / With new furniture everything looks different.
+S Ich trinke am liebsten kalte Milch. = I like cold milk best. / Most of all I like drinking cold milk.
+S Der große Schrank war viel zu breit. = The big wardrobe was much too wide. / The large cupboard was far too wide.
+S Sie hat einen guten Geschmack. = She has good taste.
+S Kennst du ein gutes, günstiges Restaurant? = Do you know a good, cheap restaurant? / Do you know a good, inexpensive restaurant?
+X Ich habe ein Sofa gekauft. Es ist gebraucht. (adjective + noun) => Ich habe ein gebrauchtes Sofa gekauft. :: "ein" hides the gender of "das Sofa", so the adjective shows it: -es.
+X Wir haben eine Wohnung gefunden. Sie ist hell und ruhig. (adjectives + noun) => Wir haben eine helle, ruhige Wohnung gefunden. / Wir haben eine helle und ruhige Wohnung gefunden. :: Both adjectives take the same ending.
+X Der Stuhl ist schön. Er ist aber unbequem. (obwohl) => Der Stuhl ist schön, obwohl er unbequem ist. / Obwohl der Stuhl unbequem ist, ist er schön. :: "obwohl" sends the verb to the end.
+D Auf dem Flohmarkt
+A: Schau mal, die alte Lampe da! = Look at that old lamp there!
+B: Die mit dem grünen Schirm? Die ist doch hässlich. = The one with the green shade? That's ugly.
+A: Nein, sie hat Charakter. Und sie passt zu meinem dunklen Schreibtisch. = No, it has character. And it goes with my dark desk.
+B: Entschuldigung, was soll die Lampe kosten? = Excuse me, how much is the lamp?
+C: Fünfunddreißig. Das ist echtes Messing. = Thirty-five. That's real brass.
+A: Hm, das Kabel ist aber kaputt. Sagen wir zwanzig? = Hmm, but the cable is broken. Shall we say twenty?
+C: Fünfundzwanzig, und ich gebe Ihnen eine neue Glühbirne dazu. = Twenty-five, and I'll throw in a new light bulb.
+A: Abgemacht! = Deal!
+Q How much does A pay? | 25 euros | 35 euros | 20 euros
+Q What is wrong with the lamp? | The cable is broken | The shade is missing | It isn't real brass
+R Weniger ist mehr ;; Als Vera ihre große Altbauwohnung verlassen musste, hatte sie zweiunddreißig volle Umzugskartons. Heute lebt die Grafikerin auf achtundzwanzig Quadratmetern und sagt, sie habe noch nie so gemütlich gewohnt. In dem kleinen Raum hat jedes Möbelstück mindestens zwei Aufgaben. Unter dem breiten Bett stehen flache Kisten mit warmer Winterkleidung. Der schmale Esstisch lässt sich an die Wand klappen. „Ich habe nur behalten, was ich wirklich benutze, und drei Dinge, die ich einfach schön finde“, erklärt sie. Vermisst sie nichts? Doch: eine richtige Badewanne. Dafür hat sie jetzt einen guten Grund, ihre reichen Freunde zu besuchen.
+P What is special about Vera's furniture? | It serves more than one purpose | It is very expensive | It is all new
+P What did Vera keep? | Useful things and three beautiful ones | Everything from her old flat | Only her clothes
+P What does she miss? | A bath | Her friends | Her old table
+W Describe your favourite room or an object you love, in 5 sentences. Put adjectives in front of nouns at least four times. :: große,kleine,alte,neue,schöne,helle,großes,kleines,altes,neues,schönes,großen,kleinen,alten,neuen,schönen,großer,kleiner,alter,neuer,schöner,rote,blaue,grüne ; ist,gibt,steht,liegt,hängt ; weil,denn,obwohl,wenn :: Mein Lieblingszimmer ist die kleine Küche. Dort steht ein alter Tisch aus dunklem Holz. An der Wand hängt ein buntes Bild. Ich sitze gern dort, weil es ein ruhiger Ort ist.
+T adjective | Adjective endings | adjective endings
+what: An adjective in front of a noun takes an ending. After sein, werden or finden, with no noun following, it has none: "Das Haus ist alt", but "das alte Haus".
+when: Every time an adjective stands directly in front of a noun.
+how: Ask one question: does the article already show the case and gender? If yes (der, dem, einer), the adjective only needs -e or -en. If not (ein, or no article), the adjective shows it itself: ein alter Mann, ein altes Haus, kalte Milch. After der, die or das, use -e in the nominative singular (and in the unchanged accusative feminine and neuter). Everything else is -en.
+table: Case|masculine|feminine|neuter|plural // nom.: der/ein|der alte / ein alter|die alte / eine alte|das alte / ein altes|die alten / keine alten // acc.|den alten / einen alten|die alte / eine alte|das alte / ein altes|die alten / keine alten // dat.|dem alten / einem alten|der alten / einer alten|dem alten / einem alten|den alten / keinen alten // no article (nom.)|alter|alte|altes|alte
+ex: Der kleine Hund schläft. = The little dog is sleeping.
+ex: Ein kleiner Hund schläft. = A little dog is sleeping.
+ex: Ich spiele mit dem kleinen Hund. = I'm playing with the little dog.
+mis: Das ist ein schön Haus. => Das ist ein schönes Haus. :: In front of a noun, the adjective always needs an ending.
+mis: Das Haus ist altes. => Das Haus ist alt. :: After "sein" with no noun following, there is no ending.
+mis: Mit meinem neues Auto fahre ich gern. => Mit meinem neuen Auto fahre ich gern. :: In the dative after an article, the ending is always -en.
+exc: Colours such as rosa, lila and orange take no ending in everyday use: ein rosa Hemd. "hoch" becomes "hoh-": ein hohes Haus.
+G Das ist ein {alter|alte|altes} Baum. :: "ein" hides the gender of "der Baum", so the adjective shows it: -er.
+G Der {alte|alter|alten} Baum ist krank. :: "der" already shows the case, so -e is enough.
+G Ich kaufe einen {neuen|neuer|neue} Mantel. :: Masculine accusative: -en.
+G Sie hat ein {kleines|kleine|kleinen} Kind. :: "ein" hides the gender of "das Kind": -es.
+G Wir sitzen in dem {schönen|schöne|schönes} Garten. :: Dative after an article: -en.
+G Die {roten|rote|roter} Schuhe sind teuer. :: Plural after "die": -en.
+G Ich trinke gern {starken|starker|starke} Kaffee. :: No article, masculine accusative: the adjective ends like "den".
+G Er wohnt in einer {großen|große|großer} Stadt. :: Dative after an article: -en.
+G {Frisches|Frische|Frischer} Brot schmeckt am besten. :: No article, neuter nominative: the adjective ends like "das".
+G Das Zimmer ist {groß|großes|große}. :: After "sein" with no noun, there is no ending.
+
+U b1-4 | Opinions and the media | Meinungen und Medien | I can give my opinion, agree, disagree and explain why. | infinitive
+V die Meinung, Meinungen = opinion
+V die Nachricht, Nachrichten = message / news
+V die Zeitung, Zeitungen = newspaper
+V die Werbung = advertising / advertisement
+V der Vorteil, Vorteile = advantage
+V der Nachteil, Nachteile = disadvantage
+V die Gesellschaft, Gesellschaften = society / company
+V das Beispiel, Beispiele = example
+V zustimmen = to agree
+V behaupten = to claim / to maintain
+V überzeugen = to convince / to persuade
+V vorschlagen = to suggest / to propose
+V versuchen = to try / to attempt
+V vermeiden = to avoid
+V öffentlich = public / publicly
+V möglich = possible
+V meiner Meinung nach = in my opinion
+V einverstanden = agreed / in agreement
+S Ich finde es wichtig, Nachrichten zu lesen. = I think it's important to read the news. / I find it important to read the news. / I think it is important to read news.
+S Meiner Meinung nach gibt es zu viel Werbung. = In my opinion there is too much advertising. / In my opinion, there are too many adverts. :: "Meiner Meinung nach" takes first place, so the verb follows.
+S Ich bin der Meinung, dass er recht hat. = I am of the opinion that he is right. / I think that he is right. / I believe he is right.
+S Es ist schwierig, eine gute Lösung zu finden. = It is difficult to find a good solution. / It's hard to find a good solution.
+S Da stimme ich dir nicht zu. = I don't agree with you there. / I disagree with you there. / I don't agree with you on that.
+S Ein Vorteil ist, dass man viel Zeit spart. = One advantage is that you save a lot of time. / An advantage is that you save a lot of time.
+S Ich habe vergessen, dich anzurufen. = I forgot to call you. / I forgot to phone you. :: With separable verbs, "zu" goes between the prefix and the verb: anzurufen.
+S Er versucht, weniger fernzusehen. = He is trying to watch less TV. / He tries to watch less TV.
+S Einerseits ist es praktisch, andererseits ist es teuer. = On the one hand it is practical, on the other hand it is expensive. / On the one hand it's practical, on the other it's expensive.
+S Hast du Lust, heute Abend auszugehen? = Do you feel like going out tonight? / Do you fancy going out this evening? / Do you feel like going out this evening?
+X Ich rufe dich morgen an. Ich verspreche es dir. (zu) => Ich verspreche dir, dich morgen anzurufen. :: Same subject in both parts, so use an infinitive with "zu".
+X Soziale Medien sind nützlich. Man verliert viel Zeit. (obwohl) => Soziale Medien sind nützlich, obwohl man viel Zeit verliert. / Obwohl man viel Zeit verliert, sind soziale Medien nützlich. :: The contrast clause ends with its verb.
+X Er lernt jeden Tag. Er will die Prüfung bestehen. (um ... zu) => Er lernt jeden Tag, um die Prüfung zu bestehen. :: "um ... zu" expresses a purpose when the subject is the same.
+D Handys in der Schule
+A: Hast du gelesen? Die Schule will Handys komplett verbieten. = Have you read this? The school wants to ban mobile phones completely.
+B: Endlich! Ich finde es gut, dass die Kinder in der Pause wieder miteinander reden. = At last! I think it's good that the children will talk to each other at break again.
+A: Aber sie müssen doch lernen, damit umzugehen. Mit einem Verbot lernt man nichts. = But they need to learn how to handle them. You don't learn anything from a ban.
+B: Da hast du teilweise recht. Aber im Unterricht stören sie einfach. = You're partly right there. But in lessons they are simply a distraction.
+A: Im Unterricht, einverstanden. In der Pause sehe ich das anders. = In lessons, agreed. At break I see it differently.
+B: Und was schlägst du vor? = And what do you suggest?
+A: Erst ab Klasse neun erlauben, und dann nur draußen. = Only allow them from year nine, and then only outside.
+B: Damit könnte ich leben. = I could live with that.
+Q What do both agree on? | Phones disturb lessons | Phones should be banned completely | Children talk too much
+Q What is A's suggestion? | Phones for older pupils, outdoors only | Phones in all breaks | No phones at all
+R Eine Woche ohne Nachrichten ;; Der Journalist Emil Harding wollte wissen, wie es sich anfühlt, eine Woche lang keine Nachrichten zu lesen. Ausgerechnet er, der sonst schon vor dem Aufstehen drei Zeitungen auf dem Handy durchsieht. „Die ersten beiden Tage waren schrecklich“, schreibt er. „Ich hatte ständig das Gefühl, etwas Wichtiges zu verpassen.“ Am vierten Tag fiel ihm auf, dass er besser schlief und sich länger konzentrieren konnte. Trotzdem ist er nicht der Meinung, dass man ganz auf Nachrichten verzichten sollte: „Wer nichts weiß, kann auch nicht mitreden.“ Sein Vorschlag ist einfach. Er liest jetzt einmal am Tag, dafür gründlich, und hat alle Push-Mitteilungen ausgeschaltet.
+P How did Harding feel at first? | Afraid of missing something | Relieved | Bored
+P What changed after a few days? | He slept better | He worked less | He read more books
+P What does he do now? | He reads the news once a day | He has given up news completely | He reads three newspapers before getting up
+W Do social media have more advantages or disadvantages? Give your opinion in 5 or 6 sentences, with one advantage and one disadvantage. :: meinung,finde,glaube,denke ; vorteil,einerseits ; nachteil,andererseits ; dass,weil,obwohl ; zu,um :: Meiner Meinung nach haben soziale Medien mehr Vorteile. Ein Vorteil ist, dass man leicht Kontakt halten kann. Ein Nachteil ist, dass man viel Zeit verliert. Es ist wichtig, das Handy manchmal auszuschalten.
+T infinitive | Infinitive with zu, um ... zu and ohne ... zu | infinitive clauses
+what: After many verbs, nouns and adjectives, a second verb takes "zu" and goes to the end: "Ich versuche, mehr zu schlafen."
+when: After verbs such as versuchen, vergessen, anfangen, vorhaben, and expressions such as "es ist wichtig" or "ich habe Lust". Use "um ... zu" for a purpose, "ohne ... zu" for "without doing" and "statt ... zu" for "instead of doing".
+how: The infinitive goes last with "zu" in front of it. With separable verbs, "zu" goes in the middle: aufzustehen. The subject must be the same in both parts, otherwise use "dass" or "damit".
+table: Structure|Example // zu|Ich habe vor, früher zu gehen. // separable|Ich habe vor, früher aufzustehen. // um ... zu|Ich spare, um zu reisen. // ohne ... zu|Er ging, ohne zu grüßen. // statt ... zu|Statt zu lernen, schlief er. // no zu|Ich muss gehen. Ich lasse ihn warten.
+ex: Es macht Spaß, zu kochen. = Cooking is fun.
+ex: Sie geht, ohne etwas zu sagen. = She leaves without saying anything.
+ex: Ich fange an, alles zu verstehen. = I'm starting to understand everything.
+mis: Ich versuche zu früher aufstehen. => Ich versuche, früher aufzustehen. :: "zu" goes between the prefix and the verb of a separable verb.
+mis: Ich lerne Deutsch für in Wien zu arbeiten. => Ich lerne Deutsch, um in Wien zu arbeiten. :: "in order to" is "um ... zu", never "für".
+mis: Ich möchte zu gehen. => Ich möchte gehen. :: Modal verbs never take "zu".
+exc: helfen, lernen, hören, sehen and lassen are often used without "zu": "Ich lerne schwimmen."
+G Ich habe vergessen, das Licht {auszuschalten|zu ausschalten|ausschalten}. :: "zu" goes inside a separable verb.
+G Er spart Geld, {um|für|damit} ein Auto zu kaufen. :: Purpose with the same subject: um ... zu.
+G Es ist wichtig, genug {zu schlafen|schlafen|geschlafen}. :: After "es ist wichtig", use "zu".
+G Sie ging, {ohne|statt dass|um} sich zu verabschieden. :: "without saying goodbye": ohne ... zu.
+G Ich kann heute nicht {kommen|zu kommen|gekommen}. :: No "zu" after a modal verb.
+G Ich spreche laut, {damit|um|dass} du mich verstehst. :: Two different subjects, so use "damit".
+G Hast du Lust, {mitzukommen|zu mitkommen|mitkommen zu}? :: "zu" goes inside: mitzukommen.
+G {Statt|Ohne|Um} zu arbeiten, spielt er am Handy. :: "instead of working": statt ... zu.
+G Ich höre auf {zu rauchen|rauchen|rauche}. :: "aufhören" takes "zu".
+G Wir haben vor, ans Meer {zu fahren|fahren|gefahren}. :: "vorhaben" takes "zu".
+
+U b1-5 | Wishes, advice and what if | Wünsche und Träume | I can be polite, give advice and talk about imaginary situations. | konjunktiv2
+V der Wunsch, Wünsche = wish
+V der Traum, Träume = dream
+V der Rat = advice / piece of advice
+V die Möglichkeit, Möglichkeiten = possibility / opportunity
+V die Entscheidung, Entscheidungen = decision
+V das Glück = luck / happiness
+V die Zukunft = future
+V das Problem, Probleme = problem
+V die Lösung, Lösungen = solution
+V träumen = to dream
+V sich wünschen = to wish for / to want
+V empfehlen = to recommend
+V gewinnen = to win
+V sich entscheiden = to decide
+V ändern = to change
+V reich = rich
+V höflich = polite
+V unbedingt = absolutely / definitely
+S Wenn ich mehr Zeit hätte, würde ich reisen. = If I had more time, I would travel. :: Unreal situations: "hätte" in the wenn clause, "würde" plus infinitive in the main clause.
+S Könnten Sie mir bitte helfen? = Could you help me, please? / Could you please help me?
+S An deiner Stelle würde ich mit ihm reden. = If I were you, I would talk to him. / In your place I would talk to him. / If I were you I'd speak to him.
+S Ich hätte gern ein Kilo Tomaten. = I would like a kilo of tomatoes. / I'd like a kilo of tomatoes, please.
+S Du solltest mehr schlafen. = You should sleep more. / You ought to sleep more.
+S Es wäre schön, wenn du kommen könntest. = It would be nice if you could come. / It would be lovely if you could come.
+S Was würdest du mit einer Million Euro machen? = What would you do with a million euros?
+S Ich wünschte, ich könnte besser singen. = I wish I could sing better.
+S Wenn das Wetter besser wäre, könnten wir draußen essen. = If the weather were better, we could eat outside. / If the weather was better, we could eat outside.
+S Wir sollten uns bald entscheiden. = We should decide soon. / We ought to decide soon.
+X Ich habe kein Auto. Ich fahre nicht ans Meer. (unreal wenn) => Wenn ich ein Auto hätte, würde ich ans Meer fahren. / Ich würde ans Meer fahren, wenn ich ein Auto hätte. :: Turn reality around: no car now, so "hätte".
+X Er ist nicht hier. Er kann uns nicht helfen. (unreal wenn) => Wenn er hier wäre, könnte er uns helfen. / Er könnte uns helfen, wenn er hier wäre. :: "ist" becomes "wäre" and "kann" becomes "könnte".
+X Sag mir die Uhrzeit! (polite question) => Könnten Sie mir bitte die Uhrzeit sagen? / Könntest du mir bitte die Uhrzeit sagen? / Könnten Sie mir die Uhrzeit sagen? :: "könnten" turns a command into a polite request.
+D Ein guter Rat
+A: Ich habe zwei Angebote: eins in Zürich und eins hier. = I have two offers: one in Zurich and one here.
+B: Wow! Und wo würdest du lieber arbeiten? = Wow! And where would you rather work?
+A: In Zürich würde ich fast doppelt so viel verdienen. Aber ich müsste alles hier aufgeben. = In Zurich I would earn almost twice as much. But I'd have to give up everything here.
+B: Wenn ich du wäre, würde ich erst mal ein Wochenende hinfahren. = If I were you, I'd go there for a weekend first.
+A: Und wenn es mir gefällt? = And if I like it?
+B: Dann hättest du deine Antwort. Und wenn nicht, auch. = Then you'd have your answer. And if not, you'd have it too.
+A: Du solltest Beraterin werden. = You should become a consultant.
+B: Könnte ich machen, wenn ich nicht so faul wäre. = I could do, if I weren't so lazy.
+Q What does B advise? | To visit Zurich first | To accept the job in Zurich | To stay here
+Q What is the disadvantage of Zurich? | A would have to leave everything behind | The salary is low | B doesn't like the city
+R Was wäre, wenn ... ? ;; Wir haben Menschen in der Fußgängerzone gefragt, was sie tun würden, wenn sie ein ganzes Jahr frei hätten und Geld keine Rolle spielte. Frau Adler, 58, müsste nicht lange überlegen: „Ich würde endlich Klavier lernen. Das wollte ich schon als Kind, aber wir hatten kein Geld dafür.“ Herr Osman, Vater von drei Kindern, lacht: „Schlafen! Ich würde drei Monate nur schlafen.“ Die sechzehnjährige Kim würde mit dem Zug bis nach Japan fahren, „oder jedenfalls so weit, wie es geht“. Am meisten überraschte uns ein junger Bäcker. Er würde genau dasselbe machen wie jetzt, sagte er. Nur würde er um acht anfangen und nicht um zwei Uhr nachts.
+P Why didn't Frau Adler learn the piano as a child? | Her family couldn't afford it | She had no talent | She didn't want to
+P What would the baker change? | His working hours | His job | His home town
+P What was the question? | What would you do with a free year? | What is your dream job? | Where would you like to live?
+W Imagine you win a year off with full pay. Write 5 or 6 sentences about what you would do. :: wenn ; würde,würden ; hätte,wäre,könnte,müsste ; zuerst,dann,danach,außerdem,vielleicht :: Wenn ich ein Jahr frei hätte, würde ich zuerst nach Österreich reisen. Dort könnte ich jeden Tag Deutsch sprechen. Danach würde ich ein Buch schreiben. Es wäre schön, wenn meine Freunde mich besuchen würden.
+T konjunktiv2 | Konjunktiv II: would, could, should | konjunktiv
+what: The Konjunktiv II describes things that are not real: wishes, polite requests, advice and "what if" situations.
+when: Polite requests (könnten Sie, ich hätte gern), advice (du solltest, an deiner Stelle würde ich) and unreal conditions (wenn ich Zeit hätte).
+how: For most verbs use würde plus infinitive. For sein, haben and the modal verbs, use the short forms: wäre, hätte, könnte, müsste, dürfte, sollte, wollte.
+table: Person|werden|sein|haben|können // ich|würde|wäre|hätte|könnte // du|würdest|wärst|hättest|könntest // er / sie / es|würde|wäre|hätte|könnte // wir|würden|wären|hätten|könnten // ihr|würdet|wärt|hättet|könntet // sie / Sie|würden|wären|hätten|könnten
+ex: Ich würde gern mitkommen. = I would like to come along.
+ex: Wenn ich reich wäre, hätte ich ein Boot. = If I were rich, I would have a boat.
+ex: Dürfte ich Sie etwas fragen? = Might I ask you something?
+mis: Wenn ich hatte Zeit, ich würde kommen. => Wenn ich Zeit hätte, würde ich kommen. :: Unreal "had" is "hätte" and goes to the end. The main clause then starts with its verb.
+mis: Ich würde habe gern einen Kaffee. => Ich hätte gern einen Kaffee. :: "would have" for wishes is simply "hätte".
+mis: Wenn ich wäre du, würde ich gehen. => Wenn ich du wäre, würde ich gehen. :: The verb goes to the end of the wenn clause.
+exc: A few strong verbs keep a common short form: "ich käme", "es ginge", "ich wüsste gern".
+G Wenn ich Zeit {hätte|hatte|habe}, würde ich kommen. :: Unreal condition: hätte with an umlaut.
+G Ich {würde|wurde|werde} gern in Wien leben. :: "would" is "würde" with an umlaut.
+G Wenn er hier {wäre|war|ist}, könnte er helfen. :: Unreal: wäre.
+G {Könnten|Konnten|Können würden} Sie mir bitte helfen? :: Polite request: könnten.
+G Du {solltest|solltet|würdest} zum Arzt gehen. :: Advice: du solltest.
+G Ich {hätte|wäre|würde} gern einen Tee. :: "Ich hätte gern" is the polite way to order.
+G Wenn ich du {wäre|hätte|würde}, würde ich warten. :: "If I were you": wäre.
+G An deiner Stelle {würde ich|ich würde|wäre ich} nichts sagen. :: The phrase takes first place, so the verb is next.
+G Wenn wir mehr Geld hätten, {müssten|mussten|müssen} wir nicht sparen. :: Unreal: müssten with an umlaut.
+G Es {wäre|hätte|würde} besser, wenn du bliebst. :: "It would be" is "es wäre".
+
+U b1-6 | How things are made | Wie etwas gemacht wird | I can describe processes and say what is done, without saying who does it. | passive
+V die Herstellung = production / manufacture
+V die Fabrik, Fabriken = factory
+V das Material, Materialien = material
+V die Maschine, Maschinen = machine
+V das Ergebnis, Ergebnisse = result
+V der Schritt, Schritte = step
+V die Umwelt = environment
+V der Strom = electricity / power
+V die Verpackung, Verpackungen = packaging
+V herstellen = to produce / to manufacture / to make
+V verwenden = to use
+V erfinden = to invent
+V reparieren = to repair / to fix
+V bauen = to build
+V liefern = to deliver
+V trennen = to separate / to sort
+V täglich = daily
+V sorgfältig = careful / carefully
+S Hier werden Fahrräder repariert. = Bicycles are repaired here. / Bikes are repaired here.
+S Das Haus wurde 1920 gebaut. = The house was built in 1920. :: German gives the year with no preposition, or with "im Jahr".
+S Das Paket wird morgen geliefert. = The parcel will be delivered tomorrow. / The package will be delivered tomorrow. / The parcel is being delivered tomorrow.
+S Der Müll muss getrennt werden. = The rubbish has to be separated. / The waste must be sorted. / The rubbish must be sorted. / The trash has to be separated.
+S Käse wird aus Milch gemacht. = Cheese is made from milk. / Cheese is made of milk.
+S In Österreich wird Deutsch gesprochen. = German is spoken in Austria. / In Austria German is spoken.
+S Das Bild wurde von einem Kind gemalt. = The picture was painted by a child. :: The person who does it follows "von" plus the dative.
+S Mein Auto ist noch nicht repariert worden. = My car hasn't been repaired yet. / My car has not been repaired yet. :: In the passive perfect, "geworden" shortens to "worden".
+S Wann wurde das Telefon erfunden? = When was the telephone invented? / When was the phone invented?
+S Hier darf nicht geraucht werden. = Smoking is not allowed here. / You are not allowed to smoke here.
+X Man baut hier eine Schule. (passive) => Hier wird eine Schule gebaut. / Eine Schule wird hier gebaut. :: The object "eine Schule" becomes the subject.
+X Der Mechaniker repariert das Auto. (passive) => Das Auto wird vom Mechaniker repariert. / Das Auto wird von dem Mechaniker repariert. :: The person doing it follows "von" plus dative.
+X Man muss die Rechnung bezahlen. (passive) => Die Rechnung muss bezahlt werden. :: With a modal verb: participle plus "werden" at the end.
+D Führung durch die Rösterei
+A: Hier wird der Kaffee angeliefert, meistens aus Äthiopien und Kolumbien. = This is where the coffee is delivered, mostly from Ethiopia and Colombia.
+B: Die Bohnen sind ja noch grün! = The beans are still green!
+A: Genau. Sie werden erst hier geröstet, bei etwa zweihundert Grad. = Exactly. They are only roasted here, at about two hundred degrees.
+B: Und wie lange dauert das? = And how long does that take?
+A: Etwa fünfzehn Minuten. In großen Fabriken wird das in drei Minuten gemacht, aber dann schmeckt er bitter. = About fifteen minutes. In big factories it's done in three minutes, but then it tastes bitter.
+B: Wird er danach sofort verpackt? = Is it packed straight afterwards?
+A: Nein, er muss erst einen Tag ruhen. Dann wird er von Hand abgefüllt. = No, it has to rest for a day first. Then it is filled into bags by hand.
+Q Why does coffee from big factories taste bitter? | It is roasted too quickly | The beans are green | It rests too long
+Q What happens straight after roasting? | The coffee rests for a day | The coffee is packed | The coffee is delivered
+R Der Weg einer Jeans ;; Eine Jeans hat oft schon fünfzigtausend Kilometer hinter sich, bevor sie im Laden verkauft wird. Die Baumwolle wird zum Beispiel in Indien geerntet und in der Türkei zu Garn verarbeitet. In China wird der Stoff gefärbt, in Bangladesch wird die Hose genäht. Für eine einzige Jeans werden bei der Herstellung mehrere tausend Liter Wasser verbraucht. Inzwischen gibt es Firmen, die es anders machen wollen: Dort wird mit weniger Wasser gefärbt und in der Nähe produziert. Solche Hosen sind teurer. Am besten für die Umwelt ist aber die Jeans, die gar nicht erst hergestellt werden muss, nämlich die, die schon im Schrank liegt.
+P Where are the trousers in the example sewn? | In Bangladesh | In China | In Turkey
+P What are some companies doing differently? | They use less water | They sell more cheaply | They produce in India
+P Which jeans are best for the environment? | The ones you already own | Expensive ones | New ones from nearby
+W Explain how something is made or done, for example a dish you cook, in 5 sentences. Use the passive at least three times. :: wird,werden ; zuerst,dann,danach,zum,schließlich ; ge,gekocht,geschnitten,gemacht :: Zuerst wird das Gemüse gewaschen und klein geschnitten. Dann werden die Zwiebeln gebraten. Danach wird alles mit Wasser gekocht. Zum Schluss wird die Suppe mit Salz gewürzt.
+T passive | The passive with werden | passive
+what: The passive puts the focus on what happens, not on who does it. The object of the active sentence becomes the subject.
+when: For processes, rules, news and whenever the person doing it is unknown or unimportant.
+how: A form of werden plus the past participle at the end. Use "von" plus dative for the person who does it, and "durch" plus accusative for a cause or means. In the perfect, use "ist ... worden".
+table: Tense|Example // present|Das Haus wird gebaut. // simple past|Das Haus wurde gebaut. // perfect|Das Haus ist gebaut worden. // with modal|Das Haus muss gebaut werden. // future|Das Haus wird gebaut werden.
+ex: Die Tür wird um acht geöffnet. = The door is opened at eight.
+ex: Er wurde gestern operiert. = He was operated on yesterday.
+ex: Das Problem kann gelöst werden. = The problem can be solved.
+mis: Das Haus ist gebaut in 1990. => Das Haus wurde 1990 gebaut. :: An action in the past needs "wurde", and years take no "in".
+mis: Der Brief wurde bei meiner Mutter geschrieben. => Der Brief wurde von meiner Mutter geschrieben. :: "by" a person is "von", not "bei".
+mis: Das Auto ist repariert geworden. => Das Auto ist repariert worden. :: In the passive it is always "worden", without ge-.
+exc: "Die Tür ist geöffnet" (sein) describes a state. "Die Tür wird geöffnet" (werden) describes the action.
+G Hier {wird|ist|hat} ein neues Hotel gebaut. :: An ongoing action: wird + participle.
+G Das Buch {wurde|würde|war} 1950 geschrieben. :: Past passive: wurde, without an umlaut.
+G Die Briefe {werden|wird|sind} jeden Tag gebracht. :: Plural subject and a repeated action: werden.
+G Das Fenster muss geputzt {werden|worden|sein werden}. :: Modal passive: participle plus werden.
+G Der Roman wurde {von|bei|mit} einer Lehrerin geschrieben. :: The person who does it follows "von".
+G Das Auto ist schon verkauft {worden|geworden|werden}. :: Passive perfect: worden.
+G Wo {werden|wird|wurdet} diese Schuhe hergestellt? :: "Schuhe" is plural: werden.
+G Die Stadt wurde {durch|von dem|mit} ein Feuer zerstört. :: A cause with the accusative: durch.
+G Hier wird nicht {geraucht|rauchen|rauchend}. :: Passive without a subject: participle.
+G Der Dieb {wurde|hat|ist} gestern gefasst. :: He did not do it himself: passive wurde.
+
+U b1-7 | Weather, nature and climate | Natur und Klima | I can explain causes and consequences and talk about the environment. | genitive
+V das Gewitter, Gewitter = thunderstorm
+V der Regen = rain
+V der Schnee = snow
+V die Hitze = heat
+V der Berg, Berge = mountain
+V der Fluss, Flüsse = river
+V die Küste, Küsten = coast
+V der Klimawandel = climate change
+V die Ursache, Ursachen = cause
+V die Folge, Folgen = consequence / result / episode
+V der Schutz = protection
+V schützen = to protect
+V verbrauchen = to use up / to consume
+V steigen = to rise / to climb
+V verursachen = to cause
+V trocken = dry
+V feucht = damp / humid
+V gefährlich = dangerous
+S Wegen des Regens bleiben wir zu Hause. = Because of the rain we are staying at home. / We are staying at home because of the rain. :: "wegen" takes the genitive, and masculine nouns add -s or -es.
+S Trotz der Hitze sind wir gewandert. = Despite the heat we went hiking. / In spite of the heat we went hiking.
+S Das ist das Auto meines Bruders. = That is my brother's car. / This is my brother's car.
+S Während des Sommers regnet es hier kaum. = It hardly rains here during the summer. / During the summer it hardly ever rains here.
+S Die Folgen des Klimawandels sind überall sichtbar. = The consequences of climate change are visible everywhere. / The effects of climate change are visible everywhere.
+S Statt eines Autos kaufte sie ein Fahrrad. = Instead of a car she bought a bicycle. / Instead of a car, she bought a bike.
+S Am Ende des Tages waren alle müde. = At the end of the day everyone was tired. / At the end of the day everybody was tired.
+S Die Temperatur ist um zwei Grad gestiegen. = The temperature has risen by two degrees. / The temperature rose by two degrees. :: "um" shows the amount of the change.
+S Wir müssen weniger Energie verbrauchen. = We have to use less energy. / We must use less energy. / We need to consume less energy.
+S Außerhalb der Stadt ist die Luft besser. = Outside the city the air is better. / The air is better outside the city.
+X Es war kalt. Wir haben gebadet. (trotz) => Trotz der Kälte haben wir gebadet. / Wir haben trotz der Kälte gebadet. :: "trotz" needs a noun in the genitive: die Kälte becomes der Kälte.
+X Es gab ein Gewitter. Der Flug fiel aus. (wegen) => Wegen des Gewitters fiel der Flug aus. / Wegen eines Gewitters fiel der Flug aus. / Der Flug fiel wegen des Gewitters aus. :: "wegen" plus genitive replaces a "weil" clause.
+X Es regnet nicht. Die Felder sind trocken. (weil) => Weil es nicht regnet, sind die Felder trocken. / Die Felder sind trocken, weil es nicht regnet. :: The verb "regnet" goes to the end.
+D Die Wetterwarnung
+A: Hast du die Warnung gesehen? Am Nachmittag sollen schwere Gewitter kommen. = Did you see the warning? There are supposed to be severe thunderstorms this afternoon.
+B: Und was ist mit unserer Wanderung? = And what about our hike?
+A: Auf den Berg gehe ich heute nicht. Das ist zu gefährlich. = I'm not going up the mountain today. It's too dangerous.
+B: Wegen ein bisschen Regen? = Because of a bit of rain?
+A: Nicht wegen des Regens, wegen der Blitze! Oben gibt es keinen Schutz. = Not because of the rain, because of the lightning! There's no shelter up there.
+B: Na gut. Dann laufen wir unten am Fluss entlang, solange es trocken ist. = All right. Then we'll walk along the river down here while it's dry.
+A: Einverstanden. Und spätestens um zwei sind wir zurück. = Agreed. And we'll be back by two at the latest.
+Q Why won't A go up the mountain? | Because of the lightning | Because of the heat | Because of the river
+Q What do they decide? | To walk along the river | To stay at home | To go up earlier
+R Schwamm statt Beton ;; Wenn es in einer Großstadt stark regnet, kann das Wasser oft nirgends hin. Straßen und Plätze sind aus Beton, und die Kanäle sind innerhalb weniger Minuten voll. Gleichzeitig vertrocknen im Hochsommer wegen der Hitze die Bäume. Stadtplaner haben deshalb eine Idee entwickelt, die beide Probleme lösen soll: die Schwammstadt. Statt das Regenwasser möglichst schnell loszuwerden, wird es gespeichert, zum Beispiel auf begrünten Dächern, in Parks oder unter den Straßen. In trockenen Wochen steht es den Pflanzen zur Verfügung. Durch die Verdunstung wird außerdem die Luft kühler. Trotz der hohen Kosten setzen immer mehr Städte auf dieses Prinzip, denn die Schäden eines einzigen Hochwassers sind meistens teurer.
+P What is the idea of a "sponge city"? | Storing rainwater | Getting rid of water quickly | Building more canals
+P Which two problems does it solve? | Flooding and drought | Noise and traffic | Cold and wind
+P Why do cities pay for it? | Flood damage costs more | It is cheap | The law requires it
+W How is the climate changing where you live, and what can people do? Write 5 or 6 sentences. Use "wegen" or "trotz". :: wegen,trotz ; klima,wetter,umwelt,hitze,regen,klimawandel ; weil,dass,wenn,obwohl ; kann,können,sollte,sollten,muss,müssen :: In meiner Stadt sind die Sommer heißer geworden. Wegen der Hitze sterben viele Bäume. Man sollte mehr Parks bauen, weil sie die Luft kühlen. Trotz der Kosten ist das wichtig.
+T genitive | The genitive: of, because of, despite | genitive
+what: The genitive shows belonging ("the car of my brother") and follows certain prepositions.
+when: For possession in careful or written German, and after wegen, trotz, während, statt, innerhalb and außerhalb. In everyday speech, people often use "von" plus dative instead.
+how: Masculine and neuter: des or eines, and the noun adds -s (or -es for short words). Feminine and plural: der or einer, and the noun does not change. Names simply add -s, with no apostrophe: Annas Auto.
+table: |masculine|feminine|neuter|plural // the|des Mannes|der Frau|des Kindes|der Kinder // a / my|meines Mannes|meiner Frau|meines Kindes|meiner Kinder
+ex: Der Titel des Buches ist lang. = The title of the book is long.
+ex: Wegen der Kinder ziehen wir um. = We're moving because of the children.
+ex: Lauras Schwester ist Ärztin. = Laura's sister is a doctor.
+mis: Das ist Peter's Haus. => Das ist Peters Haus. :: German names take -s without an apostrophe.
+mis: Trotz dem schlechtem Wetter gingen wir. => Trotz des schlechten Wetters gingen wir. :: Standard German uses the genitive after "trotz".
+mis: Die Farbe des Auto gefällt mir. => Die Farbe des Autos gefällt mir. :: Masculine and neuter nouns add -s in the genitive.
+exc: Weak nouns take -n or -en instead of -s: des Kollegen, des Studenten. Names ending in s, x or z take an apostrophe: Hans' Auto.
+G Das ist das Büro {meines|meinem|meinen} Chefs. :: Possession, masculine: meines.
+G {Wegen|Trotz|Statt} des Staus kam ich zu spät. :: The traffic jam is the reason.
+G Trotz {des Regens|dem Regens|der Regen} gingen wir raus. :: "trotz" plus genitive masculine.
+G Während {der|die|den} Pause trinke ich Kaffee. :: Feminine genitive: der.
+G Der Vater {der|die|den} Kinder ist Koch. :: Genitive plural: der.
+G {Annas|Anna's|Annas'} Bruder heißt Tim. :: Add -s with no apostrophe.
+G Am Anfang {des Films|dem Film|des Film} war es langweilig. :: Masculine genitive plus -s.
+G {Statt|Trotz|Wegen} einer E-Mail schrieb er einen Brief. :: "instead of an e-mail".
+G Innerhalb {einer|eine|einem} Woche war alles fertig. :: Feminine genitive: einer.
+G Die Meinung meines {Kollegen|Kolleges|Kollege} ist wichtig. :: "Kollege" is a weak noun: des Kollegen.
+
+U b1-8 | Applying for a job | Bewerbung | I can apply for a job and talk about my strengths, with the right prepositions. | verbprep
+V die Bewerbung, Bewerbungen = application
+V die Stelle, Stellen = position / job
+V der Lebenslauf, Lebensläufe = CV / résumé / resume
+V das Gespräch, Gespräche = conversation / interview / talk
+V die Stärke, Stärken = strength
+V die Schwäche, Schwächen = weakness
+V die Aufgabe, Aufgaben = task / job
+V die Verantwortung = responsibility
+V der Vertrag, Verträge = contract
+V die Fähigkeit, Fähigkeiten = ability / skill
+V sich kümmern um = to look after / to take care of
+V teilnehmen an = to take part in
+V sich vorbereiten auf = to prepare for
+V leiten = to lead / to manage
+V entwickeln = to develop
+V flexibel = flexible
+V erfolgreich = successful
+V vollzeit = full-time
+S Ich interessiere mich für die Stelle als Assistentin. = I am interested in the position of assistant. / I am interested in the job as an assistant. / I'm interested in the position as assistant.
+S Worauf freust du dich am meisten? = What are you looking forward to most? / What are you most looking forward to? :: For things: wo(r) + preposition. For people: "Auf wen?"
+S Ich habe mich gut auf das Gespräch vorbereitet. = I prepared well for the interview. / I have prepared myself well for the interview.
+S Sie kümmert sich um die Kunden. = She looks after the customers. / She takes care of the customers.
+S Wir warten noch auf eine Antwort. = We are still waiting for an answer. / We are still waiting for a reply.
+S Er ist für das ganze Team verantwortlich. = He is responsible for the whole team. / He's responsible for the entire team.
+S Denkst du noch an deinen alten Job? = Do you still think about your old job?
+S Es hängt vom Gehalt ab. = It depends on the salary.
+S Zu meinen Aufgaben gehört auch die Planung. = Planning is also one of my tasks. / My tasks also include planning.
+S Ich freue mich über Ihre Einladung. = I am pleased about your invitation. / I'm happy about your invitation. / Thank you for your invitation. :: "über" for something you already have, "auf" for something to come.
+X Sie wartet auf etwas. Der Chef soll anrufen. (darauf, dass) => Sie wartet darauf, dass der Chef anruft. :: "darauf" points forward to the dass clause.
+X Ich freue mich. Ich lerne das Team kennen. (darauf ... zu) => Ich freue mich darauf, das Team kennenzulernen. :: Same subject, so "darauf" plus "zu".
+X Er hat viel Erfahrung. Er sucht schon lange eine Stelle. (obwohl) => Obwohl er viel Erfahrung hat, sucht er schon lange eine Stelle. / Er sucht schon lange eine Stelle, obwohl er viel Erfahrung hat. :: Subordinate clause first, then the main verb.
+D Anruf wegen einer Stelle
+A: Firma Solaris, Berger, guten Tag. = Solaris, Berger speaking, good afternoon.
+B: Guten Tag, mein Name ist Costa. Ich rufe wegen Ihrer Anzeige an. Ist die Stelle im Kundenservice noch frei? = Good afternoon, my name is Costa. I'm calling about your advert. Is the position in customer service still open?
+A: Ja, wir suchen noch jemanden. Haben Sie schon Erfahrung in dem Bereich? = Yes, we are still looking for someone. Do you already have experience in that area?
+B: Ich habe mich drei Jahre um die Kunden eines Reisebüros gekümmert. = I looked after the customers of a travel agency for three years.
+A: Das klingt gut. Sprechen Sie noch andere Sprachen? = That sounds good. Do you speak any other languages?
+B: Portugiesisch und Englisch. Eine Frage noch: Kann man auch in Teilzeit arbeiten? = Portuguese and English. One more question: is it possible to work part-time?
+A: Das hängt vom Team ab, aber dreißig Stunden wären möglich. Schicken Sie uns doch bis Freitag Ihre Unterlagen. = That depends on the team, but thirty hours would be possible. Do send us your documents by Friday.
+Q Where has the caller worked before? | At a travel agency | At Solaris | At a language school
+Q What should the caller do by Friday? | Send the documents | Call again | Come to an interview
+R Fehler im Vorstellungsgespräch ;; Sandra Wirth führt in ihrer Firma seit fünfzehn Jahren Bewerbungsgespräche. Worauf achtet sie? „Nicht auf die Krawatte“, sagt sie und lacht. „Mich interessiert, ob jemand sich mit unserer Firma beschäftigt hat.“ Der häufigste Fehler sei, dass Bewerber auf die Frage nach ihren Schwächen auswendig gelernte Sätze antworten. „Wenn mir noch einer erzählt, er sei zu perfektionistisch, schreie ich.“ Besser sei es, über eine echte Schwierigkeit zu sprechen und zu erklären, wie man damit umgeht. Auch eigene Fragen kommen gut an. Nur nach dem Gehalt sollte man nicht als Erstes fragen. Und wenn man vor Aufregung etwas vergisst? „Sagen Sie es einfach. Nervös zu sein ist menschlich.“
+P What matters most to Sandra Wirth? | That applicants know the company | Smart clothes | A perfect CV
+P What annoys her? | Memorised answers about weaknesses | Nervous applicants | Questions about the company
+P What should you do if you forget something? | Admit it | Change the subject | Ask about the salary
+W Write a short application email of 5 or 6 sentences: which job, your experience, a strength and when you can start. :: geehrte,geehrter,hallo,liebe ; bewerbe,bewerben,interessiere,stelle ; erfahrung,gearbeitet,arbeite ; stärke,kann,zuverlässig,flexibel,erfolgreich,verantwortlich ; grüßen,grüße :: Sehr geehrte Frau Wirth, ich interessiere mich für die Stelle als Köchin. Ich habe fünf Jahre Erfahrung in Hotels. Meine Stärke ist, dass ich auch unter Stress ruhig bleibe. Ab Mai könnte ich anfangen. Mit freundlichen Grüßen, Kim Lee
+T verbprep | Verbs with fixed prepositions | prepositions
+what: Many verbs belong with one particular preposition, which decides the case. You can't translate it from English, so learn them as one unit: warten auf (to wait for).
+when: With very common verbs such as denken an, sich freuen auf, sich interessieren für, sprechen über and teilnehmen an.
+how: To refer to things, use da(r) + preposition: "Ich warte darauf." To ask about things, use wo(r) + preposition: "Worauf wartest du?" With people, keep the preposition and a pronoun: "Ich warte auf ihn. Auf wen wartest du?"
+table: Verb|Preposition + case|Meaning // warten|auf + acc.|to wait for // denken|an + acc.|to think of // sich freuen|auf + acc. / über + acc.|to look forward to / be pleased about // sich interessieren|für + acc.|to be interested in // teilnehmen|an + dat.|to take part in // abhängen|von + dat.|to depend on // träumen|von + dat.|to dream of // sich bewerben|um + acc.|to apply for
+ex: Ich denke oft an dich. = I often think of you.
+ex: Wovon träumst du? = What do you dream about?
+ex: Er nimmt an einem Kurs teil. = He is taking part in a course.
+mis: Ich warte für den Bus. => Ich warte auf den Bus. :: "to wait for" is "warten auf" plus accusative.
+mis: Was wartest du auf? => Worauf wartest du? :: German never leaves the preposition at the end. Use "worauf".
+mis: Ich bin interessiert in Kunst. => Ich interessiere mich für Kunst. :: Use the reflexive verb with "für".
+exc: Some verbs change meaning with the preposition: bestehen aus (to consist of), bestehen auf (to insist on).
+G Ich warte {auf|für|an} den Bus. :: warten auf plus accusative.
+G Sie interessiert sich {für|in|an} Politik. :: sich interessieren für.
+G {Woran|An was für|Worüber} denkst du gerade? An den Urlaub. :: denken an: woran.
+G Wir freuen uns {auf|über|für} die Ferien nächste Woche. :: Looking ahead: auf.
+G Das hängt {vom|am|auf dem} Wetter ab. :: abhängen von: vom.
+G Er kümmert sich {um|für|über} seine Mutter. :: sich kümmern um.
+G Nimmst du {an|in|bei} dem Kurs teil? :: teilnehmen an plus dative.
+G Hast du dich {um|für|zu} die Stelle beworben? :: sich bewerben um.
+G {Auf wen|Worauf|Auf wem} wartest du? Auf meinen Bruder. :: For people: preposition plus "wen".
+G Ich freue mich {darauf|darüber hin|drauf an}, dich zu sehen. :: "darauf" points ahead to the infinitive clause.
+
+U b1-9 | Plans, predictions and promises | Pläne und Vorhersagen | I can talk about the future, make predictions and give conditions. | futur
+V die Vorhersage, Vorhersagen = forecast / prediction
+V das Ziel, Ziele = goal / aim / destination
+V der Vorsatz, Vorsätze = resolution / intention
+V das Studium = studies / degree
+V die Prüfung, Prüfungen = exam / examination
+V der Erfolg, Erfolge = success
+V die Forschung, Forschungen = research
+V die Entwicklung, Entwicklungen = development
+V planen = to plan
+V vorhaben = to intend / to plan
+V versprechen = to promise
+V schaffen = to manage / to create
+V bestehen = to pass / to consist
+V verschieben = to postpone / to move
+V wahrscheinlich = probably / likely
+V vermutlich = presumably / probably
+V hoffentlich = hopefully
+V spätestens = at the latest
+S Ich werde dich nie vergessen. = I will never forget you. / I'll never forget you.
+S Morgen wird es wahrscheinlich regnen. = It will probably rain tomorrow. / Tomorrow it will probably rain.
+S Er wird wohl im Stau stehen. = He is probably stuck in traffic. / He's probably stuck in a traffic jam. :: "werden" plus "wohl" makes a guess about the present.
+S Nächstes Jahr mache ich eine Weltreise. = Next year I'm going on a trip around the world. / Next year I am travelling around the world. / I'm going on a trip around the world next year. :: With a time word, the present tense is enough for the future.
+S Hoffentlich bestehst du die Prüfung. = Hopefully you'll pass the exam. / I hope you pass the exam.
+S Falls du Hilfe brauchst, ruf mich an. = If you need help, call me. / In case you need help, call me.
+S Wir haben vor, ein Haus zu bauen. = We are planning to build a house. / We intend to build a house. / We plan to build a house.
+S Der Termin wurde auf Montag verschoben. = The appointment was postponed to Monday. / The appointment has been moved to Monday. / The appointment was moved to Monday.
+S Bis Ende Mai muss ich fertig sein. = I have to be finished by the end of May. / I must be finished by the end of May. / I have to be done by the end of May.
+S Sobald ich ankomme, schreibe ich dir. = As soon as I arrive, I'll write to you. / I'll text you as soon as I arrive. / As soon as I arrive I'll text you.
+X Du brauchst Geld. Sag mir Bescheid. (falls) => Falls du Geld brauchst, sag mir Bescheid. / Sag mir Bescheid, falls du Geld brauchst. :: "falls" (in case) sends the verb to the end.
+X Ich komme an. Ich rufe dich sofort an. (sobald) => Sobald ich ankomme, rufe ich dich an. / Ich rufe dich an, sobald ich ankomme. :: "ankommen" is joined up at the end of its clause.
+X Du übst nicht. Du schaffst es nicht. (wenn) => Wenn du nicht übst, schaffst du es nicht. / Du schaffst es nicht, wenn du nicht übst. :: The main clause starts with its verb.
+D Gute Vorsätze
+A: Und? Was sind deine Vorsätze für das neue Jahr? = So? What are your resolutions for the new year?
+B: Ich werde jeden Morgen joggen gehen. = I'm going to go jogging every morning.
+A: Das hast du letztes Jahr auch gesagt. = You said that last year as well.
+B: Diesmal werde ich es schaffen! Ich habe mir schon Schuhe gekauft. = This time I'll manage it! I've already bought some shoes.
+A: Ich wette, spätestens im Februar liegst du wieder auf dem Sofa. = I bet you'll be back on the sofa by February at the latest.
+B: Und wenn nicht? = And if not?
+A: Dann lade ich dich zum Essen ein. = Then I'll take you out for a meal.
+B: Abgemacht. Aber du wirst mitlaufen, sonst zählt es nicht! = Deal. But you're going to run with me, otherwise it doesn't count!
+Q What does A believe? | B will give up by February | B will succeed | B needs new shoes
+Q What does B win if the plan works? | A meal | A pair of shoes | A sofa
+R Wie werden wir 2050 arbeiten? ;; Niemand kennt die Zukunft, aber Forscher haben eine Vorstellung davon, wie sich die Arbeit entwickeln wird. Viele Routineaufgaben werden wahrscheinlich Maschinen übernehmen. Das bedeutet nicht unbedingt, dass es weniger Arbeit geben wird. Als vor vierzig Jahren die ersten Computer in die Büros kamen, sagte man dasselbe voraus, und das Gegenteil passierte. Sicher ist nur, dass sich Berufe schneller verändern werden. Wer heute eine Ausbildung macht, wird vermutlich mehrmals im Leben etwas Neues lernen müssen. Berufe, bei denen es um Menschen geht, wie Pflege oder Erziehung, werden dagegen kaum verschwinden. Eher werden dort Arbeitskräfte fehlen.
+P What will machines probably take over? | Routine tasks | Care work | All jobs
+P What happened when computers came into offices? | There was more work, not less | Many people lost their jobs | Nothing changed
+P Which jobs are likely to remain? | Jobs that involve people | Office jobs | Factory jobs
+W Write 5 or 6 sentences about your goals for the next year and how you will reach them. Use "werden" and one condition with "wenn" or "falls". :: werde,wird,werden ; wenn,falls,sobald ; ziel,vorhaben,vorsatz,plane,habe ; um,damit,weil :: Mein Ziel ist, bis Dezember fließend Deutsch zu sprechen. Ich werde jeden Tag zwanzig Minuten üben. Wenn ich die Prüfung bestehe, fahre ich nach Wien. Ich habe auch vor, mehr zu lesen, um neue Wörter zu lernen.
+T futur | The future with werden, and making guesses | future
+what: The future tense (Futur I) is werden plus an infinitive at the end: "Ich werde kommen." German uses it less often than English uses "will".
+when: For predictions, promises and firm intentions, and for guesses about the present ("Er wird krank sein": he's probably ill). If there is a time word such as "morgen", the present tense is more natural.
+how: werden goes in second place and the infinitive goes last. Words like wohl, wahrscheinlich and vermutlich show how sure you are.
+table: Person|werden // ich|werde // du|wirst // er / sie / es|wird // wir|werden // ihr|werdet // sie / Sie|werden
+ex: Alles wird gut. = Everything will be fine.
+ex: Das wird teuer sein. = That's probably expensive.
+ex: Morgen fahre ich los. = I'm setting off tomorrow.
+mis: Ich will dich morgen anrufen. (I will call) => Ich werde dich morgen anrufen. :: "ich will" means "I want to". The future is "ich werde".
+mis: Er werdet kommen. => Er wird kommen. :: The er form of werden is "wird".
+mis: Ich werde gehen ins Kino. => Ich werde ins Kino gehen. :: The infinitive goes to the end.
+exc: werden has three jobs: future (werde + infinitive), passive (werde + participle) and "to become" (Ich werde Arzt).
+G Ich {werde|will|würde} dir morgen das Geld geben. Versprochen! :: A promise: werde.
+G Du {wirst|werdest|wird} es schaffen. :: du wirst is irregular.
+G Morgen wird es {schneien|geschneit|schneit}. :: Future: infinitive at the end.
+G Wo ist Tom? Er {wird|hat|muss zu} wohl noch schlafen. :: A guess about now: wird wohl.
+G {Falls|Ob|Dass} es regnet, bleiben wir hier. :: A condition: in case.
+G Ihr {werdet|wird|werden} euch wundern. :: "ihr" with werden: werdet.
+G {Sobald|Bis|Bevor} ich fertig bin, komme ich nach. :: "as soon as".
+G Wir werden uns bald {wiedersehen|wiedergesehen|wieder zu sehen}. :: Bare infinitive at the end.
+G Sie hat vor, Medizin {zu studieren|studieren|studiert}. :: "vorhaben" takes "zu".
+G Warte hier, {bis|sobald|seit} ich zurückkomme! :: "until I come back".
+
+U b1-10 | Living together: culture and customs | Zusammenleben | I can link ideas in longer sentences and compare customs. | twopart
+V die Tradition, Traditionen = tradition
+V der Brauch, Bräuche = custom
+V das Fest, Feste = festival / party / celebration
+V die Gewohnheit, Gewohnheiten = habit
+V das Vorurteil, Vorurteile = prejudice
+V die Heimat = home / homeland
+V die Einladung, Einladungen = invitation
+V der Gast, Gäste = guest
+V das Missverständnis, Missverständnisse = misunderstanding
+V feiern = to celebrate
+V sich gewöhnen an = to get used to
+V begrüßen = to greet / to welcome
+V duzen = to call someone "du" / to address informally
+V sich unterscheiden = to differ
+V fremd = foreign / strange / unfamiliar
+V typisch = typical
+V üblich = usual / customary
+V sowohl ... als auch = both ... and
+S Ich spreche sowohl Englisch als auch Deutsch. = I speak both English and German.
+S Weder mein Mann noch ich essen Fleisch. = Neither my husband nor I eat meat.
+S Entweder wir feiern zu Hause oder wir gehen aus. = Either we celebrate at home or we go out.
+S Er ist nicht nur nett, sondern auch witzig. = He is not only nice but also funny. / He's not only kind but also funny.
+S Ich habe mich an das Wetter gewöhnt. = I have got used to the weather. / I've gotten used to the weather. / I got used to the weather.
+S Je länger ich hier lebe, desto besser gefällt es mir. = The longer I live here, the better I like it. / The longer I live here, the more I like it. :: The "je" part ends with its verb. After "desto" plus comparative, the verb comes next.
+S Es ist üblich, die Schuhe auszuziehen. = It is customary to take off your shoes. / It is usual to take your shoes off. / It's customary to take your shoes off.
+S Wollen wir uns duzen? = Shall we call each other "du"? / Shall we use "du"? / Shall we say "du" to each other?
+S Man sollte pünktlich kommen, sonst gilt man als unhöflich. = You should be on time, otherwise you're considered rude. / You should arrive on time, otherwise you are considered impolite.
+S Zwar ist es laut, aber die Nachbarn sind nett. = It is loud, but the neighbours are nice. / It may be noisy, but the neighbours are nice. / It is noisy, it's true, but the neighbours are nice.
+X Er spricht Türkisch. Er spricht auch Deutsch. (sowohl ... als auch) => Er spricht sowohl Türkisch als auch Deutsch. :: The two parts stand directly in front of what they join.
+X Sie trinkt keinen Kaffee. Sie trinkt keinen Tee. (weder ... noch) => Sie trinkt weder Kaffee noch Tee. :: "weder ... noch" is already negative, so "kein" disappears.
+X Man übt viel. Man wird besser. (je ... desto) => Je mehr man übt, desto besser wird man. :: je + comparative ... verb, desto + comparative + verb.
+D Zum ersten Mal eingeladen
+A: Du, ich bin am Samstag bei meinem deutschen Kollegen eingeladen. Was bringe ich mit? = Hey, I've been invited to my German colleague's on Saturday. What should I take?
+B: Entweder Blumen oder eine Flasche Wein. Beides ist üblich. = Either flowers or a bottle of wine. Both are customary.
+A: Die Einladung ist um sieben. Komme ich so um halb acht? = The invitation is for seven. Should I come at around half past seven?
+B: Lieber nicht! Fünf Minuten zu spät ist okay, eine halbe Stunde nicht. = Better not! Five minutes late is OK, half an hour isn't.
+A: Und muss ich die Schuhe ausziehen? = And do I have to take my shoes off?
+B: Das ist von Haus zu Haus verschieden. Frag einfach an der Tür. = That varies from house to house. Just ask at the door.
+A: Bei uns wäre das alles viel lockerer. = Back home that would all be much more relaxed.
+B: Keine Sorge. Je später der Abend, desto lockerer werden auch die Deutschen. = Don't worry. The later the evening, the more relaxed the Germans get too.
+Q When should A arrive? | Shortly after seven at the latest | At half past seven | Before half past six
+Q What about shoes? | It depends on the household | You must always take them off | You always keep them on
+R Du oder Sie? ;; Als die Schwedin Maja nach Stuttgart kam, war sie irritiert. In Schweden spricht fast jeder jeden mit dem Vornamen an, sowohl die Chefin als auch den Zahnarzt. In Deutschland musste sie plötzlich überlegen: Sage ich „du“ oder „Sie“? Im Buchladen, in dem sie arbeitet, duzen sich alle Kollegen, aber die Kunden siezt man. Im Café nebenan ist es genau umgekehrt: Dort wird jeder Gast geduzt. Die alte Regel, dass der Ältere das Du anbietet, gilt zwar noch, wird aber nicht mehr überall befolgt. „Einmal habe ich meinen Vermieter geduzt“, erinnert sich Maja. „Er hat weder etwas gesagt noch gelächelt.“ Ihr Rat: Im Zweifel mit „Sie“ anfangen. Wechseln kann man immer, zurück geht es kaum.
+P What confused Maja in Germany? | The choice between "du" and "Sie" | The language of the customers | The old books
+P Who are addressed with "du" in the café? | The guests | Only the colleagues | Nobody
+P What is Maja's advice? | Start with "Sie" if unsure | Always say "du" | Ask the older person's age
+W Compare a custom in your country with one in a German-speaking country. Write 5 or 6 sentences and use one two-part connector. :: sowohl,weder,entweder,zwar,nicht,je ; deutschland,österreich,schweiz,deutschen ; während,aber,dagegen,sondern,noch,desto ; üblich,typisch,feiert,feiern,brauch,tradition :: In England feiert man Weihnachten vor allem am 25. Dezember, während in Deutschland der 24. Dezember wichtiger ist. In beiden Ländern gibt es sowohl Geschenke als auch gutes Essen. Bei uns ist es üblich, Papierkronen zu tragen. Das kennt man in Deutschland nicht.
+T twopart | Two-part connectors | connectors
+what: Some linking words come in pairs and join two parts of a sentence: sowohl ... als auch (both ... and), weder ... noch (neither ... nor).
+when: To list, compare, give alternatives or balance two sides of an argument.
+how: Put each half directly in front of the part it belongs to. With "je ... desto", the je clause ends with its verb, and "desto" plus a comparative is followed directly by the main verb.
+table: Connector|Meaning // sowohl ... als auch|both ... and // weder ... noch|neither ... nor // entweder ... oder|either ... or // nicht nur ... sondern auch|not only ... but also // zwar ... aber|it's true that ... but // je ... desto|the more ... the more
+ex: Wir haben weder Zeit noch Geld. = We have neither time nor money.
+ex: Das Hotel ist zwar klein, aber schön. = The hotel is small, but nice.
+ex: Je früher, desto besser. = The earlier the better.
+mis: Ich esse weder kein Fleisch noch Fisch. => Ich esse weder Fleisch noch Fisch. :: "weder" already contains the "not".
+mis: Je mehr ich lerne, desto ich verstehe mehr. => Je mehr ich lerne, desto mehr verstehe ich. :: After "desto" comes the comparative, then the verb.
+mis: Er ist nicht nur klug, aber auch nett. => Er ist nicht nur klug, sondern auch nett. :: After "nicht nur", use "sondern auch".
+exc: "umso" can replace "desto": "Je früher, umso besser."
+G Sie spricht {sowohl|weder|zwar} Deutsch als auch Polnisch. :: sowohl ... als auch.
+G Er hat {weder|entweder|sowohl} Zeit noch Lust. :: weder ... noch.
+G Das Buch ist nicht nur spannend, {sondern|aber|als} auch lustig. :: nicht nur ... sondern auch.
+G Je mehr du übst, desto {besser wirst du|du wirst besser|besser du wirst}. :: Comparative, then verb, then subject.
+G {Entweder|Weder|Sowohl} du hilfst mir oder ich frage Jan. :: entweder ... oder.
+G Die Wohnung ist {zwar|sowohl|weder} teuer, aber sehr schön. :: zwar ... aber.
+G Je älter man {wird|ist geworden|werden}, desto ruhiger wird man. :: The je clause ends with its verb.
+G Ich mag weder Bier {noch|oder|und} Wein. :: weder ... noch.
+G Sowohl der Vater {als auch|noch auch|oder auch} die Mutter arbeiten. :: sowohl ... als auch.
+G {Je|Desto|So} schneller du kommst, desto besser. :: je ... desto.

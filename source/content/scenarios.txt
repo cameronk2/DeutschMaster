@@ -1,0 +1,257 @@
+Z restaurant | Ordering in a restaurant | Im Restaurant | Kellner Emil | m | food | Order a drink and a meal, and pay the bill.
+T Guten Abend! Haben Sie reserviert? = Good evening! Do you have a reservation? || Guten Abend, herzlich willkommen! Auf welchen Namen haben Sie reserviert? = Good evening and welcome! What name is the reservation under?
+H Say whether you have a reservation, or ask for a table. :: Nein, haben Sie einen Tisch für zwei Personen? = No, do you have a table for two? ; Ja, auf den Namen Smith. = Yes, under the name Smith.
+K ja,nein,reserviert,tisch,name,namen,person,personen,platz
+Y nein => Kein Problem, am Fenster ist noch etwas frei. = No problem, there is still something free by the window.
+T Was möchten Sie trinken? = What would you like to drink? || Darf ich Ihnen schon etwas zu trinken bringen? Wir hätten heute einen schönen Riesling. = May I bring you something to drink? We have a nice Riesling today.
+H Order a drink with "Ich hätte gern". :: Ich hätte gern ein Mineralwasser, bitte. = I'd like a mineral water, please. ; Ich nehme ein Glas Wein. = I'll have a glass of wine.
+K wasser,bier,wein,saft,cola,kaffee,tee,trinken,glas,riesling,apfelschorle,limonade,mineralwasser
+Y bier => Ein großes oder ein kleines? Ich bringe Ihnen erst mal ein kleines. = Large or small? I'll bring you a small one to start with.
+T Und was möchten Sie essen? = And what would you like to eat? || Haben Sie schon gewählt, oder kann ich Ihnen etwas empfehlen? = Have you chosen yet, or can I recommend something?
+H Order a dish, or ask what he recommends. :: Ich möchte bitte das Schnitzel mit Salat. = I would like the schnitzel with salad, please. ; Was können Sie empfehlen? = What can you recommend?
+K schnitzel,suppe,salat,fisch,pizza,nudeln,fleisch,vegetarisch,vegan,empfehlen,kartoffeln,hähnchen,essen,nehme,möchte,gern,wurst
+Y empfehlen => Unsere Kürbissuppe ist heute besonders gut. Ich bringe Ihnen eine. = Our pumpkin soup is especially good today. I'll bring you one.
+Y vegetarisch,vegan => Dann empfehle ich das Gemüsecurry. Das kommt sofort. = Then I recommend the vegetable curry. Coming right up.
+T Schmeckt es Ihnen? = Are you enjoying the food? || So, ist alles zu Ihrer Zufriedenheit? = So, is everything to your satisfaction?
+H React to the food. You can also complain politely. :: Ja, danke, es schmeckt sehr gut. = Yes, thank you, it tastes very good. ; Leider ist die Suppe kalt. = Unfortunately the soup is cold.
+K ja,gut,lecker,schmeckt,danke,leider,kalt,salzig,super,ausgezeichnet,nein,wunderbar
+Y kalt,salzig,nein,leider => Oh, das tut mir leid! Ich bringe Ihnen sofort eine neue Portion. = Oh, I'm sorry! I'll bring you a new portion right away.
+T Möchten Sie noch etwas? = Would you like anything else? || Darf es noch ein Dessert oder ein Kaffee sein? = Would you like a dessert or a coffee?
+H Say no and ask for the bill, or order something else. :: Nein danke, die Rechnung, bitte. = No thanks, the bill, please. ; Ja, einen Kaffee, bitte. = Yes, a coffee, please.
+K nein,ja,rechnung,zahlen,kaffee,eis,kuchen,dessert,danke,espresso
+T Das macht zweiundzwanzig Euro fünfzig. Bar oder mit Karte? = That's twenty-two euros fifty. Cash or card? || Das macht zusammen zweiundzwanzig fünfzig. Zahlen Sie bar oder mit Karte? = That comes to twenty-two fifty. Are you paying cash or by card?
+H Say how you are paying. Adding a tip: "Stimmt so". :: Mit Karte, bitte. = By card, please. ; Bar. Fünfundzwanzig, stimmt so. = Cash. Twenty-five, keep the change.
+K bar,karte,stimmt,euro,zahle,zahlen
+E Vielen Dank! Einen schönen Abend noch! = Thank you very much! Have a nice evening!
+
+Z introduce | Introducing yourself | Sich vorstellen | Lehrerin Katrin | f | basics | Introduce yourself in a new German course.
+T Hallo und willkommen im Kurs! Wie heißen Sie? = Hello and welcome to the course! What is your name? || Herzlich willkommen! Stellen Sie sich doch bitte kurz vor. = Welcome! Please introduce yourself briefly.
+H Say your name. :: Ich heiße Alex. = My name is Alex. ; Mein Name ist Alex, freut mich. = My name is Alex, nice to meet you.
+K heiße,name,bin
+T Freut mich! Woher kommen Sie? = Nice to meet you! Where do you come from? || Schön, dass Sie da sind. Woher kommen Sie, und wo wohnen Sie jetzt? = It's nice to have you here. Where are you from and where do you live now?
+H Say where you come from. :: Ich komme aus England und wohne in London. = I come from England and live in London.
+K aus,komme,wohne,lebe,bin,geboren
+T Interessant! Was machen Sie beruflich? = Interesting! What do you do for work? || Spannend. Und was machen Sie beruflich? = Exciting. And what do you do professionally?
+H Say your job. Leave out "ein" or "eine". :: Ich arbeite als Lehrer. = I work as a teacher. ; Ich bin Studentin. = I'm a student.
+K arbeite,bin,beruf,studiere,student,studentin,firma,als,rentner,rentnerin,arbeitslos
+T Warum lernen Sie Deutsch? = Why are you learning German? || Was hat Sie dazu gebracht, Deutsch zu lernen? = What made you want to learn German?
+H Give a reason with "weil". The verb goes to the end. :: Ich lerne Deutsch, weil meine Frau aus Berlin kommt. = I'm learning German because my wife is from Berlin. ; Ich möchte in Österreich arbeiten. = I want to work in Austria.
+K weil,denn,möchte,will,arbeiten,reisen,familie,freund,freundin,frau,mann,spaß,sprache,liebe,mag
+T Schön! Was machen Sie gern in Ihrer Freizeit? = Lovely! What do you like doing in your free time? || Und wenn Sie mal nicht Deutsch lernen, womit verbringen Sie Ihre Zeit? = And when you're not learning German, how do you spend your time?
+H Name two hobbies with "gern". :: Ich lese gern und spiele Fußball. = I like reading and I play football.
+K gern,spiele,lese,koche,höre,gehe,musik,sport,hobby,treffe,fahre,reise,sehe,wandern
+E Vielen Dank! Dann fangen wir an. Viel Spaß im Kurs! = Thank you! Then let's begin. Enjoy the course!
+
+Z party | Meeting new people | Auf einer Party | Gast Jule | f | social | Get talking to someone at a party.
+T Hi, ich bin Jule. Woher kennst du Max? = Hi, I'm Jule. How do you know Max? || Hey, wir kennen uns noch nicht, oder? Ich bin Jule. Woher kennst du denn den Max? = Hey, we haven't met, have we? I'm Jule. So how do you know Max?
+H Say your name and how you know Max. Use "du". :: Hi, ich bin Sam. Max ist mein Kollege. = Hi, I'm Sam. Max is my colleague. ; Wir haben zusammen studiert. = We studied together.
+K bin,heiße,kollege,freund,studiert,arbeit,schule,nachbar,kenne,kennen,bruder,arbeiten
+T Cool! Wohnst du auch hier in der Nähe? = Cool! Do you live near here too? || Ach, lustig! Und wohnst du auch hier im Viertel? = Oh, funny! And do you live in this neighbourhood too?
+H Answer and ask a question back: "Und du?" :: Ja, gleich um die Ecke. Und du? = Yes, just round the corner. And you? ; Nein, ich wohne in Köln. Und du? = No, I live in Cologne. And you?
+K ja,nein,wohne,ecke,nähe,du
+Y du => Ich? Ich wohne im Norden, eine halbe Stunde mit der Bahn. = Me? I live in the north, half an hour by train.
+T Was machst du so am Wochenende? = What do you do at weekends? || Und was machst du, wenn du nicht gerade auf Partys gehst? = And what do you do when you're not going to parties?
+H Talk about your weekends. :: Am Wochenende gehe ich oft wandern. = At the weekend I often go hiking.
+K gehe,spiele,treffe,schlafe,koche,wandern,sport,kino,musik,lese,oft,meistens,arbeite,fahre
+T Ich gehe am Sonntag klettern. Willst du mitkommen? = I'm going climbing on Sunday. Do you want to come along? || Hör mal, wir gehen am Sonntag mit ein paar Leuten klettern. Hättest du Lust mitzukommen? = Listen, a few of us are going climbing on Sunday. Would you like to come along?
+H Accept, or decline politely with a reason. :: Ja, sehr gern! Wann trefft ihr euch? = Yes, I'd love to! When are you meeting? ; Leider kann ich nicht, ich muss arbeiten. = Unfortunately I can't, I have to work.
+K ja,gern,leider,nein,lust,muss,kann,wann,angst,klar,super
+Y leider,nein,angst => Schade! Vielleicht beim nächsten Mal. = What a pity! Maybe next time.
+Y ja,gern,klar,super => Super! Wir treffen uns um elf am Bahnhof. = Great! We're meeting at eleven at the station.
+T Gibst du mir deine Nummer? Dann schreibe ich dir. = Will you give me your number? Then I'll text you. || Gib mir doch deine Nummer, dann kann ich dich in die Gruppe einladen. = Give me your number, then I can invite you to the group.
+H Agree, or say you prefer something else. No real number needed. :: Klar, ich schreibe sie dir auf. = Sure, I'll write it down for you. ; Gib mir lieber deine. = Give me yours instead.
+K ja,klar,nummer,lieber,gern,deine,null,handy,natürlich,schreibe
+E Perfekt. Komm, ich stelle dir die anderen vor! = Perfect. Come on, I'll introduce you to the others!
+
+Z shopping | Shopping for clothes | Kleidung kaufen | Verkäuferin Nele | f | shopping | Find something in your size and try it on.
+T Hallo! Kann ich Ihnen helfen? = Hello! Can I help you? || Guten Tag! Suchen Sie etwas Bestimmtes? = Hello! Are you looking for something in particular?
+H Say what you are looking for. "der" words become "einen". :: Ja, ich suche einen Pullover. = Yes, I'm looking for a jumper. ; Ich brauche eine Jacke für den Winter. = I need a jacket for the winter.
+K suche,brauche,möchte,hose,hemd,jacke,mantel,pullover,schuhe,kleid,schaue,umsehen,rock,geschenk
+T Welche Größe haben Sie? = What size are you? || Gern. Welche Größe tragen Sie, und an welche Farbe haben Sie gedacht? = Of course. What size do you wear and what colour did you have in mind?
+H Give a size and a colour. :: Größe vierzig, am liebsten in Blau. = Size forty, preferably in blue.
+K größe,m,l,s,xl,blau,schwarz,rot,grün,weiß,grau,braun,vierzig,achtunddreißig,zweiundvierzig,farbe
+T Wie gefällt Ihnen das hier? = How do you like this one? || Schauen Sie mal, das hier ist gerade reingekommen. Was meinen Sie? = Have a look, this has just come in. What do you think?
+H Give your opinion and ask to try it on. :: Das gefällt mir. Kann ich es anprobieren? = I like it. Can I try it on? ; Das ist mir zu bunt. = It's too colourful for me.
+K gefällt,schön,anprobieren,zu,mag,finde,gut,nicht,teuer,passt
+Y anprobieren => Natürlich, die Umkleidekabinen sind dort hinten links. = Of course, the changing rooms are at the back on the left.
+T Und, passt es? = So, does it fit? || Und, wie sitzt es? Brauchen Sie es vielleicht eine Nummer größer? = So, how does it fit? Do you need it one size bigger?
+H Say whether it fits, or ask for another size. :: Es ist zu eng. Haben Sie es eine Nummer größer? = It's too tight. Do you have it one size bigger? ; Ja, es passt perfekt. = Yes, it fits perfectly.
+K passt,eng,groß,größer,klein,kleiner,lang,kurz,perfekt,ja,nein,weit
+Y eng,größer,klein,kurz => Einen Moment, ich hole Ihnen eine andere Größe. So, bitte sehr. = One moment, I'll get you another size. Here you are.
+T Nehmen Sie es? Es kostet neunundvierzig Euro. = Will you take it? It costs forty-nine euros. || Es ist heute sogar reduziert, auf neunundvierzig Euro. Nehmen Sie es? = It's actually reduced today to forty-nine euros. Will you take it?
+H Decide, and give a reason if you like. :: Ja, ich nehme es. = Yes, I'll take it. ; Ich überlege es mir noch. = I'll think about it.
+K ja,nehme,nein,überlege,teuer,gern,karte
+E Vielen Dank für Ihren Besuch. Auf Wiedersehen! = Thank you for your visit. Goodbye!
+
+Z hotel | Booking a hotel | Hotel buchen | Rezeptionist Herr Faber | m | travel | Book a room by phone and ask about breakfast.
+T Hotel Lindenhof, Faber, guten Tag. = Hotel Lindenhof, Faber speaking, hello. || Hotel Lindenhof, mein Name ist Faber, was kann ich für Sie tun? = Hotel Lindenhof, my name is Faber, what can I do for you?
+H Greet him and say you want to book a room. :: Guten Tag, ich möchte ein Zimmer reservieren. = Hello, I'd like to reserve a room.
+K zimmer,buchen,reservieren,frei,übernachten,doppelzimmer,einzelzimmer
+T Gern. Von wann bis wann? = Certainly. From when until when? || Sehr gern. Für welchen Zeitraum, und mit wie vielen Personen reisen Sie an? = Certainly. For what dates, and how many people will be coming?
+H Say the dates and number of nights. :: Vom dritten bis zum fünften Mai, für zwei Personen. = From the third to the fifth of May, for two people. ; Für zwei Nächte ab Freitag. = For two nights from Friday.
+K vom,bis,nächte,nacht,freitag,samstag,sonntag,montag,personen,person,mai,juni,juli,august,ab,von,wochenende,januar,februar,märz,april,september,oktober,november,dezember
+T Möchten Sie ein Einzelzimmer oder ein Doppelzimmer? = Would you like a single or a double room? || Da hätte ich noch ein Doppelzimmer zum Hof und eines mit Blick auf den Park. Welches wäre Ihnen lieber? = I still have a double room facing the courtyard and one with a view of the park. Which would you prefer?
+H Choose a room. You can ask about the price. :: Ein Doppelzimmer, bitte. Was kostet das? = A double room, please. How much is it? ; Lieber das ruhige Zimmer zum Hof. = I'd prefer the quiet room facing the courtyard.
+K einzelzimmer,doppelzimmer,hof,park,ruhig,ruhige,blick,kostet,lieber,balkon,preis
+Y kostet,preis => Das Zimmer kostet fünfundneunzig Euro pro Nacht. = The room costs ninety-five euros per night.
+T Haben Sie noch eine Frage? = Do you have any other questions? || Haben Sie noch besondere Wünsche oder Fragen? = Do you have any special requests or questions?
+H Ask about breakfast, parking or Wi-Fi. :: Ist das Frühstück inklusive? = Is breakfast included? ; Gibt es einen Parkplatz? = Is there a car park?
+K frühstück,parkplatz,parken,wlan,hund,internet,aufzug,nein,wann,inklusive,fitness
+Y frühstück => Ja, das Frühstück ist inklusive, von sieben bis zehn Uhr. = Yes, breakfast is included, from seven until ten.
+Y parkplatz,parken => Ja, Sie können kostenlos hinter dem Haus parken. = Yes, you can park for free behind the building.
+Y hund => Hunde sind bei uns willkommen. = Dogs are welcome here.
+T Auf welchen Namen darf ich reservieren? = What name shall I book it under? || Dann bräuchte ich noch Ihren Namen. Könnten Sie ihn bitte buchstabieren? = Then I just need your name. Could you spell it, please?
+H Give a name. :: Auf den Namen Miller. = Under the name Miller. ; Mein Name ist Miller, M I L L E R. = My name is Miller, M I L L E R.
+K name,namen,heiße,buchstabiere,ist,auf
+E Wunderbar, das Zimmer ist reserviert. Wir freuen uns auf Sie! = Wonderful, the room is reserved. We look forward to seeing you!
+
+Z directions | Asking for directions | Nach dem Weg fragen | Passantin Frau Kern | f | travel | Find your way to the museum.
+T Hallo, suchen Sie etwas? = Hello, are you looking for something? || Sie sehen aus, als hätten Sie sich verlaufen. Kann ich helfen? = You look as if you're lost. Can I help?
+H Say excuse me and ask the way. "zu" takes the dative. :: Entschuldigung, wie komme ich zum Museum? = Excuse me, how do I get to the museum? ; Ich suche den Bahnhof. = I'm looking for the station.
+K komme,suche,wo,museum,bahnhof,weg,zum,zur
+T Gehen Sie zu Fuß oder nehmen Sie den Bus? = Are you walking or taking the bus? || Zu Fuß ist es ungefähr eine Viertelstunde. Oder möchten Sie lieber den Bus nehmen? = It's about a quarter of an hour on foot. Or would you rather take the bus?
+H Say how you want to go. :: Ich gehe zu Fuß. = I'm walking. ; Lieber mit dem Bus. = I'd rather go by bus.
+K fuß,bus,gehe,laufe,bahn,lieber,weit,fahre
+Y bus,bahn => Dann nehmen Sie die Linie 5, die Haltestelle ist da vorne. = Then take line 5, the stop is just there.
+Y fuß,gehe,laufe => Gute Idee, der Weg ist sehr schön. = Good idea, it's a lovely walk.
+T Gehen Sie hier geradeaus und an der Ampel links. = Go straight on here and left at the traffic lights. || Also, Sie gehen hier geradeaus bis zur Ampel, dann links, und nach der Brücke gleich wieder rechts. = So, go straight on here to the traffic lights, then left, and straight after the bridge right again.
+H Repeat the directions to check them. :: Also geradeaus und dann links? = So straight on and then left? ; Können Sie das bitte wiederholen? = Can you repeat that, please?
+K geradeaus,links,rechts,ampel,brücke,wiederholen,dann,also,verstanden
+T Genau! Das Museum ist auf der rechten Seite. = Exactly! The museum is on the right-hand side. || Genau. Es ist ein großes rotes Gebäude, das können Sie gar nicht verfehlen. = Exactly. It's a big red building, you can't miss it.
+H Ask how long it takes or when it opens. :: Wie lange dauert das? = How long does it take? ; Wissen Sie, ob es heute geöffnet ist? = Do you know if it's open today?
+K lange,dauert,weit,geöffnet,offen,wann,danke,minuten,ob
+Y lange,dauert,weit,minuten => Ungefähr zehn Minuten. = About ten minutes.
+Y geöffnet,offen,wann => Ich glaube, bis achtzehn Uhr. = Until six in the evening, I think.
+E Gern geschehen. Viel Spaß und einen schönen Tag! = You're welcome. Have fun and have a nice day!
+
+Z train | Travelling around Germany | Mit dem Zug reisen | Schaffnerin Frau Wolf | f | travel | Deal with a delay and find a new connection.
+T Guten Tag, die Fahrkarten, bitte! = Hello, tickets, please! || Guten Tag, Ihre Fahrkarte bitte, und wenn Sie eine BahnCard haben, die bitte auch. = Hello, your ticket please, and your BahnCard too if you have one.
+H Show your ticket. :: Hier, bitte schön. = Here you are. ; Einen Moment, sie ist auf meinem Handy. = One moment, it's on my phone.
+K hier,bitte,moment,handy,fahrkarte,ticket,karte,app
+T Danke. Wohin fahren Sie? = Thank you. Where are you going? || Vielen Dank. Ich sehe, Sie müssen in Kassel umsteigen. Wohin geht denn die Reise? = Thank you. I see you have to change in Kassel. Where are you travelling to?
+H Say your destination with "nach". :: Ich fahre nach München. = I'm going to Munich.
+K nach,fahre,reise,muss,will,besuche
+T Unser Zug hat leider dreißig Minuten Verspätung. = Unfortunately our train is thirty minutes late. || Ich muss Ihnen leider sagen, dass wir gut eine halbe Stunde Verspätung haben. Ihren Anschluss werden Sie wohl verpassen. = I'm afraid I have to tell you that we're a good half hour late. You'll probably miss your connection.
+H React, and ask about your next train. :: Oh nein! Wann fährt der nächste Zug? = Oh no! When does the next train leave? ; Was soll ich jetzt machen? = What should I do now?
+K nein,nächste,nächsten,wann,anschluss,machen,schade,problem,zug,verpasse
+Y nächste,nächsten,wann => Der nächste Zug fährt um 16:12 Uhr. = The next train leaves at 16:12.
+T Sie können den nächsten Zug nehmen. Ist das in Ordnung? = You can take the next train. Is that all right? || Ihr Ticket gilt dann auch für einen späteren Zug. Wäre das für Sie in Ordnung? = Your ticket is then also valid for a later train. Would that be all right for you?
+H Agree, or ask about the platform or a seat. :: Ja. Von welchem Gleis fährt er ab? = Yes. Which platform does it leave from? ; Brauche ich eine neue Reservierung? = Do I need a new reservation?
+K ja,gleis,reservierung,ordnung,platz,nein,okay,danke,gut
+Y gleis => Von Gleis neun, direkt gegenüber. = From platform nine, directly opposite.
+Y reservierung,platz => Eine Reservierung brauchen Sie nicht, aber es kann voll werden. = You don't need a reservation, but it may get full.
+E Alles klar. Ich wünsche Ihnen trotzdem eine gute Reise! = All right. I wish you a good journey all the same!
+
+Z work | A conversation at work | Am Arbeitsplatz | Kollege Tarik | m | work | Plan a small project with a colleague.
+T Morgen! Hast du kurz Zeit? = Morning! Do you have a moment? || Guten Morgen! Sag mal, hättest du kurz Zeit für das Projekt? = Good morning! Tell me, would you have a moment for the project?
+H Say yes, or suggest another time. :: Klar, was gibt es? = Sure, what's up? ; Gerade nicht, geht es um elf? = Not right now, does eleven work?
+K ja,klar,zeit,um,gerade,später,nein,gibt,natürlich,worum
+T Die Präsentation muss am Freitag fertig sein. Was hast du schon gemacht? = The presentation has to be finished on Friday. What have you done so far? || Die Präsentation muss bis Freitag stehen. Wie weit bist du mit deinem Teil gekommen? = The presentation has to be ready by Friday. How far have you got with your part?
+H Use the perfect tense: "Ich habe ... gemacht". :: Ich habe schon die Einleitung geschrieben. = I've already written the introduction. ; Ich habe noch nicht angefangen. = I haven't started yet.
+K habe,bin,geschrieben,gemacht,angefangen,fertig,noch,schon,fast,teil,vorbereitet
+T Gut. Ich brauche noch die Zahlen. Kannst du mir helfen? = Good. I still need the figures. Can you help me? || Mir fehlen allerdings noch die Zahlen vom letzten Jahr. Könntest du die heraussuchen? = I'm still missing last year's figures though. Could you look them out?
+H Offer help, or say what you need. :: Ja, ich schicke dir die Zahlen heute Nachmittag. = Yes, I'll send you the figures this afternoon. ; Das schaffe ich erst morgen. = I won't manage that until tomorrow.
+K ja,schicke,zahlen,morgen,heute,helfe,kann,schaffe,nachmittag,mail,leider
+T Super. Wer spricht am Freitag? Du oder ich? = Great. Who is speaking on Friday? You or me? || Perfekt. Und wie teilen wir das Reden auf? = Perfect. And how shall we divide up the talking?
+H Make a suggestion with "Ich schlage vor" or "Wir könnten". :: Ich schlage vor, dass du anfängst. = I suggest that you start. ; Wir könnten uns abwechseln. = We could take turns.
+K ich,du,wir,vorschlage,schlage,könnten,anfängst,beide,zusammen
+T Einverstanden. Gehen wir zusammen Mittag essen? = Agreed. Shall we have lunch together? || So machen wir's. Kommst du nachher mit in die Kantine? = Let's do that. Are you coming to the canteen later?
+H Accept, or decline with a reason. :: Gern, um halb eins? = I'd love to, at half past twelve? ; Heute nicht, ich habe einen Termin. = Not today, I have an appointment.
+K gern,ja,um,nein,heute,termin,leider,hunger,klar
+E Alles klar, bis später! = All right, see you later!
+
+Z phone | A telephone call | Am Telefon | Mitarbeiterin Frau Ott | f | work | Call a company, leave a message and arrange a call back.
+T Firma Hartmann, Ott, guten Tag. = Hartmann company, Ott speaking, hello. || Firma Hartmann, Sie sprechen mit Frau Ott. Was kann ich für Sie tun? = Hartmann company, you're speaking to Ms Ott. What can I do for you?
+H Give your name and who you want to speak to. :: Guten Tag, mein Name ist Lee. Ich möchte mit Herrn Hartmann sprechen. = Hello, my name is Lee. I'd like to speak to Mr Hartmann.
+K name,sprechen,herrn,herr,möchte,könnte,verbinden,hier,bin
+T Herr Hartmann ist leider nicht da. Worum geht es? = Unfortunately Mr Hartmann isn't in. What is it about? || Herr Hartmann ist leider in einer Besprechung. Darf ich fragen, worum es geht? = Mr Hartmann is in a meeting, unfortunately. May I ask what it's about?
+H Explain with "Es geht um" plus accusative. :: Es geht um meine Rechnung. = It's about my invoice. ; Ich habe eine Frage zu einer Lieferung. = I have a question about a delivery.
+K geht,frage,rechnung,termin,lieferung,bewerbung,wegen,problem,um
+T Möchten Sie eine Nachricht hinterlassen? = Would you like to leave a message? || Kann ich ihm etwas ausrichten, oder soll er Sie zurückrufen? = Can I give him a message, or should he call you back?
+H Ask for a call back, or leave a message. :: Ja, er soll mich bitte zurückrufen. = Yes, he should call me back, please. ; Nein danke, ich rufe später noch einmal an. = No thanks, I'll call again later.
+K ja,zurückrufen,rufe,anrufen,nachricht,später,sagen,nein,soll,mail
+T Wann sind Sie erreichbar? = When can you be reached? || Gern. Wann erreicht er Sie am besten? = Certainly. When is the best time to reach you?
+H Give a time. :: Heute Nachmittag ab drei Uhr. = This afternoon from three o'clock. ; Morgen zwischen neun und zwölf. = Tomorrow between nine and twelve.
+K uhr,morgen,heute,nachmittag,ab,zwischen,vormittag,bis,abend,jederzeit,immer
+T Gut. Kann ich sonst noch etwas für Sie tun? = Good. Is there anything else I can do for you? || Ich habe es notiert. Haben Sie sonst noch ein Anliegen? = I've made a note of it. Is there anything else you need?
+H Say no thank you and say goodbye on the phone: "Auf Wiederhören". :: Nein, das war alles. Vielen Dank, auf Wiederhören. = No, that was everything. Thank you, goodbye.
+K nein,danke,alles,wiederhören,tschüss,ja
+E Gern geschehen. Auf Wiederhören! = You're welcome. Goodbye!
+
+Z hobbies | Talking about hobbies | Über Hobbys sprechen | Nachbar Ben | m | social | Find out what you and your neighbour have in common.
+T Hallo! Ist das dein Fahrrad? = Hello! Is that your bike? || Na, schickes Rad! Fährst du viel? = Hey, nice bike! Do you ride a lot?
+H Answer and say how often you ride, or what you do instead. :: Ja, ich fahre jeden Tag zur Arbeit. = Yes, I ride to work every day. ; Nein, das gehört meinem Bruder. = No, it belongs to my brother.
+K ja,nein,fahre,fahrrad,rad,gehört,oft,selten,jeden
+T Machst du viel Sport? = Do you do a lot of sport? || Machst du sonst noch Sport, oder bist du eher der gemütliche Typ? = Do you do any other sport, or are you more the easy-going type?
+H Say what you do and how often. :: Ich gehe zweimal pro Woche schwimmen. = I go swimming twice a week. ; Nein, ich lese lieber. = No, I prefer reading.
+K ja,nein,spiele,gehe,mache,schwimmen,laufen,lieber,sport,fußball,yoga,tennis,woche,jogge,lese
+T Ich koche gern. Was ist dein Hobby? = I like cooking. What's your hobby? || Ich bin ja eher in der Küche aktiv. Was machst du denn am liebsten? = I'm more active in the kitchen. What do you like doing best?
+H Use "Am liebsten". :: Am liebsten spiele ich Gitarre. = What I like best is playing the guitar.
+K liebsten,gern,spiele,hobby,male,lese,koche,höre,gitarre,musik,fotografiere,reise,wandere,gehe,tanze
+T Seit wann machst du das? = How long have you been doing that? || Klingt spannend! Seit wann machst du das schon, und wie bist du dazu gekommen? = Sounds exciting! How long have you been doing that and how did you get into it?
+H Use "seit" plus dative and the present tense. :: Ich mache das seit fünf Jahren. = I've been doing it for five years. ; Seit meiner Kindheit. = Since my childhood.
+K seit,jahr,jahren,kindheit,monat,monaten,vater,mutter,schule,erst,immer
+T Hast du Lust, am Samstag zusammen zu kochen? = Do you feel like cooking together on Saturday? || Wollen wir am Samstag mal zusammen kochen? Ich hätte ein tolles Rezept. = Shall we cook together on Saturday? I've got a great recipe.
+H Accept and offer to bring something. :: Gute Idee! Soll ich etwas mitbringen? = Good idea! Should I bring anything? ; Samstag kann ich leider nicht. = I can't on Saturday, unfortunately.
+K ja,idee,gern,mitbringen,leider,samstag,lust,bringe,nicht,super
+Y mitbringen,bringe => Bring einfach Hunger mit! = Just bring your appetite!
+E Schön! Dann bis bald, Nachbar! = Lovely! See you soon, neighbour!
+
+Z appointment | Making an appointment | Einen Termin machen | Praxis Frau Simon | f | health | Arrange a doctor's appointment that fits your day.
+T Praxis Doktor Lang, Simon, guten Morgen. = Doctor Lang's practice, Simon speaking, good morning. || Praxis Doktor Lang, guten Morgen, was kann ich für Sie tun? = Doctor Lang's practice, good morning, what can I do for you?
+H Say that you need an appointment. :: Guten Morgen, ich brauche einen Termin. = Good morning, I need an appointment.
+K termin,brauche,möchte,arzt,krank
+T Was fehlt Ihnen? = What is the matter? || Worum geht es denn? Haben Sie akute Beschwerden? = What is it about? Do you have acute symptoms?
+H Describe a symptom with "seit". :: Ich habe seit drei Tagen Halsschmerzen. = I've had a sore throat for three days. ; Mein Rücken tut weh. = My back hurts.
+K schmerzen,halsschmerzen,kopfschmerzen,rückenschmerzen,weh,fieber,husten,krank,erkältet,seit,fühle,kontrolle,impfung,müde
+T Waren Sie schon einmal bei uns? = Have you been here before? || Sind Sie schon Patient bei uns, oder kommen Sie zum ersten Mal? = Are you already a patient here, or is this your first visit?
+H Say yes or no. :: Nein, ich bin zum ersten Mal hier. = No, it's my first time. ; Ja, letztes Jahr. = Yes, last year.
+K ja,nein,mal,jahr,patient,patientin,neu
+Y nein,neu => Dann bringen Sie bitte Ihre Versichertenkarte mit. = Then please bring your insurance card.
+T Können Sie morgen um neun Uhr kommen? = Can you come tomorrow at nine? || Ich könnte Ihnen morgen um neun oder am Donnerstagnachmittag etwas anbieten. = I could offer you something tomorrow at nine or on Thursday afternoon.
+H Accept, or suggest another time. :: Ja, das passt gut. = Yes, that works well. ; Morgen muss ich arbeiten. Geht es am Donnerstag? = I have to work tomorrow. Does Thursday work?
+K ja,passt,morgen,donnerstag,geht,nein,leider,nachmittag,neun,lieber,uhr
+Y leider,donnerstag,nein => Gut, dann trage ich Sie für Donnerstag um fünfzehn Uhr ein. = Good, then I'll put you down for Thursday at three.
+T Wie ist Ihr Name? = What is your name? || Dann notiere ich das. Auf welchen Namen, bitte? = Then I'll make a note of it. What name, please?
+H Give a name. :: Mein Name ist Taylor. = My name is Taylor.
+K name,namen,heiße,ist
+E Gut, der Termin ist eingetragen. Gute Besserung! = Good, the appointment is booked. Get well soon!
+
+Z neighbour | Everyday small talk | Im Treppenhaus | Nachbarin Frau Huber | f | social | Chat in the stairwell and solve a small problem.
+T Guten Tag! Sind Sie neu hier im Haus? = Hello! Are you new in the building? || Guten Tag! Sie sind bestimmt der neue Nachbar aus dem dritten Stock? = Hello! You must be the new neighbour from the third floor?
+H Say when you moved in. :: Ja, ich bin letzte Woche eingezogen. = Yes, I moved in last week.
+K ja,neu,eingezogen,woche,seit,wohne,nein,monat,bin
+T Und wie gefällt es Ihnen hier? = And how do you like it here? || Na dann, herzlich willkommen! Haben Sie sich schon ein bisschen eingelebt? = Well then, welcome! Have you settled in a bit yet?
+H Say what you like. :: Sehr gut, es ist schön ruhig. = Very much, it's nice and quiet. ; Gut, aber ich kenne noch niemanden. = Good, but I don't know anyone yet.
+K gut,gefällt,schön,ruhig,laut,kenne,nett,ja,wohnung,noch
+T Das Wetter ist heute schrecklich, oder? = The weather is terrible today, isn't it? || Und dann auch noch dieses Wetter! Es soll ja die ganze Woche so bleiben. = And then this weather as well! It's supposed to stay like this all week.
+H React to the weather. :: Ja, es regnet schon seit gestern. = Yes, it's been raining since yesterday. ; Mich stört der Regen nicht. = The rain doesn't bother me.
+K ja,regnet,regen,wetter,kalt,sonne,schnee,stört,hoffentlich,schrecklich,warm
+T Hören Sie, Ihre Musik war gestern etwas laut. = Listen, your music was a bit loud yesterday. || Ach, eine Kleinigkeit noch: Gestern Abend war Ihre Musik doch recht laut. = Oh, one small thing: your music was rather loud last night.
+H Apologise and promise to change it. :: Oh, das tut mir leid. Ich mache sie leiser. = Oh, I'm sorry. I'll turn it down. ; Entschuldigung, das wusste ich nicht. = Sorry, I didn't know that.
+K leid,entschuldigung,leiser,wusste,verzeihung,nicht,mache,werde
+Y leid,entschuldigung,verzeihung => Kein Problem, es ist ja alles neu für Sie. = No problem, everything is new for you after all.
+T Können Sie mir vielleicht kurz mit den Taschen helfen? = Could you perhaps help me with the bags for a moment? || Wären Sie vielleicht so nett, mir mit den Taschen zu helfen? = Would you perhaps be so kind as to help me with the bags?
+H Offer to help. "helfen" takes the dative: Ihnen. :: Natürlich, ich helfe Ihnen gern. = Of course, I'm happy to help you.
+K ja,natürlich,helfe,gern,klar,leider,rücken,selbstverständlich
+E Das ist aber lieb! Kommen Sie doch mal auf einen Kaffee vorbei. = That's so kind! Do drop by for a coffee some time.
+
+Z interview | A job interview | Das Vorstellungsgespräch | Personalchefin Frau Reuter | f | work | Present your experience and strengths professionally.
+T Guten Tag! Erzählen Sie bitte etwas über sich. = Hello! Please tell me something about yourself. || Schön, dass Sie da sind. Erzählen Sie doch zunächst etwas über Ihren Werdegang. = Good to have you here. Please start by telling me about your career so far.
+H Mention your job, experience and training. :: Ich arbeite seit fünf Jahren als Ingenieurin. = I've been working as an engineer for five years.
+K arbeite,gearbeitet,seit,studiert,ausbildung,erfahrung,bin,habe,als
+T Warum möchten Sie bei uns arbeiten? = Why would you like to work for us? || Was reizt Sie denn an dieser Stelle? = What appeals to you about this position?
+H Give a reason with "weil". :: Weil ich mich weiterentwickeln möchte. = Because I'd like to develop further. ; Mich interessiert Ihr Projekt in Wien. = I'm interested in your project in Vienna.
+K weil,interessiert,interessiere,möchte,firma,projekt,aufgabe,aufgaben,team,entwickeln,weiterentwickeln,denn
+T Was sind Ihre Stärken? = What are your strengths? || Wo sehen Sie Ihre Stärken, und woran arbeiten Sie noch? = What do you see as your strengths, and what are you still working on?
+H Name a strength and give an example. :: Ich bin zuverlässig und arbeite gern im Team. = I'm reliable and like working in a team.
+K stärke,stärken,zuverlässig,team,gut,kann,flexibel,organisiert,pünktlich,geduldig,bin,lerne
+T Wie gut ist Ihr Deutsch? = How good is your German? || Und wie schätzen Sie Ihr Deutsch ein? Im Alltag telefonieren wir viel mit Kunden. = And how would you rate your German? We're on the phone with customers a lot.
+H Be honest and positive. :: Ich verstehe viel und lerne jeden Tag. = I understand a lot and I study every day. ; Beim Telefonieren brauche ich noch Übung. = I still need practice on the phone.
+K gut,verstehe,lerne,übung,noch,spreche,deutsch,kurs,besser,jeden
+T Haben Sie noch Fragen an uns? = Do you have any questions for us? || Dann drehen wir den Spieß um: Was möchten Sie von uns wissen? = Then let's turn the tables: what would you like to know from us?
+H Ask at least one question. :: Wie groß ist das Team? = How big is the team? ; Kann man auch von zu Hause arbeiten? = Is it possible to work from home as well?
+K wie,wann,kann,gibt,was,wer,team,arbeitszeiten,hause,nein
+Y team => Wir sind zwölf Leute, davon drei in Teilzeit. = There are twelve of us, three of them part-time.
+Y hause => Ja, zwei Tage pro Woche sind möglich. = Yes, two days a week are possible.
+E Vielen Dank für das Gespräch. Wir melden uns nächste Woche bei Ihnen. = Thank you for the interview. We'll be in touch next week.

@@ -1,0 +1,365 @@
+U a1-1 | Hello and who are you? | Hallo! | I can greet people, say who I am and spell my name. | praesens
+V der Name, Namen = name
+V die Frau, Frauen = woman
+V der Mann, Männer = man
+V das Land, Länder = country
+V die Sprache, Sprachen = language
+V die Stadt, Städte = city / town
+V heißen = to be called
+V kommen = to come
+V wohnen = to live / to reside
+V sprechen = to speak
+V lernen = to learn
+V guten Morgen = good morning
+V auf Wiedersehen = goodbye
+V bitte = please / you're welcome
+V danke = thank you / thanks
+S Ich heiße Anna. = My name is Anna. / I am called Anna.
+S Ich komme aus England. = I come from England. / I am from England.
+S Wir wohnen in Berlin. = We live in Berlin.
+S Sprichst du Deutsch? = Do you speak German? / Are you speaking German? :: "sprechen" changes its vowel: ich spreche, du sprichst, er spricht.
+S Ich lerne Deutsch. = I am learning German. / I learn German.
+S Guten Morgen, wie geht es Ihnen? = Good morning, how are you? :: "Ihnen" is the polite form. With friends you say "Wie geht es dir?"
+S Sie kommt aus Spanien. = She comes from Spain. / She is from Spain.
+S Mein Name ist Paul. = My name is Paul.
+X Ich heiße Paul. Ich komme aus Wales. (und) => Ich heiße Paul und ich komme aus Wales. / Ich heiße Paul und komme aus Wales. :: "und" does not change the word order.
+D Im Sprachkurs
+A: Hallo! Ich heiße Mira. Und du? = Hi! My name is Mira. And you?
+B: Ich bin Jonas. Woher kommst du? = I'm Jonas. Where do you come from?
+A: Ich komme aus Polen, aber ich wohne jetzt in Köln. = I come from Poland, but I live in Cologne now.
+B: Ich auch! Ich komme aus Österreich. = Me too! I come from Austria.
+A: Sprichst du auch Englisch? = Do you speak English too?
+B: Ja, ein bisschen. = Yes, a little.
+Q Where does Mira come from? | Poland | Austria | Cologne
+Q Where do they both live now? | In Cologne | In Vienna | In Berlin
+R Ein neuer Freund ;; Das ist David. Er kommt aus Schottland und wohnt in Hamburg. David spricht Englisch und lernt Deutsch. Seine Frau heißt Lena. Sie kommt aus Hamburg. Lena spricht Deutsch, Englisch und ein bisschen Spanisch. Zu Hause sprechen David und Lena Deutsch.
+P Who comes from Hamburg? | Lena | David | Both of them
+P What do they speak at home? | German | English | Spanish
+W Introduce yourself in 3 short sentences: your name, where you come from and where you live. :: heiße,name,bin ; komme,aus ; wohne,lebe :: Ich heiße Sam. Ich komme aus England. Ich wohne in London.
+T praesens | Present tense: regular verbs, sein and haben | conjugation
+what: German verbs change their ending to match the person doing the action. Take off -en and add the ending for ich, du, er and so on.
+when: Use the present tense for what you do now, what you do regularly, and often for the future. "Ich lerne" covers both "I learn" and "I am learning".
+how: Stem + ending: -e, -st, -t, -en, -t, -en. If the stem ends in -t or -d, add an extra e so you can say it: du arbeitest. "sein" and "haben" are irregular, so learn them by heart.
+table: Person|wohnen|sein|haben // ich|wohne|bin|habe // du|wohnst|bist|hast // er / sie / es|wohnt|ist|hat // wir|wohnen|sind|haben // ihr|wohnt|seid|habt // sie / Sie|wohnen|sind|haben
+ex: Ich wohne in Leeds. = I live in Leeds.
+ex: Du hast Zeit. = You have time.
+ex: Er arbeitet heute. = He is working today.
+mis: Ich bin lerne Deutsch. => Ich lerne Deutsch. :: German has no "-ing" form. "I am learning" is simply "ich lerne".
+mis: Er wohnen in Bonn. => Er wohnt in Bonn. :: With er, sie or es, a regular verb ends in -t.
+mis: Du bist Zeit. => Du hast Zeit. :: You "have" time in German, so you need haben.
+exc: Stems ending in -s, -ß, -z or -x add only -t for du: du heißt, du tanzt.
+G Ich {wohne|wohnst|wohnt} in Bremen. :: "ich" takes the ending -e.
+G Wir {lernen|lernt|lerne} zusammen. :: "wir" takes -en, the same as the infinitive.
+G Du {bist|ist|bin} sehr nett. :: "sein" is irregular: ich bin, du bist, er ist.
+G Anna {hat|habt|hast} einen Bruder. :: "Anna" can be replaced by "sie", so use "hat".
+G {Seid|Sind|Bist} ihr müde? :: "ihr" with "sein" is "seid".
+G Er {arbeitet|arbeite|arbeiten} bei der Post. :: The stem ends in -t, so an extra e goes in: arbeitet.
+G Ich {komme|kommt|kommen} aus Irland. :: "ich" takes -e.
+G Meine Eltern {sind|ist|seid} zu Hause. :: "Eltern" is plural (sie), so use "sind".
+G Wie {heißt|heiße|heißen} du? :: After ß, "du" adds only -t.
+G Frau Klein, {haben|hast|hat} Sie Zeit? :: The polite "Sie" always takes the -en form.
+
+U a1-2 | Numbers, dates and details | Zahlen und Daten | I can give my age, phone number and date of birth, and ask simple questions. | questions
+V die Zahl, Zahlen = number
+V die Adresse, Adressen = address
+V die Telefonnummer, Telefonnummern = phone number / telephone number
+V der Tag, Tage = day
+V die Woche, Wochen = week
+V der Monat, Monate = month
+V das Jahr, Jahre = year
+V der Geburtstag, Geburtstage = birthday
+V die Uhr, Uhren = clock / watch
+V heute = today
+V morgen = tomorrow
+V alt = old
+V jung = young
+V zwanzig = twenty
+V hundert = hundred / a hundred / one hundred
+S Wie alt bist du? = How old are you?
+S Ich bin dreißig Jahre alt. = I am thirty years old. / I am thirty.
+S Wann hast du Geburtstag? = When is your birthday?
+S Mein Geburtstag ist im Mai. = My birthday is in May.
+S Wie ist Ihre Telefonnummer? = What is your phone number? :: German asks "how" is your number, not "what".
+S Heute ist Montag. = Today is Monday.
+S Es ist drei Uhr. = It is three o'clock.
+S Der Kurs beginnt um neun Uhr. = The course starts at nine o'clock. / The course begins at nine o'clock. / The class starts at nine o'clock. :: Use "um" for clock times.
+X Ich bin zwanzig. Mein Bruder ist fünfzehn. (und) => Ich bin zwanzig und mein Bruder ist fünfzehn. :: "und" joins two main clauses without changing the word order.
+D Anmeldung im Fitnessstudio
+A: Guten Tag. Wie ist Ihr Name, bitte? = Good afternoon. What is your name, please?
+B: Mein Name ist Weber. Lukas Weber. = My name is Weber. Lukas Weber.
+A: Und wann sind Sie geboren? = And when were you born?
+B: Am zwölften Juni 1994. = On the twelfth of June 1994.
+A: Wie ist Ihre Telefonnummer? = What is your phone number?
+B: Null eins sieben sechs, vierzig, zweiundzwanzig. = Zero one seven six, forty, twenty-two.
+Q In which month was Lukas born? | June | July | January
+Q How does his phone number end? | Twenty-two | Forty-four | Twelve
+R Eine Einladung ;; Hallo Nina! Am Samstag habe ich Geburtstag. Ich bin dann fünfundzwanzig Jahre alt. Die Party beginnt um sieben Uhr abends. Meine Adresse ist Gartenstraße 18. Hast du Zeit? Meine Telefonnummer hast du ja. Bis Samstag! Dein Timo
+P How old will Timo be? | 25 | 18 | 52
+P When does the party start? | At 7 in the evening | At 7 in the morning | At 6 in the evening
+W Write 3 sentences about yourself: your age, your birthday month and what day it is today. :: jahre,alt ; geburtstag ; heute :: Ich bin vierunddreißig Jahre alt. Mein Geburtstag ist im März. Heute ist Dienstag.
+T questions | Asking questions | sentence structure
+what: There are two kinds of question. Yes/no questions start with the verb. Open questions start with a W-word such as wer, was, wo or wann, and the verb comes second.
+when: Start with the verb when the answer is ja or nein. Start with a W-word when you want information.
+how: Swap the subject and verb: "Du kommst" becomes "Kommst du?" With a W-word, the order is W-word, verb, subject: "Wann kommst du?" German has no helper word like "do".
+table: German|English // wer|who // was|what // wo|where (place) // wohin|where to // woher|where from // wann|when // wie|how // warum|why
+ex: Kommst du morgen? = Are you coming tomorrow?
+ex: Wo wohnt deine Schwester? = Where does your sister live?
+ex: Wohin gehst du? = Where are you going?
+mis: Tust du sprechen Deutsch? => Sprichst du Deutsch? :: There is no "do" in German questions. Put the main verb first.
+mis: Wo du wohnst? => Wo wohnst du? :: The verb must come straight after the W-word.
+mis: Wer wohnst du? => Wo wohnst du? :: "wer" means who and "wo" means where. They are false friends.
+exc: "Wer" can become "wen" (whom) or "wem" (to whom), depending on the case.
+G {Wo|Wer|Wann} wohnst du? In München. :: The answer is a place, so ask "wo".
+G {Wann|Was|Wo} beginnt der Film? Um acht Uhr. :: The answer is a time, so ask "wann".
+G {Woher|Wohin|Wo} kommst du? Aus Italien. :: "aus" answers "where from": woher.
+G {Wer|Wo|Was} ist das? Das ist mein Bruder. :: You are asking about a person: wer.
+G {Wie|Was|Wer} heißt du? :: German asks "how are you called": wie.
+G {Hast|Habt|Hat} du morgen Zeit? :: A yes/no question starts with the verb, and "du" needs "hast".
+G {Wohin|Woher|Wo} fährst du? Nach Rom. :: "nach" shows a destination: wohin.
+G {Warum|Wann|Wer} lernst du Deutsch? Meine Frau ist Deutsche. :: The answer gives a reason: warum.
+G Wie viel {kostet das|das kostet|tut das kosten}? :: The verb comes directly after the question phrase.
+G {Was|Wer|Wo} machst du heute? Ich arbeite. :: You are asking about an action or thing: was.
+
+U a1-3 | Family and things around me | Familie und Dinge | I can talk about my family and name everyday objects with the right article. | articles
+V die Familie, Familien = family
+V die Mutter, Mütter = mother
+V der Vater, Väter = father
+V der Bruder, Brüder = brother
+V die Schwester, Schwestern = sister
+V das Kind, Kinder = child
+V der Freund, Freunde = friend / boyfriend
+V das Haus, Häuser = house
+V der Tisch, Tische = table
+V die Tasche, Taschen = bag
+V das Buch, Bücher = book
+V der Schlüssel, Schlüssel = key
+V das Handy, Handys = mobile phone / mobile / cell phone
+V groß = big / tall / large
+V klein = small / little / short
+S Das ist meine Schwester. = That is my sister. / This is my sister.
+S Der Tisch ist sehr groß. = The table is very big. / The table is very large.
+S Das Kind ist drei Jahre alt. = The child is three years old.
+S Ist das dein Schlüssel? = Is that your key? / Is this your key?
+S Das ist kein Buch. = That is not a book. / That isn't a book. / This is not a book. :: Use "kein", not "nicht ein", to say "not a".
+S Meine Eltern wohnen in Leipzig. = My parents live in Leipzig.
+S Wo ist die Tasche? = Where is the bag?
+S Sein Bruder heißt Felix. = His brother is called Felix. / His brother's name is Felix.
+X Das Haus ist alt. Das Haus ist schön. (aber) => Das Haus ist alt, aber schön. / Das Haus ist alt, aber es ist schön. :: "aber" needs a comma before it and keeps normal word order.
+D Ein Familienfoto
+A: Wer ist die Frau hier? = Who is the woman here?
+B: Das ist meine Tante Claudia. = That's my aunt Claudia.
+A: Und der Mann neben ihr? = And the man next to her?
+B: Das ist kein Onkel, das ist ihr Bruder. Also mein Vater! = That's not an uncle, that's her brother. So, my father!
+A: Ach so! Und das Kind bist du? = Oh, I see! And the child is you?
+B: Nein, das ist meine kleine Schwester. = No, that's my little sister.
+Q Who is the man in the photo? | The speaker's father | The speaker's uncle | Claudia's husband
+Q Who is the child? | The speaker's little sister | The speaker | Claudia's daughter
+R Meine Familie ;; Ich heiße Emma und meine Familie ist groß. Ich habe zwei Brüder und eine Schwester. Mein Vater ist Lehrer und meine Mutter ist Ärztin. Unser Haus ist klein, aber der Garten ist sehr groß. Wir haben auch einen Hund. Er heißt Bruno und ist schon zwölf Jahre alt.
+P What is Emma's mother's job? | Doctor | Teacher | Gardener
+P What is big? | The garden | The house | The dog
+W Describe your family or a friend's family in 3 sentences. Use "mein" or "meine". :: mein,meine ; ist,sind,heißt ; bruder,schwester,mutter,vater,eltern,frau,mann,kind,freund,sohn,tochter :: Meine Familie ist klein. Mein Bruder heißt Tom. Meine Mutter ist Lehrerin.
+T articles | Der, die, das: noun gender | articles
+what: Every German noun is masculine (der), feminine (die) or neuter (das). In the plural, every noun takes "die". The gender belongs to the word, not to the thing.
+when: Any time you use a noun. Learn each noun together with its article, as if the article were part of the word.
+how: "ein" goes with der and das words, "eine" with die words. "kein" (not a, no) and "mein, dein, sein" follow the same pattern. Endings help you guess: -ung, -heit, -keit and -schaft are die; -chen and -lein are das; -er for people is usually der.
+table: |masculine|feminine|neuter|plural // the|der|die|das|die // a|ein|eine|ein|(none) // not a|kein|keine|kein|keine // my|mein|meine|mein|meine
+ex: Der Löffel, die Gabel, das Messer. = The spoon, the fork, the knife.
+ex: Das ist eine Lampe. = That is a lamp.
+ex: Das Mädchen ist nett. = The girl is nice.
+mis: Das ist mein Mutter. => Das ist meine Mutter. :: "Mutter" is feminine, so "mein" needs an -e.
+mis: Die Mädchen ist sechs. => Das Mädchen ist sechs. :: Words ending in -chen are always neuter, even for a girl.
+mis: Das ist nicht ein Tisch. => Das ist kein Tisch. :: "not a" is one word in German: kein.
+exc: Some words change meaning with their gender: der See is a lake, die See is the sea.
+G {Die|Der|Das} Zeitung ist von heute. :: Nouns ending in -ung are always feminine.
+G {Das|Die|Der} Mädchen heißt Lea. :: Nouns ending in -chen are always neuter.
+G Das ist {eine|ein|einen} Lampe. :: "Lampe" is feminine: eine.
+G Das ist {ein|eine|einer} Buch. :: "Buch" is neuter: ein.
+G {Die|Der|Das} Kinder spielen draußen. :: Every plural noun takes "die".
+G Das ist {kein|keine|nicht} Problem. :: "Problem" is neuter, and "no / not a" is "kein".
+G Wo ist {meine|mein|meinen} Tasche? :: "Tasche" is feminine: meine.
+G {Der|Die|Das} Lehrer kommt aus Bonn. :: -er for a male person is masculine.
+G {Die|Das|Der} Freiheit ist wichtig. :: Nouns ending in -heit are always feminine.
+G {Das|Der|Die} Haus ist neu. :: "Haus" is neuter: das Haus.
+
+U a1-4 | Food and drink | Essen und Trinken | I can say what I eat and drink and order something simple. | nominative
+V das Brot, Brote = bread
+V der Käse = cheese
+V der Apfel, Äpfel = apple
+V das Ei, Eier = egg
+V die Milch = milk
+V das Wasser = water
+V der Kaffee = coffee
+V der Tee = tea
+V das Gemüse = vegetables
+V das Fleisch = meat
+V das Frühstück = breakfast
+V essen = to eat
+V trinken = to drink
+V kaufen = to buy
+V lecker = tasty / delicious
+S Ich trinke gern Kaffee. = I like drinking coffee. / I like to drink coffee. / I like coffee. :: Verb + "gern" is the natural way to say you like doing something.
+S Er isst kein Fleisch. = He doesn't eat meat. / He eats no meat.
+S Der Kaffee ist heiß. = The coffee is hot.
+S Ich möchte ein Wasser, bitte. = I would like a water, please. / I'd like a water please. / I would like water, please.
+S Das Brot schmeckt gut. = The bread tastes good. / The bread is good.
+S Was isst du zum Frühstück? = What do you eat for breakfast? / What do you have for breakfast?
+S Wir kaufen Obst und Gemüse. = We buy fruit and vegetables. / We are buying fruit and vegetables.
+S Die Suppe ist lecker. = The soup is tasty. / The soup is delicious.
+X Möchtest du Tee? Möchtest du Kaffee? (oder) => Möchtest du Tee oder Kaffee? / Möchtest du Tee oder möchtest du Kaffee? :: "oder" joins two choices.
+D Im Café
+A: Guten Tag! Was möchten Sie? = Hello! What would you like?
+B: Einen Kaffee mit Milch, bitte. = A coffee with milk, please.
+A: Möchten Sie auch etwas essen? Der Apfelkuchen ist heute sehr gut. = Would you like something to eat too? The apple cake is very good today.
+B: Ja, gern. Ein Stück Apfelkuchen. = Yes, please. A slice of apple cake.
+A: Mit Sahne? = With cream?
+B: Nein danke, ohne Sahne. = No thanks, without cream.
+Q What does the customer eat? | Apple cake | A sandwich | Cheesecake
+Q What does the customer not want? | Cream | Milk | Coffee
+R Frühstück bei Familie Beck ;; Am Morgen trinkt Herr Beck Kaffee und liest die Zeitung. Er isst Brot mit Käse. Frau Beck trinkt lieber Tee. Sie isst Joghurt und einen Apfel. Die Kinder trinken Milch. Am Sonntag gibt es auch Eier und frische Brötchen. Dann frühstückt die Familie lange zusammen.
+P What does Mrs Beck drink? | Tea | Coffee | Milk
+P When are there eggs? | On Sundays | Every day | On Saturdays
+W What do you eat and drink for breakfast? Write 3 sentences. :: esse,isst,frühstück ; trinke ; brot,ei,eier,kaffee,tee,milch,müsli,obst,käse,joghurt,toast,wasser :: Zum Frühstück esse ich Toast mit Käse. Ich trinke gern Tee. Am Sonntag esse ich ein Ei.
+T nominative | The nominative: who does it? | nominative
+what: The nominative is the case of the subject, the person or thing doing the action. It is also the form you find in a dictionary.
+when: Use it for the subject, and also for the noun after sein, werden and bleiben, because that noun is the same person or thing as the subject.
+how: Ask "Wer oder was?" (who or what?) plus the verb. The answer is the nominative. The articles keep their basic forms: der, die, das, die.
+table: |masculine|feminine|neuter|plural // definite|der|die|das|die // indefinite|ein|eine|ein|keine // pronoun|er|sie|es|sie
+ex: Der Hund schläft. = The dog is sleeping.
+ex: Das ist ein guter Kaffee. = That is a good coffee.
+ex: Wo ist der Zucker? Er ist hier. = Where is the sugar? It is here.
+mis: Den Kaffee ist kalt. => Der Kaffee ist kalt. :: The coffee is the subject of "ist", so it needs the nominative: der.
+mis: Der Tisch ist neu. Es ist schön. => Der Tisch ist neu. Er ist schön. :: "it" follows the gender of the noun. For a der word, use "er".
+mis: Er ist einen Lehrer. => Er ist Lehrer. :: After sein use the nominative, and leave out the article with jobs.
+exc: The subject does not have to come first: in "Heute kocht der Vater", "der Vater" is still the nominative.
+G {Der|Den|Dem} Käse kommt aus Holland. :: The cheese is the subject: nominative "der".
+G Heute kocht {der|den|dem} Vater. :: The father does the cooking, so he is the subject even at the end.
+G Wo ist der Apfel? {Er|Es|Sie} ist im Kühlschrank. :: "der Apfel" is masculine, so "it" is "er".
+G Das ist {ein|einen|einem} Hund. :: After "sein", use the nominative: ein.
+G Die Suppe ist gut. {Sie|Er|Es} ist heiß. :: "die Suppe" is feminine, so "it" is "sie".
+G {Das|Dem|Den} Wasser ist kalt. :: "Wasser" is neuter and the subject: das.
+G Schmeckt {der|den|dem} Tee gut? :: The tea is what tastes good, so it is the subject.
+G {Ein|Einen|Eine} Mann steht vor der Tür. :: "Mann" is masculine and the subject: ein.
+G Mein Onkel ist {ein|einen|einem} netter Mensch. :: After "ist", the noun stays in the nominative.
+G Das Brot ist frisch. {Es|Er|Sie} schmeckt gut. :: "das Brot" is neuter: es.
+
+U a1-5 | My day | Mein Tag | I can describe a normal day and say how often I do things. | irregular
+V der Morgen, Morgen = morning
+V der Abend, Abende = evening
+V die Arbeit, Arbeiten = work
+V die Schule, Schulen = school
+V der Bus, Busse = bus
+V das Fahrrad, Fahrräder = bicycle / bike
+V schlafen = to sleep
+V lesen = to read
+V fahren = to go by vehicle / to drive / to travel
+V sehen = to see
+V nehmen = to take
+V arbeiten = to work
+V immer = always
+V oft = often
+V manchmal = sometimes
+S Ich fahre mit dem Bus zur Arbeit. = I go to work by bus. / I take the bus to work.
+S Er schläft bis neun Uhr. = He sleeps until nine o'clock. / He sleeps until nine.
+S Am Abend lese ich ein Buch. = In the evening I read a book. / I read a book in the evening. :: A time phrase comes first, so the verb comes next and the subject moves behind it.
+S Liest du gern? = Do you like reading? / Do you like to read?
+S Sie nimmt immer das Fahrrad. = She always takes the bike. / She always takes the bicycle.
+S Manchmal sehen wir einen Film. = Sometimes we watch a film. / Sometimes we watch a movie. / Sometimes we see a film.
+S Ich arbeite von neun bis fünf. = I work from nine to five.
+S Fährst du heute nach Hause? = Are you going home today? / Are you driving home today?
+X Ich bin müde. Ich arbeite noch. (aber) => Ich bin müde, aber ich arbeite noch. :: "aber" takes a comma and keeps normal word order.
+D Wie sieht dein Tag aus?
+A: Wann fängst du morgens an? = When do you start in the morning?
+B: Um acht. Ich fahre um halb acht mit dem Rad los. = At eight. I set off by bike at half past seven.
+A: Und isst du mittags in der Kantine? = And do you eat in the canteen at lunchtime?
+B: Selten. Ich nehme meistens etwas von zu Hause mit. = Rarely. I usually bring something from home.
+A: Was machst du am Abend? = What do you do in the evening?
+B: Ich lese viel und schlafe früh. = I read a lot and go to sleep early.
+Q When does B leave the house? | At 7:30 | At 8:30 | At 8:00
+Q Where does B's lunch usually come from? | From home | From the canteen | From a restaurant
+R Ein Tag als Bäckerin ;; Sabine ist Bäckerin. Ihr Tag beginnt sehr früh, um drei Uhr morgens. Sie nimmt das Auto, denn es fährt noch kein Bus. In der Bäckerei macht sie Brot, Brötchen und Kuchen. Um elf Uhr ist sie fertig. Am Nachmittag schläft sie zwei Stunden. Abends sieht sie manchmal einen Film, aber sie geht immer früh ins Bett.
+P Why does Sabine take the car? | There are no buses yet | The bakery is far away | She has a lot to carry
+P What does she do in the afternoon? | She sleeps | She watches a film | She bakes cakes
+W Describe a normal day in 3 or 4 sentences. Use at least one time, such as "um acht Uhr". :: um,morgens,abends,abend,morgen ; arbeite,lerne,fahre,gehe,schlafe ; esse,trinke,lese,sehe,koche :: Um sieben Uhr trinke ich Kaffee. Ich fahre mit dem Zug zur Arbeit. Am Abend koche ich und lese ein Buch.
+T irregular | Verbs that change their vowel | conjugation
+what: Some common verbs change the vowel in the middle, but only for du and er/sie/es. The endings stay regular.
+when: With strong verbs such as fahren, essen, lesen, sehen, sprechen, nehmen and geben. A dictionary or this app will show you the er form.
+how: There are three patterns: a becomes ä (fahren, fährt), e becomes i (essen, isst) and e becomes ie (lesen, liest). The forms for ich, wir, ihr and Sie do not change.
+table: Person|fahren (a to ä)|essen (e to i)|lesen (e to ie) // ich|fahre|esse|lese // du|fährst|isst|liest // er / sie / es|fährt|isst|liest // wir|fahren|essen|lesen // ihr|fahrt|esst|lest // sie / Sie|fahren|essen|lesen
+ex: Du fährst zu schnell. = You drive too fast.
+ex: Er nimmt den Zug. = He takes the train.
+ex: Sie sieht müde aus. = She looks tired.
+mis: Er fahrt nach Köln. => Er fährt nach Köln. :: With er, sie or es, "fahren" changes a to ä.
+mis: Ich lies ein Buch. => Ich lese ein Buch. :: The vowel never changes with "ich".
+mis: Du nehmst den Bus. => Du nimmst den Bus. :: "nehmen" is extra irregular: du nimmst, er nimmt.
+exc: Not every verb with a or e changes: machen, sagen, gehen and stehen stay regular in the present.
+G Er {schläft|schlaft|schlafen} lange. :: "schlafen" changes a to ä with er.
+G Du {sprichst|sprechst|spricht} gut Deutsch. :: "sprechen" changes e to i with du.
+G Ich {sehe|siehe|sieht} einen Vogel. :: No vowel change with "ich".
+G Sie (she) {liest|lest|lese} die Zeitung. :: "lesen" changes e to ie: sie liest.
+G Mein Sohn {isst|esst|esse} viel Obst. :: "essen" changes e to i with er.
+G Ihr {fahrt|fährt|fahren} zu schnell. :: "ihr" never changes the vowel.
+G {Nimmst|Nehmst|Nimmt} du Zucker? :: "nehmen" with du: nimmst.
+G Papa {gibt|gebt|geben} mir Geld. :: "geben" changes e to i: gibt.
+G Wir {essen|issen|isst} um sieben. :: No vowel change with "wir".
+G Der Zug {fährt|fahrt|fahren} um zehn ab. :: "fahren" changes a to ä with er, sie and es.
+
+U a1-6 | At home and in town | Zu Hause und in der Stadt | I can describe my home and say where things are in town. | v2
+V die Wohnung, Wohnungen = flat / apartment
+V das Zimmer, Zimmer = room
+V die Küche, Küchen = kitchen
+V das Bad, Bäder = bathroom / bath
+V das Bett, Betten = bed
+V der Stuhl, Stühle = chair
+V das Fenster, Fenster = window
+V die Straße, Straßen = street / road
+V der Bahnhof, Bahnhöfe = station / train station
+V die Apotheke, Apotheken = pharmacy / chemist
+V der Supermarkt, Supermärkte = supermarket
+V links = left / on the left
+V rechts = right / on the right
+V geradeaus = straight ahead / straight on
+V teuer = expensive
+S Die Wohnung hat drei Zimmer. = The flat has three rooms. / The apartment has three rooms.
+S Der Bahnhof ist gleich hier links. = The station is just here on the left. / The train station is right here on the left.
+S Heute bleibe ich zu Hause. = Today I am staying at home. / I am staying at home today. / I'm staying home today.
+S Hier gibt es viele Restaurants. = There are many restaurants here. / There are a lot of restaurants here. :: "es gibt" means both "there is" and "there are".
+S Die Küche ist klein, aber hell. = The kitchen is small but bright.
+S Am Samstag gehen wir in die Stadt. = On Saturday we are going into town. / On Saturday we go into town. / We are going into town on Saturday.
+S Gehen Sie geradeaus und dann rechts. = Go straight ahead and then right. / Go straight on and then right.
+S Das Zimmer ist zu teuer. = The room is too expensive.
+X Ich gehe zu Fuß. Der Bahnhof ist nicht weit. (denn) => Ich gehe zu Fuß, denn der Bahnhof ist nicht weit. :: "denn" (because) keeps normal word order, unlike "weil".
+D Wo ist die Apotheke?
+A: Entschuldigung, gibt es hier eine Apotheke? = Excuse me, is there a pharmacy here?
+B: Ja. Gehen Sie hier geradeaus bis zum Supermarkt. = Yes. Go straight on here as far as the supermarket.
+A: Und dann? = And then?
+B: Dann links. Die Apotheke ist gleich auf der rechten Seite. = Then left. The pharmacy is right there on the right-hand side.
+A: Ist das weit? = Is it far?
+B: Nein, nur fünf Minuten zu Fuß. = No, only five minutes on foot.
+Q Where do you turn left? | At the supermarket | At the station | At the pharmacy
+Q How long does it take? | Five minutes on foot | Fifteen minutes on foot | Five minutes by bus
+R Meine neue Wohnung ;; Seit Mai wohne ich in einer neuen Wohnung in Dresden. Sie hat zwei Zimmer, eine kleine Küche und ein Bad. Das Schlafzimmer ist ruhig, denn es hat kein Fenster zur Straße. Leider ist die Wohnung ziemlich teuer. Aber die Straße ist schön, und bis zum Bahnhof sind es nur zehn Minuten. Am Wochenende kommen oft Freunde und wir kochen zusammen.
+P Why is the bedroom quiet? | It has no window onto the street | It is very small | The street is always empty
+P What is the downside of the flat? | It is quite expensive | It is far from the station | It has no kitchen
+W Describe your home in 3 or 4 sentences: rooms, size and one thing you like. :: wohnung,haus,zimmer ; hat,ist,gibt ; küche,bad,garten,balkon,fenster,bett,schlafzimmer,wohnzimmer :: Meine Wohnung hat drei Zimmer. Die Küche ist klein, aber schön. Es gibt auch einen Balkon.
+T v2 | Word order: the verb comes second | word order
+what: In a German statement, the conjugated verb is always the second element. Only one element can come before it.
+when: In every main clause. You may start with the subject, a time, a place or an object, but the verb keeps its second position.
+how: If you start with something other than the subject, the subject moves behind the verb: "Ich gehe heute" becomes "Heute gehe ich". Later in the sentence, the usual order is time, manner, place.
+table: 1st|2nd: verb|rest // Ich|gehe|heute ins Kino. // Heute|gehe|ich ins Kino. // Ins Kino|gehe|ich heute.
+ex: Morgen fahre ich mit dem Zug nach Ulm. = Tomorrow I am going to Ulm by train.
+ex: In Hamburg regnet es oft. = It often rains in Hamburg.
+ex: Den Film kenne ich. = I know that film.
+mis: Heute ich gehe ins Kino. => Heute gehe ich ins Kino. :: "Heute" takes first place, so the verb must come next.
+mis: Ich fahre nach Berlin morgen. => Ich fahre morgen nach Berlin. :: Time comes before place in German, the opposite of English.
+mis: Ich oft trinke Tee. => Ich trinke oft Tee. :: Words like "oft" go after the verb, not before it.
+exc: und, aber, oder and denn sit in position zero. They do not count as the first element.
+G Heute {gehe ich|ich gehe|gehen ich} ins Kino. :: "Heute" is first, so the verb comes second and the subject third.
+G Ich fahre {morgen nach Wien|nach Wien morgen|nach morgen Wien}. :: Time before place.
+G Am Montag {arbeitet er|er arbeitet|arbeiten er} nicht. :: The verb takes second place.
+G Ich {trinke oft|oft trinke|oft trinken} Kaffee. :: Frequency words follow the verb.
+G Er kommt nicht, denn {er ist|ist er|er sein} krank. :: "denn" does not count, so normal order follows.
+G In München {wohnen wir|wir wohnen|wohnt wir} seit Mai. :: The place comes first, then the verb.
+G Wir fahren {um acht mit dem Bus zur Schule|zur Schule um acht mit dem Bus|mit dem Bus zur Schule um acht}. :: Time, manner, place.
+G Dann {machen wir|wir machen|macht wir} eine Pause. :: "Dann" counts as the first element.
+G Leider {habe ich|ich habe|hat ich} keine Zeit. :: "Leider" counts as the first element.
+G Ich bin müde, aber {ich gehe|gehe ich|geht ich} mit. :: "aber" sits in position zero, so subject then verb.

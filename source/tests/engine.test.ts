@@ -1,0 +1,29 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+import { checkDe, checkEn } from '../src/engine/check'; import { checkGerman } from '../src/engine/grammarCheck';
+import { newCard, review, due, queue, retention } from '../src/engine/srs'; import * as E from '../src/engine/exercises';
+import type { Unit, Topic, LessonKind } from '../src/types'; import { LESSON_KINDS } from '../src/types';
+const units=fs.readdirSync('public/content').map(f=>JSON.parse(fs.readFileSync('public/content/'+f,'utf8')) as Unit);
+const topics=JSON.parse(fs.readFileSync('src/generated/topics.json','utf8')) as Topic[];
+test('German answers',()=>{
+  assert.equal(checkDe('ich gebe dem mann das geld',['Ich gebe dem Mann das Geld.']).grade,'exact');
+  assert.equal(checkDe('Ich gebe den Mann das Geld',['Ich gebe dem Mann das Geld.']).ok,false);
+  assert.match(checkDe('Ich gebe den Mann das Geld',['Ich gebe dem Mann das Geld.']).notes[0],/dem/);
+  assert.equal(checkDe('Schluessel',['Schlüssel']).ok,true); assert.equal(checkDe('schon',['schön']).ok,false);
+  assert.match(checkDe('Heute ich gehe ins Kino',['Heute gehe ich ins Kino.']).notes[0],/order/);
+  assert.equal(checkDe('Schlüssel',['der Schlüssel'],{word:true,art:'der'}).ok,false);
+  assert.equal(checkDe('ein kleiner Haus',['ein kleines Haus']).ok,false); assert.equal(checkDe('',['ja']).ok,false);
+  assert.equal(checkDe('die Wohnnung',['die Wohnung'],{word:true}).grade,'close');});
+test('English answers',()=>{assert.equal(checkEn("I'm learning German",['I am learning German.']).ok,true);assert.equal(checkEn('house',['the house'],{word:true}).ok,true);assert.equal(checkEn('She lives here',['He lives here.']).ok,false);assert.equal(checkEn("I can't come",['I cannot come.']).ok,true)});
+test('grammar rules flag clear errors',()=>{for(const[s,t]of[['Ich habe nach Berlin gefahren.','perfekt'],['Ich fahre mit das Auto.','dative'],['Heute ich gehe ins Kino.','v2'],['Ich lerne Deutsch, weil ich bin neugierig.','subordinate'],['Ich habe ein Bruder.','accusative'],['Das ist mein Mutter.','articles'],['Ich wohnt in Ulm.','praesens'],['Ich warte für den Bus.','verbprep']]){assert.ok(checkGerman(s).some(i=>i.topic===t),s+JSON.stringify(checkGerman(s)))}});
+test('grammar rules stay quiet on every correct sentence in the course',()=>{const bad:string[]=[];const all=units.flatMap(u=>[...u.sentences.flatMap(s=>s.de),...u.dialogue.lines.map(l=>l.de),...u.combine.flatMap(c=>c.de),...u.reading.text.split(/(?<=[.!?])\s+/),u.writing.model]);const sc=JSON.parse(fs.readFileSync('src/generated/scenarios.json','utf8'));for(const z of sc)for(const t of z.turns)all.push(t.easy.de,t.hard.de,...t.samples.map((x:any)=>x.de));for(const t of topics)all.push(...t.ex.map(e=>e.de),...t.mistakes.map(m=>m.right),...t.gaps.map(g=>g.before+g.options[0]+g.after));for(const s of all){const i=checkGerman(s);if(i.length)bad.push(s+' -> '+i.map(x=>x.text+' => '+x.fix).join('; '))}assert.deepEqual(bad,[])});
+test('spaced repetition',()=>{const t0=new Date('2026-01-01T10:00:00Z');let c=newCard('x','word','a1-1','a','b',t0);c=review(c,'good',t0);let d=+t0;const gaps:number[]=[];for(let i=0;i<6;i++){d=due(c);const n=new Date(d);c=review(c,'good',n);gaps.push(due(c)-d)}assert.ok(gaps.at(-1)!>gaps[1]*2,'intervals grow');const before=c.card.stability;const f=review(c,'again',new Date(due(c)));assert.ok(f.card.stability<before);assert.equal(f.bad,1);const one=review(newCard('y','word','a1-1','a','b',t0),'easy',t0);const r=retention(one,new Date(due(one)));assert.ok(r>.8&&r<.97,String(r));
+  const a={...f,id:'a'};assert.equal(queue([c,a],new Date(due(a)+1000))[0]?.id,'a')});
+test('every lesson builds and every keyed answer is accepted',()=>{const seen=new Set<string>();for(const u of units){const t=topics.find(t=>t.id===u.topic)!;for(const k of LESSON_KINDS){const L=E.buildLesson(u,t,k.kind as LessonKind);assert.ok(L.length>=5,u.id+k.kind+L.length);for(const x of L){seen.add(x.type);if(x.options){assert.ok(x.options.includes(x.answer!),x.id);assert.equal(new Set(x.options).size,x.options.length,x.id)}if(x.answers){const v=x.type==='toEn'?checkEn(x.answers[0],x.answers):checkDe(x.answers[0],x.answers);assert.equal(v.grade,'exact',x.id)}if(x.type==='mc')assert.equal(x.options!.length,4,x.id)}
+  let run=1;for(let i=1;i<L.length;i++){run=L[i].type===L[i-1].type&&L[i].type!=='teach'?run+1:1;assert.ok(run<=3,`${u.id} ${k.kind} repeats ${L[i].type}`)}}}
+  console.log([...seen].sort().join(' '),seen.size);assert.equal(seen.size,21)});
+test('gap items: wrong options never equal right',()=>{for(const t of topics)for(const g of t.gaps)assert.ok(!g.options.slice(1).includes(g.options[0]))});
+test('mastery and placement',()=>{for(const l of['A1','B1','C2']){const us=units.filter(u=>u.level===l);const m=E.buildMastery(us,topics.filter(t=>t.level===l));assert.equal(m.length,24,l+m.length)}const p=E.buildPlacement(units,topics);assert.equal(p.length,26)});
+import { ics } from '../src/engine/reminders'; import { gradeWriting } from '../src/ui/Player';
+test('calendar reminders',()=>{const r={goal:true,goalTime:'18:30',streak:true,streakTime:'21:00',weekly:true,review:false,reviewTime:'08:00',achievements:false};const c=ics(r,20,'https://x.y/',new Date(2026,11,23,19,0));assert.equal(c.n,3);assert.match(c.text,/DTSTART:20261224T183000/);assert.match(c.text,/DTSTART:20261223T210000/);assert.match(c.text,/DTSTART:20261227T180000/);assert.ok(c.text.split('\r\n').every(l=>l.length<=75))});
+test('every model text passes its own writing task',()=>{for(const u of units){const g=gradeWriting(u.writing.model,u.writing.need);assert.ok(g.met.every(Boolean)&&g.ok,u.id+JSON.stringify(g))}});
+test('rules catch mistakes with everyday nouns',()=>{assert.ok(checkGerman('Ja, einen Kaffee mit das Eis bitte.').length);assert.ok(checkGerman('Ich gehe mit der Hund.').length)});

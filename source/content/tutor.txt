@@ -1,0 +1,116 @@
+q kennen wissen know difference | kennen or wissen?
+a Both mean "to know". Use kennen for people, places and things you are familiar with, always with a direct object: "Ich kenne Berlin." Use wissen for facts, usually with a clause: "Ich weiß, wo Berlin liegt."
+e Ich kenne den Film. = I know the film. ; Ich weiß, wann der Film beginnt. = I know when the film starts.
+t accusative
+q dem den mann case | Why "dem Mann" and not "den Mann"?
+a It depends on the job the man does in the sentence. If he is the direct object, use the accusative: den Mann. If he receives something, or follows a dative verb (helfen, danken, gehören) or a dative preposition (mit, von, bei, zu, aus, nach, seit), use the dative: dem Mann.
+e Ich sehe den Mann. = I see the man. ; Ich helfe dem Mann. = I help the man. ; Ich gebe dem Mann den Schlüssel. = I give the man the key.
+t dative
+q verb end weil dass last why position | Why does the verb go to the end?
+a Words like weil, dass, wenn, ob, obwohl and als start a subordinate clause. In a subordinate clause, the conjugated verb goes to the very end. After und, aber, oder, denn and sondern, the normal order stays.
+e Ich bleibe hier, weil es regnet. = I'm staying here because it's raining. ; Ich bleibe hier, denn es regnet. = I'm staying here, because it's raining.
+t subordinate
+q als wenn wann when | als, wenn or wann?
+a All three can mean "when". als: one single event or period in the past. wenn: repeated events, or the present and future (also "if"). wann: a question about time, direct or indirect.
+e Als ich klein war, wohnte ich in Ulm. = When I was little, I lived in Ulm. ; Wenn ich Zeit habe, lese ich. = When I have time, I read. ; Wann kommst du? = When are you coming?
+t praeteritum
+q seit vor ago since for | seit or vor?
+a seit is for something that is still going on, and German uses the present tense: "Ich lerne seit einem Jahr Deutsch." vor means "ago", for something finished: "Vor einem Jahr war ich in Wien." Both take the dative.
+e Ich wohne seit drei Jahren hier. = I have lived here for three years. ; Vor drei Jahren bin ich umgezogen. = I moved three years ago.
+t dative
+q sein haben perfekt auxiliary bin habe gegangen | haben or sein in the perfect tense?
+a Most verbs take haben. Use sein for movement from A to B (gehen, fahren, fliegen), for a change of state (aufwachen, sterben, werden), and with bleiben, sein and passieren.
+e Ich bin nach Hause gegangen. = I went home. ; Ich habe zu Hause gearbeitet. = I worked at home.
+t perfekt
+q nach zu in to going preposition | nach, zu or in for "to"?
+a nach: cities and countries without an article, and "nach Hause". in plus accusative: countries with an article, and buildings or areas you enter (in die Schweiz, ins Kino). zu plus dative: people, and places as a destination (zum Arzt, zum Bahnhof).
+e Ich fahre nach Köln. = I'm going to Cologne. ; Wir gehen ins Kino. = We're going to the cinema. ; Ich gehe zum Arzt. = I'm going to the doctor.
+t twoway
+q nicht kein negation not | nicht or kein?
+a kein negates a noun that would have ein or no article: "Ich habe kein Auto." nicht negates everything else: verbs, adjectives, or nouns with a definite article. nicht usually stands late in the sentence, but before adjectives, places and the second verb part.
+e Ich habe keine Zeit. = I have no time. ; Ich kenne den Mann nicht. = I don't know the man. ; Das ist nicht teuer. = That isn't expensive.
+t articles
+q weil denn because | weil or denn?
+a Both mean "because". weil sends the verb to the end. denn keeps normal word order. weil is more common in speech, and denn can't start the sentence.
+e Ich schlafe, weil ich müde bin. = I'm sleeping because I'm tired. ; Ich schlafe, denn ich bin müde. = I'm sleeping, because I'm tired.
+t subordinate
+q sondern aber but | aber or sondern?
+a Use sondern after a negative when you correct it: "nicht rot, sondern blau". Use aber for every other "but".
+e Er kommt nicht heute, sondern morgen. = He's not coming today, but tomorrow. ; Es ist klein, aber schön. = It's small but nice.
+t twopart
+q du sie formal polite | du or Sie?
+a du is for friends, family, children and, in many workplaces, colleagues. Sie is for strangers, officials and business. If you're not sure, start with Sie and wait until someone offers you du. Sie always has a capital letter and takes the same verb form as "sie" (they).
+e Können Sie mir helfen? = Can you help me? (formal) ; Kannst du mir helfen? = Can you help me? (informal)
+t praesens
+q gender der die das guess remember | How do I know if it's der, die or das?
+a Learn the article with the noun. Some endings are reliable. die: -ung, -heit, -keit, -schaft, -tät, -ion. das: -chen, -lein, -ment (mostly), and verbs used as nouns. der: days, months, seasons, weather, -ismus, and most male persons. In a compound, the last part decides: die Haustür, because die Tür.
+e die Zeitung = the newspaper ; das Mädchen = the girl ; der Montag = Monday
+t articles
+q accusative dative difference case | Accusative or dative?
+a The accusative is the direct object: what is affected? The dative is the receiver: who benefits? Prepositions can decide too. Always accusative: durch, für, gegen, ohne, um. Always dative: aus, bei, mit, nach, seit, von, zu. Both: an, auf, hinter, in, neben, über, unter, vor, zwischen.
+e Ich kaufe einen Kaffee. = I'm buying a coffee. ; Ich trinke Kaffee mit einem Freund. = I'm drinking coffee with a friend.
+t dative
+q adjective ending endings | How do adjective endings work?
+a Ask one question: does the article already show the case and gender clearly? If yes, the adjective takes -e or -en. If not, the adjective takes the ending of the missing article: ein alter Mann (der), ein altes Haus (das), kalte Milch (die). In the dative and genitive after an article, and in all plurals after an article, it is always -en.
+e der alte Mann = the old man ; ein alter Mann = an old man ; mit dem alten Mann = with the old man
+t adjective
+q word order time place position second | What is the basic word order?
+a The conjugated verb is the second element in a main clause. Whatever comes first, the subject is then right next to the verb. After that: time, manner, place. Participles, infinitives and separable prefixes go to the end.
+e Morgen fahre ich mit dem Zug nach Bonn. = Tomorrow I'm going to Bonn by train.
+t v2
+q werden wird will future passive | What are the three uses of werden?
+a 1. To become: "Ich werde müde." 2. Future, with an infinitive: "Ich werde kommen." 3. Passive, with a participle: "Das Haus wird gebaut."
+e Er wird Arzt. = He's becoming a doctor. ; Es wird regnen. = It will rain. ; Hier wird gearbeitet. = Work is being done here.
+t futur
+q das dass that | das or dass?
+a das is an article or pronoun: if you can replace it with "dieses" or "welches", write das. dass is a linking word that starts a clause and sends the verb to the end.
+e Das Buch, das ich lese, ist gut. = The book I'm reading is good. ; Ich weiß, dass er kommt. = I know that he's coming.
+t relative
+q wenn ob if whether | wenn or ob for "if"?
+a If you can say "whether" in English, use ob: "Ich weiß nicht, ob er kommt." If it is a condition, use wenn: "Wenn er kommt, essen wir."
+e Weißt du, ob der Laden offen ist? = Do you know if the shop is open? ; Wenn der Laden offen ist, kaufe ich Brot. = If the shop is open, I'll buy bread.
+t subordinate
+q stehen stellen liegen legen put | stellen or stehen, legen or liegen?
+a stellen and legen are actions: you put something somewhere, so use the accusative. stehen and liegen describe where it is: use the dative. stellen/stehen is for upright things, legen/liegen for things lying flat.
+e Ich stelle die Flasche auf den Tisch. = I put the bottle on the table. ; Die Flasche steht auf dem Tisch. = The bottle is on the table.
+t twoway
+q viel viele sehr much many very | viel, viele or sehr?
+a viel goes with things you can't count and with verbs (viel Zeit, viel arbeiten). viele goes with plurals (viele Leute). sehr means "very" and goes with adjectives and some verbs of feeling (sehr gut, ich mag dich sehr).
+e Ich habe viel Arbeit. = I have a lot of work. ; Das ist sehr schön. = That's very nice.
+t comparative
+q mochte möchte mag gern like | mögen, möchte or gern?
+a mögen: to like a person or thing: "Ich mag Kaffee." gern plus a verb: to like doing something: "Ich trinke gern Kaffee." möchte: would like, right now: "Ich möchte einen Kaffee."
+e Ich schwimme gern. = I like swimming. ; Ich möchte schwimmen gehen. = I'd like to go swimming.
+t modal
+q um zu damit dass purpose in order | um ... zu or damit?
+a Both express a purpose. If both parts have the same subject, use um ... zu. If the subjects are different, use damit.
+e Ich lerne, um die Prüfung zu bestehen. = I study to pass the exam. ; Ich helfe ihm, damit er die Prüfung besteht. = I help him so that he passes the exam.
+t infinitive
+q trotzdem obwohl although | obwohl or trotzdem?
+a obwohl (although) starts a subordinate clause, so the verb goes to the end. trotzdem (nevertheless) starts a main clause, so the verb comes straight after it.
+e Obwohl es regnet, gehe ich raus. = Although it's raining, I'm going out. ; Es regnet. Trotzdem gehe ich raus. = It's raining. I'm going out anyway.
+t subordinate
+q pronunciation umlaut ü ö ä say | How do I pronounce ä, ö and ü?
+a ä: like the e in "bed". ö: say "ay" and round your lips as if saying "oh". ü: say "ee" and round your lips as if saying "oo". Hold your tongue still and move only your lips.
+e schon, schön = already, beautiful ; Bruder, Brüder = brother, brothers
+t praesens
+q pronunciation ch ich ach sound | How do I pronounce "ch"?
+a After a, o, u and au, it is made at the back of the throat: ach, Buch, auch. After every other sound, it is soft, like the first sound in "huge": ich, nicht, Milch. The ending -ig is pronounced like "ich" in standard German: wichtig.
+e ich, nicht, Milch = I, not, milk ; Buch, Nacht, auch = book, night, also
+t praesens
+q sich reflexive mich mir | mich or mir with reflexive verbs?
+a Normally mich: "Ich wasche mich." If there is another direct object, such as a part of the body, use mir: "Ich wasche mir die Hände."
+e Ich ziehe mich an. = I'm getting dressed. ; Ich ziehe mir die Schuhe an. = I'm putting my shoes on.
+t reflexive
+q genitive wegen des of possession 's | How do I say "of" or "'s"?
+a For names add -s: Annas Auto. For other nouns, use the genitive: das Auto meines Bruders. In everyday speech, von plus dative is common too: das Auto von meinem Bruder.
+e Das ist Marias Buch. = That's Maria's book. ; das Ende des Films = the end of the film
+t genitive
+q konjunktiv würde hätte wäre would | How do I say "would"?
+a würde plus infinitive works for most verbs: "Ich würde gehen." For sein, haben and the modals, use the short forms: wäre, hätte, könnte, müsste, sollte.
+e Ich würde gern bleiben. = I'd like to stay. ; Das wäre toll. = That would be great.
+t konjunktiv2
+q learn vocabulary remember tips improve | How can I remember words better?
+a Learn nouns with their article and plural. Learn words in short sentences, and say them aloud. Test yourself instead of rereading. Trust the review queue: a word comes back just before you are likely to forget it. Ten minutes every day beat an hour once a week.
+e
+t articles
