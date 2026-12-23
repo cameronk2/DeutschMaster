@@ -1,5 +1,0 @@
-/** Installed iPhone web apps can report a viewport that is short by the height of the status bar, which leaves an empty strip
- *  under the page. The missing height is measured and handed to the CSS as --gap. Everywhere else it stays 0. */
-export const missingHeight=(screenH:number,innerH:number,safeTop:number)=>{const m=screenH-innerH;return safeTop>=20&&m>=20&&Math.abs(m-safeTop)<=6?m:0};
-export function watchViewport(){const alone=(navigator as any).standalone===true;if(!alone)return;const p=document.createElement('div');p.style.cssText='position:fixed;top:0;visibility:hidden;pointer-events:none;height:env(safe-area-inset-top)';document.body.append(p);
- const f=()=>{const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;const portrait=innerHeight>innerWidth;document.documentElement.style.setProperty('--gap',(portrait?missingHeight(Math.max(screen.height,screen.width),innerHeight,p.offsetHeight):0)+'px')};f();addEventListener('resize',f);addEventListener('orientationchange',()=>setTimeout(f,300));document.addEventListener('visibilitychange',f);setTimeout(f,600)}
