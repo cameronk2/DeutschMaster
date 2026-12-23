@@ -8,8 +8,12 @@ export const normDe=(s:string)=>stripPunct(s).toLowerCase();
 export const foldDe=(s:string)=>s.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
 const bare=(s:string)=>s.replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss');
 export function lev(a:string,b:string){const d=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[j]=Math.min(d[j],p+1);p=t}}return d[b.length]}
+let known:(w:string)=>boolean=()=>false;
+/** Real German words are never treated as typos of another word (konnte / könnte, Bruder / Brüder). */
+export const setKnownWords=(f:(w:string)=>boolean)=>{known=f};
+const spell=(got:string,right:string)=>bare(got)===bare(right)?`Watch the umlaut or ß: “${right}”, not “${got}”.`:`Check the spelling: “${right}”, not “${got}”.`;
 /** A slip of the finger, not a wrong form: same ending, long word, one letter out. */
-const slip=(a:string,b:string)=>a!==b&&b.length>=5&&lev(a,b)===1&&a.slice(-2)===b.slice(-2)&&a[0]===b[0];
+const slip=(a:string,b:string)=>a!==b&&!known(a)&&b.length>=5&&lev(a,b)===1&&a.slice(-2)===b.slice(-2)&&a[0]===b[0];
 const ARTS=new Set('der die das den dem des ein eine einen einem einer eines kein keine keinen keinem keiner keines mein meine meinen meinem meiner meines dein deine deinen deinem deiner sein seine seinen seinem seiner ihr ihre ihren ihrem ihrer unser unsere unseren unserem unserer'.split(' '));
 const PRON=new Set('ich du er sie es wir ihr mich dich ihn uns euch mir dir ihm ihnen sich'.split(' '));
 export function align(got:string[],want:string[]){ // LCS alignment
@@ -40,16 +44,16 @@ export function checkDe(given:string,answers:string[],opt:{word?:boolean;art?:st
         if(caps.length||first)notes.push(`German nouns start with a capital letter: ${(caps.length?caps:[aw[0]]).join(', ')}.`)}
       return{ok:true,grade:'exact',notes,expected:a}}
     const d=lev(g,n);if(d<score){score=d;best=a}}
-  for(const a of answers){const n=normDe(a);if(foldDe(g)===foldDe(n))return{ok:true,grade:'close',notes:[`Correct. The usual spelling is “${a}”.`],expected:a};
-    const x=g.split(' '),y=n.split(' ');if(x.length===y.length){let slips=0,bad=false;x.forEach((w,i)=>{if(w===y[i]||foldDe(w)===foldDe(y[i]))return;if(slip(w,y[i]))slips++;else bad=true});if(!bad&&slips<=1)return{ok:true,grade:'close',notes:['Small typo, but the answer is right.'],expected:a}}}
+  for(const a of answers){const n=normDe(a);if(foldDe(g)===foldDe(n))return{ok:true,grade:'close',notes:['This spelling is accepted, but the version with the umlaut or ß is the usual one.'],expected:a};
+    const x=g.split(' '),y=n.split(' ');if(x.length===y.length){let bad=false;const sl:string[]=[];const orig=stripPunct(a).split(' ');x.forEach((w,i)=>{if(w===y[i]||foldDe(w)===foldDe(y[i]))return;if(slip(w,y[i]))sl.push(spell(stripPunct(given).split(' ')[i]||w,orig[i]||y[i]));else bad=true});if(!bad&&sl.length<=1)return{ok:true,grade:'close',notes:sl,expected:a,diff:diffOf(given,a)}}}
   if(opt.art&&normDe(given)===normDe(answers[0]).replace(/^(der|die|das) /,''))return{ok:false,grade:'wrong',notes:[`The word is right, but learn it with its article: “${opt.art}”.`],expected:answers[0]};
   return{ok:false,grade:'wrong',notes:explainDe(given,best),expected:best,diff:diffOf(given,best)}}
 export function checkEn(given:string,answers:string[],opt:{word?:boolean}={}):Verdict{
   const cl=(s:string)=>{let x=normEn(s);if(opt.word)x=x.replace(/^(to|the|a|an) /,'');return x};const g=cl(given);
   const loose=(s:string)=>s.replace(/\b(the|a|an|that)\b/g,'').replace(/\s+/g,' ').trim();
   for(const a of answers)if(g===cl(a))return{ok:true,grade:'exact',notes:[],expected:a};
-  for(const a of answers){const n=cl(a);if(loose(g)&&loose(g)===loose(n))return{ok:true,grade:'close',notes:['Right. The wording below is a little more natural.'],expected:a};
-    const x=g.split(' '),y=n.split(' ');if(x.length===y.length){let s=0,bad=false;x.forEach((w,i)=>{if(w===y[i])return;if(y[i].length>=5&&lev(w,y[i])===1)s++;else bad=true});if(!bad&&s<=1)return{ok:true,grade:'close',notes:['Small typo, but the answer is right.'],expected:a}}}
+  for(const a of answers){const n=cl(a);if(loose(g)&&loose(g)===loose(n))return{ok:true,grade:'close',notes:['Right. The wording above is a little more natural.'],expected:a};
+    const x=g.split(' '),y=n.split(' ');if(x.length===y.length){const s:string[]=[];let bad=false;x.forEach((w,i)=>{if(w===y[i])return;if(y[i].length>=5&&lev(w,y[i])===1)s.push(`Check the spelling: “${y[i]}”, not “${w}”.`);else bad=true});if(!bad&&s.length<=1)return{ok:true,grade:'close',notes:s,expected:a}}}
   let best=answers[0],sc=1e9;for(const a of answers){const d=lev(g,cl(a));if(d<sc){sc=d;best=a}}
   const a=g.split(' '),b=cl(best).split(' ');const{w}=align(a,b);const miss=b.filter((_,i)=>!w[i]);
   return{ok:false,grade:'wrong',notes:[!g?'You left this one empty.':miss.length&&miss.length<=3?`Look again at: ${miss.join(', ')}.`:'The meaning is different.'],expected:best}}

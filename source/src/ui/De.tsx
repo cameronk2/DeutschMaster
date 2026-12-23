@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useRef, useState } from 'react';import lexJ from '../generated/lexicon.json';import { find, tokens, type Lex, type Found } from '../engine/lookup';import { sentences } from '../engine/split';import { Icon, Say, Art } from './kit';import { haptic } from '../engine/speech';import * as S from '../store';
-const lex=lexJ as unknown as Lex;const NAMES=new Set<string>();
+import { useEffect, useMemo, useRef, useState } from 'react';import lexJ from '../generated/lexicon.json';import { find, tokens, type Lex, type Found } from '../engine/lookup';import { sentences } from '../engine/split';import { Icon, Say, Art } from './kit';import { setKnownWords } from '../engine/check';import { haptic } from '../engine/speech';import * as S from '../store';
+const lex=lexJ as unknown as Lex;setKnownWords(w=>w in lex.w);
 interface Pick{key:string;text:string;n:number;en?:string;f:Found}
 let cur:Pick|null=null;const subs=new Set<()=>void>();const setP=(p:Pick|null)=>{cur=p;subs.forEach(f=>f())};const usePick=()=>{const[,f]=useState(0);useEffect(()=>{const g=()=>f(x=>x+1);subs.add(g);return()=>{subs.delete(g)}},[]);return cur};
-export const closeWord=()=>{if(cur)setP(null)};void NAMES;
+export const closeWord=()=>{if(cur)setP(null)};
 let ids=0;
 /** A German sentence whose words open their English meaning. `en` is the full translation, offered in the card. */
 export function De({t,en,off,mark}:{t:string;en?:string;off?:boolean;mark?:boolean[]}){const id=useMemo(()=>`d${ids++}`,[]);const p=usePick();const tk=useMemo(()=>tokens(t),[t]);const[foc,sf]=useState(-1);const n=tk.filter(x=>x.word).length;
