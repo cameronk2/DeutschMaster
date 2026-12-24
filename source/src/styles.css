@@ -48,6 +48,10 @@ table.g{border-collapse:collapse;width:100%;font-size:.93rem}.g th,.g td{text-al
 /* tap a word */
 .w{cursor:pointer;border-radius:5px;padding:.12em 0;margin:-.12em 0;-webkit-user-select:none;user-select:none}.w.on{background:var(--sign);color:var(--sign-ink);box-shadow:0 0 0 3px var(--sign)}.w.mk{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.w.foc{outline:2px solid var(--der);outline-offset:1px}.de:focus-visible{outline-offset:4px;border-radius:4px}@media(hover:hover){.w:hover{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}}
 .wcard{position:fixed;z-index:55;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 12px);width:min(536px,calc(100vw - 24px));max-height:52dvh;overflow:auto;background:var(--card2);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 0 0 1px var(--line),0 14px 44px rgba(0,0,0,.45);animation:up .18s cubic-bezier(.2,.8,.2,1)}.wcard .chip{background:var(--bg)}.wcard .ib.f{background:var(--bg)}.wcard .note{background:var(--bg)}
+/* answers sit low, within reach of the thumb and next to the Check button */
+.pbody>.stack:not(.pop){flex:1 0 auto}.ans{margin-top:auto}.pbody>.ans{margin-top:auto;flex:0 0 auto}.ans~.ans{margin-top:0}
+/* with the keyboard open, the exercise takes exactly the space above it */
+.kb .play{top:var(--vt);bottom:auto;height:var(--vh);padding-top:max(0px,calc(env(safe-area-inset-top) - var(--vt)))}.kb .pfoot{padding:8px 20px 10px;box-shadow:none}.kb .dk{display:none}.kb .pbody{gap:12px;padding:8px 20px 10px}.kb .pbody .stack.l{gap:12px}.kb .q{font-size:1.25rem}.kb .ib.big{width:56px;height:56px}
 /* paint below the page edge without moving any control */
 .tabs{box-shadow:0 90px 0 var(--bg)}.pfoot{box-shadow:0 90px 0 var(--bg)}.pfoot.ok{box-shadow:0 90px 0 var(--ok-bg)}.pfoot.no{box-shadow:0 90px 0 var(--no-bg)}.modal>div{box-shadow:0 90px 0 var(--card)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

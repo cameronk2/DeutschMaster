@@ -1,0 +1,14 @@
+// Collects every German text the app can speak, grouped into audio packs. Output: /tmp/audio.json
+import fs from 'node:fs';import type { Topic, Scenario, Unit } from '../src/types';import { sentences } from '../src/engine/split';import { texts } from './words';
+const G=(f:string)=>JSON.parse(fs.readFileSync(`src/generated/${f}.json`,'utf8'));const out:Record<string,Map<string,number>>={};const add=(p:string,t:string,word=0)=>{t=t.trim();if(!t||!/\p{L}/u.test(t))return;for(const m of Object.values(out))if(m.has(t))return;(out[p]??=new Map()).set(t,word)};
+const clean=(s:string)=>s.replace(/\s*\([^)]*\)\s*$/,'');const units=texts().units as Unit[];const topics=G('topics') as Topic[];
+for(const u of units){const p=u.id;for(const v of u.vocab){add(p,(v.art?v.art+' ':'')+v.de,1);if(v.ex)add(p,v.ex.de)}for(const s of u.sentences)s.de.forEach(d=>add(p,d));for(const c of u.combine)c.de.forEach(d=>add(p,d));for(const l of u.dialogue.lines)add(p,l.de);for(const s of sentences(u.reading.text))add(p,s);
+ const t=topics.find(t=>t.id===u.topic)!;t.ex.forEach(e=>add(p,e.de));t.mistakes.forEach(m=>add(p,clean(m.right)));t.gaps.forEach(g=>add(p,(g.before+g.options[0]+g.after)))}
+for(const z of G('scenarios') as Scenario[]){for(const t of z.turns){add('talk',t.easy.de);add('talk',t.hard.de);t.samples.forEach(s=>add('talk',s.de));t.react.forEach(s=>add('talk',s.de))}add('talk',z.end.de)}
+for(const m of fs.readFileSync('src/engine/talk.ts','utf8').matchAll(/\b(?:de|f):'((?:[^'\\]|\\.)*)'/g))add('talk',m[1]);
+for(const e of G('tutor'))for(const x of e.ex)add('misc',x.de);for(const s of ['Hallo! So klinge ich.','Das ist mein normales Tempo.','Herzlich willkommen! Schön, dass du da bist.'])add('misc',s);
+const talk=fs.readFileSync('src/ui/Talk.tsx','utf8');const sounds=talk.slice(talk.indexOf('const SOUNDS'),talk.indexOf('SOUNDS[3].pair'));for(const m of sounds.matchAll(/\['([^']+)','[^']+'\]/g))add('misc',m[1],1);for(const m of sounds.matchAll(/pair:\['([^']+)','[^']+','([^']+)'/g)){add('misc',m[1],1);add('misc',m[2],1)}
+const lex=G('lexicon');const hash=(s:string)=>{let h=7;for(const c of s)h=(h*31+c.codePointAt(0)!)>>>0;return h};
+const forms=new Set<string>();for(const s of texts().t)for(const w of s.match(/\p{L}+(?:[-']\p{L}+)*/gu)||[])if(lex.w[w.toLowerCase()])forms.add(w);for(const k of Object.keys(lex.sep))forms.add(k);for(const p of lex.ph)forms.add(p[0]);
+const lower=new Set<string>();for(const w of [...forms].sort((a,b)=>+/^\p{Lu}/u.test(a)-+/^\p{Lu}/u.test(b))){if(lower.has(w.toLowerCase()))continue;lower.add(w.toLowerCase());add('w'+hash(w.toLowerCase())%16,w,1)}
+const o=Object.fromEntries(Object.entries(out).map(([k,m])=>[k,[...m]]));fs.writeFileSync('/tmp/audio.json',JSON.stringify(o));console.log(Object.values(o).flat().length,'clips');console.log([...new Set(Object.values(o).flat().map(x=>x[0] as string).filter(t=>/\d|[A-Z]{2}|\//.test(t)))].join('\n'));
