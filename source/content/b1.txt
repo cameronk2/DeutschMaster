@@ -34,7 +34,7 @@ D Verpasster Flug
 A: Du siehst ja furchtbar aus! Ich dachte, du bist in Lissabon. = You look awful! I thought you were in Lisbon.
 B: Dachte ich auch. Wir haben den Flug verpasst. = So did I. We missed the flight.
 A: Wie ist das denn passiert? = How on earth did that happen?
-B: Nachdem wir schon auf der Autobahn waren, merkte Jan, dass er seinen Pass vergessen hatte. = Once we were already on the motorway, Jan noticed that he had forgotten his passport.
+B: Als wir schon auf der Autobahn waren, merkte Jan, dass er seinen Pass vergessen hatte. = When we were already on the motorway, Jan noticed that he had forgotten his passport.
 A: Oh nein! Und dann seid ihr zurückgefahren? = Oh no! And then you drove back?
 B: Ja, und auf dem Rückweg gab es einen Unfall. Als wir endlich am Flughafen ankamen, war das Flugzeug seit zehn Minuten in der Luft. = Yes, and on the way back there was an accident. When we finally got to the airport, the plane had been in the air for ten minutes.
 A: Und jetzt? = And now?
@@ -61,10 +61,10 @@ exc: If the main clause is in the present, "nachdem" takes the perfect: "Nachdem
 G Nachdem er gegessen {hatte|hat|war}, schlief er ein. :: The eating came first, so use the past perfect.
 G Als ich kam, {war|hatte|ist} sie schon gegangen. :: "gehen" takes "sein": war gegangen.
 G Ich war müde, weil ich zu wenig geschlafen {hatte|war|habe gehabt}. :: "schlafen" takes "haben": hatte.
-G {Nachdem|Bevor|Während} wir getankt hatten, fuhren wir weiter. :: The refuelling came first: after.
-G {Während|Nachdem|Bis} ich duschte, klingelte es. :: Both things happened at the same time.
+G {Nachdem|Danach|Nach} wir getankt hatten, fuhren wir weiter. :: "after" with a verb is "nachdem". "nach" needs a noun, and "danach" starts a new main clause.
+G {Während|Dann|Bei} ich duschte, klingelte es. :: Both things happened at the same time.
 G Sie zeigte mir das Bild, das sie {gemalt hatte|malt hatte|gemalt war}. :: hatte plus participle.
-G Bevor wir losfuhren, {hatten|waren|haben} wir gefrühstückt. :: The breakfast was earlier: hatten.
+G Bevor wir losfuhren, {hatten|waren|hat} wir gefrühstückt. :: The breakfast was earlier: hatten.
 G Der Bus {war|hatte|wurde} schon abgefahren. :: "abfahren" is movement: war.
 G Nachdem sie {angekommen war|angekommen hatte|ankam}, rief sie an. :: "ankommen" takes "sein".
 G Er wusste nicht, was {passiert war|passiert hatte|passieren war}. :: "passieren" takes "sein".
@@ -261,7 +261,7 @@ W Do social media have more advantages or disadvantages? Give your opinion in 5 
 T infinitive | Infinitive with zu, um ... zu and ohne ... zu | infinitive clauses
 what: After many verbs, nouns and adjectives, a second verb takes "zu" and goes to the end: "Ich versuche, mehr zu schlafen."
 when: After verbs such as versuchen, vergessen, anfangen, vorhaben, and expressions such as "es ist wichtig" or "ich habe Lust". Use "um ... zu" for a purpose, "ohne ... zu" for "without doing" and "statt ... zu" for "instead of doing".
-how: The infinitive goes last with "zu" in front of it. With separable verbs, "zu" goes in the middle: aufzustehen. The subject must be the same in both parts, otherwise use "dass" or "damit".
+how: The infinitive goes last with "zu" in front of it. With separable verbs, "zu" goes in the middle: aufzustehen. Normally both parts have the same subject. If not, use "dass" or "damit".
 table: Structure|Example // zu|Ich habe vor, früher zu gehen. // separable|Ich habe vor, früher aufzustehen. // um ... zu|Ich spare, um zu reisen. // ohne ... zu|Er ging, ohne zu grüßen. // statt ... zu|Statt zu lernen, schlief er. // no zu|Ich muss gehen. Ich lasse ihn warten.
 ex: Es macht Spaß, zu kochen. = Cooking is fun.
 ex: Sie geht, ohne etwas zu sagen. = She leaves without saying anything.
@@ -273,11 +273,11 @@ exc: helfen, lernen, hören, sehen and lassen are often used without "zu": "Ich 
 G Ich habe vergessen, das Licht {auszuschalten|zu ausschalten|ausschalten}. :: "zu" goes inside a separable verb.
 G Er spart Geld, {um|für|damit} ein Auto zu kaufen. :: Purpose with the same subject: um ... zu.
 G Es ist wichtig, genug {zu schlafen|schlafen|geschlafen}. :: After "es ist wichtig", use "zu".
-G Sie ging, {ohne|statt dass|um} sich zu verabschieden. :: "without saying goodbye": ohne ... zu.
+G Sie ging, {ohne|dass|für} sich zu verabschieden. :: "without saying goodbye": ohne ... zu.
 G Ich kann heute nicht {kommen|zu kommen|gekommen}. :: No "zu" after a modal verb.
-G Ich spreche laut, {damit|um|dass} du mich verstehst. :: Two different subjects, so use "damit".
+G Ich spreche laut, {damit|um|ob} du mich verstehst. :: Two different subjects, so use "damit".
 G Hast du Lust, {mitzukommen|zu mitkommen|mitkommen zu}? :: "zu" goes inside: mitzukommen.
-G {Statt|Ohne|Um} zu arbeiten, spielt er am Handy. :: "instead of working": statt ... zu.
+G {Statt|Für|Damit} zu arbeiten, spielt er am Handy. :: "instead of working": statt ... zu.
 G Ich höre auf {zu rauchen|rauchen|rauche}. :: "aufhören" takes "zu".
 G Wir haben vor, ans Meer {zu fahren|fahren|gefahren}. :: "vorhaben" takes "zu".
 
@@ -312,7 +312,7 @@ S Wenn das Wetter besser wäre, könnten wir draußen essen. = If the weather we
 S Wir sollten uns bald entscheiden. = We should decide soon. / We ought to decide soon.
 X Ich habe kein Auto. Ich fahre nicht ans Meer. (unreal wenn) => Wenn ich ein Auto hätte, würde ich ans Meer fahren. / Ich würde ans Meer fahren, wenn ich ein Auto hätte. :: Turn reality around: no car now, so "hätte".
 X Er ist nicht hier. Er kann uns nicht helfen. (unreal wenn) => Wenn er hier wäre, könnte er uns helfen. / Er könnte uns helfen, wenn er hier wäre. :: "ist" becomes "wäre" and "kann" becomes "könnte".
-X Sag mir die Uhrzeit! (polite question) => Könnten Sie mir bitte die Uhrzeit sagen? / Könntest du mir bitte die Uhrzeit sagen? / Könnten Sie mir die Uhrzeit sagen? :: "könnten" turns a command into a polite request.
+X Sag mir die Uhrzeit! (polite question) => Könntest du mir bitte die Uhrzeit sagen? / Könnten Sie mir bitte die Uhrzeit sagen? / Könntest du mir die Uhrzeit sagen? / Könnten Sie mir die Uhrzeit sagen? :: "könnten" turns a command into a polite request.
 D Ein guter Rat
 A: Ich habe zwei Angebote: eins in Zürich und eins hier. = I have two offers: one in Zurich and one here.
 B: Wow! Und wo würdest du lieber arbeiten? = Wow! And where would you rather work?
@@ -342,10 +342,10 @@ mis: Ich würde habe gern einen Kaffee. => Ich hätte gern einen Kaffee. :: "wou
 mis: Wenn ich wäre du, würde ich gehen. => Wenn ich du wäre, würde ich gehen. :: The verb goes to the end of the wenn clause.
 exc: A few strong verbs keep a common short form: "ich käme", "es ginge", "ich wüsste gern".
 G Wenn ich Zeit {hätte|hatte|habe}, würde ich kommen. :: Unreal condition: hätte with an umlaut.
-G Ich {würde|wurde|werde} gern in Wien leben. :: "would" is "würde" with an umlaut.
+G Ich {würde|wurde|wäre} gern in Wien leben. :: "would" is "würde" with an umlaut.
 G Wenn er hier {wäre|war|ist}, könnte er helfen. :: Unreal: wäre.
 G {Könnten|Konnten|Können würden} Sie mir bitte helfen? :: Polite request: könnten.
-G Du {solltest|solltet|würdest} zum Arzt gehen. :: Advice: du solltest.
+G Du {solltest|solltet|sollte} zum Arzt gehen. :: Advice: du solltest.
 G Ich {hätte|wäre|würde} gern einen Tee. :: "Ich hätte gern" is the polite way to order.
 G Wenn ich du {wäre|hätte|würde}, würde ich warten. :: "If I were you": wäre.
 G An deiner Stelle {würde ich|ich würde|wäre ich} nichts sagen. :: The phrase takes first place, so the verb is next.
@@ -408,14 +408,14 @@ ex: Die Tür wird um acht geöffnet. = The door is opened at eight.
 ex: Er wurde gestern operiert. = He was operated on yesterday.
 ex: Das Problem kann gelöst werden. = The problem can be solved.
 mis: Das Haus ist gebaut in 1990. => Das Haus wurde 1990 gebaut. :: An action in the past needs "wurde", and years take no "in".
-mis: Der Brief wurde bei meiner Mutter geschrieben. => Der Brief wurde von meiner Mutter geschrieben. :: "by" a person is "von", not "bei".
+mis: Der Dieb wurde bei der Polizei gefasst. (by the police) => Der Dieb wurde von der Polizei gefasst. :: "by" someone is "von". "bei der Polizei" would mean "at the police station".
 mis: Das Auto ist repariert geworden. => Das Auto ist repariert worden. :: In the passive it is always "worden", without ge-.
 exc: "Die Tür ist geöffnet" (sein) describes a state. "Die Tür wird geöffnet" (werden) describes the action.
-G Hier {wird|ist|hat} ein neues Hotel gebaut. :: An ongoing action: wird + participle.
-G Das Buch {wurde|würde|war} 1950 geschrieben. :: Past passive: wurde, without an umlaut.
+G Hier {wird|werden|hat} ein neues Hotel gebaut. :: An ongoing action: wird + participle.
+G Das Buch {wurde|würde|hat} 1950 geschrieben. :: Past passive: wurde, without an umlaut.
 G Die Briefe {werden|wird|sind} jeden Tag gebracht. :: Plural subject and a repeated action: werden.
 G Das Fenster muss geputzt {werden|worden|sein werden}. :: Modal passive: participle plus werden.
-G Der Roman wurde {von|bei|mit} einer Lehrerin geschrieben. :: The person who does it follows "von".
+G Der Roman wurde {von|aus|seit} einer Lehrerin geschrieben. :: The person who does it follows "von".
 G Das Auto ist schon verkauft {worden|geworden|werden}. :: Passive perfect: worden.
 G Wo {werden|wird|wurdet} diese Schuhe hergestellt? :: "Schuhe" is plural: werden.
 G Die Stadt wurde {durch|von dem|mit} ein Feuer zerstört. :: A cause with the accusative: durch.
@@ -482,13 +482,13 @@ mis: Trotz dem schlechtem Wetter gingen wir. => Trotz des schlechten Wetters gin
 mis: Die Farbe des Auto gefällt mir. => Die Farbe des Autos gefällt mir. :: Masculine and neuter nouns add -s in the genitive.
 exc: Weak nouns take -n or -en instead of -s: des Kollegen, des Studenten. Names ending in s, x or z take an apostrophe: Hans' Auto.
 G Das ist das Büro {meines|meinem|meinen} Chefs. :: Possession, masculine: meines.
-G {Wegen|Trotz|Statt} des Staus kam ich zu spät. :: The traffic jam is the reason.
+G {Wegen|Weil|Denn} des Staus kam ich zu spät. :: "wegen" goes with a noun. "weil" and "denn" need a whole clause.
 G Trotz {des Regens|dem Regens|der Regen} gingen wir raus. :: "trotz" plus genitive masculine.
 G Während {der|die|den} Pause trinke ich Kaffee. :: Feminine genitive: der.
 G Der Vater {der|die|den} Kinder ist Koch. :: Genitive plural: der.
 G {Annas|Anna's|Annas'} Bruder heißt Tim. :: Add -s with no apostrophe.
 G Am Anfang {des Films|dem Film|des Film} war es langweilig. :: Masculine genitive plus -s.
-G {Statt|Trotz|Wegen} einer E-Mail schrieb er einen Brief. :: "instead of an e-mail".
+G {Statt|Obwohl|Sondern} einer E-Mail schrieb er einen Brief. :: "instead of an e-mail".
 G Innerhalb {einer|eine|einem} Woche war alles fertig. :: Feminine genitive: einer.
 G Die Meinung meines {Kollegen|Kolleges|Kollege} ist wichtig. :: "Kollege" is a weak noun: des Kollegen.
 
@@ -510,7 +510,7 @@ V leiten = to lead / to manage
 V entwickeln = to develop
 V flexibel = flexible
 V erfolgreich = successful
-V vollzeit = full-time
+V in Vollzeit = full-time
 S Ich interessiere mich für die Stelle als Assistentin. = I am interested in the position of assistant. / I am interested in the job as an assistant. / I'm interested in the position as assistant.
 S Worauf freust du dich am meisten? = What are you looking forward to most? / What are you most looking forward to? :: For things: wo(r) + preposition. For people: "Auf wen?"
 S Ich habe mich gut auf das Gespräch vorbereitet. = I prepared well for the interview. / I have prepared myself well for the interview.
@@ -557,8 +557,8 @@ G {Woran|An was für|Worüber} denkst du gerade? An den Urlaub. :: denken an: wo
 G Wir freuen uns {auf|über|für} die Ferien nächste Woche. :: Looking ahead: auf.
 G Das hängt {vom|am|auf dem} Wetter ab. :: abhängen von: vom.
 G Er kümmert sich {um|für|über} seine Mutter. :: sich kümmern um.
-G Nimmst du {an|in|bei} dem Kurs teil? :: teilnehmen an plus dative.
-G Hast du dich {um|für|zu} die Stelle beworben? :: sich bewerben um.
+G Nimmst du {an|in|auf} dem Kurs teil? :: teilnehmen an plus dative.
+G Hast du dich {um|an|nach} die Stelle beworben? :: sich bewerben um.
 G {Auf wen|Worauf|Auf wem} wartest du? Auf meinen Bruder. :: For people: preposition plus "wen".
 G Ich freue mich {darauf|darüber hin|drauf an}, dich zu sehen. :: "darauf" points ahead to the infinitive clause.
 
@@ -622,16 +622,16 @@ mis: Ich will dich morgen anrufen. (I will call) => Ich werde dich morgen anrufe
 mis: Er werdet kommen. => Er wird kommen. :: The er form of werden is "wird".
 mis: Ich werde gehen ins Kino. => Ich werde ins Kino gehen. :: The infinitive goes to the end.
 exc: werden has three jobs: future (werde + infinitive), passive (werde + participle) and "to become" (Ich werde Arzt).
-G Ich {werde|will|würde} dir morgen das Geld geben. Versprochen! :: A promise: werde.
+G Ich {werde|wird|wirst} dir morgen das Geld geben. Versprochen! :: A promise. The ich form of "werden" is "werde".
 G Du {wirst|werdest|wird} es schaffen. :: du wirst is irregular.
 G Morgen wird es {schneien|geschneit|schneit}. :: Future: infinitive at the end.
 G Wo ist Tom? Er {wird|hat|muss zu} wohl noch schlafen. :: A guess about now: wird wohl.
 G {Falls|Ob|Dass} es regnet, bleiben wir hier. :: A condition: in case.
 G Ihr {werdet|wird|werden} euch wundern. :: "ihr" with werden: werdet.
-G {Sobald|Bis|Bevor} ich fertig bin, komme ich nach. :: "as soon as".
+G {Sobald|Dann|Danach} ich fertig bin, komme ich nach. :: "as soon as".
 G Wir werden uns bald {wiedersehen|wiedergesehen|wieder zu sehen}. :: Bare infinitive at the end.
 G Sie hat vor, Medizin {zu studieren|studieren|studiert}. :: "vorhaben" takes "zu".
-G Warte hier, {bis|sobald|seit} ich zurückkomme! :: "until I come back".
+G Warte hier, {bis|dann|nach} ich zurückkomme! :: "until I come back".
 
 U b1-10 | Living together: culture and customs | Zusammenleben | I can link ideas in longer sentences and compare customs. | twopart
 V die Tradition, Traditionen = tradition

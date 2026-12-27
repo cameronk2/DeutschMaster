@@ -116,11 +116,11 @@ mis: Das Formular ist zu ausfüllen. => Das Formular ist auszufüllen. :: "zu" g
 exc: Not every verb can take -bar. "essbar" (edible) and "hörbar" (audible) exist, but for many verbs you need "lässt sich".
 G Das {lässt|lasst|lassen} sich leicht erklären. :: "das" takes "lässt".
 G Der Text ist schwer {zu verstehen|verstehen|verstanden}. :: sein + zu + infinitive.
-G Das Gerät ist nicht {reparierbar|repariert|reparieren}. Es gibt keine Ersatzteile mehr. :: Verb stem plus -bar: it can't be repaired.
-G Die Miete ist bis zum Dritten {zu zahlen|gezahlt|zahlen}. :: A duty: sein + zu.
+G Das Gerät ist nicht {reparierbar|reparierend|reparieren}. Es gibt keine Ersatzteile mehr. :: Verb stem plus -bar: it can't be repaired.
+G Die Miete ist bis zum Dritten {zu zahlen|zahlend|zahlen}. :: A duty: sein + zu.
 G Diese Flecken lassen sich nicht {entfernen|entfernt|zu entfernen}. :: "sich lassen" takes a bare infinitive.
 G Das Formular ist {auszufüllen|zu ausfüllen|ausfüllen}. :: "zu" goes inside a separable verb.
-G Der Pilz ist giftig, er ist nicht {essbar|esslich|gegessen}. :: "edible" is "essbar".
+G Der Pilz ist giftig, er ist nicht {essbar|esslich|essend}. :: "edible" is "essbar".
 G Hier {arbeitet man|man arbeitet|arbeiten man} viel. :: "man" plus an active verb, and the verb stays second.
 G Die Folgen {sind|haben|werden} noch nicht abzusehen. :: sein + zu + infinitive.
 G Der Termin {lässt sich|lässt|lassen sich} leider nicht verschieben. :: sich lassen: can be done.
@@ -178,7 +178,7 @@ mis: Ich hätte gegangen. => Ich wäre gegangen. :: "gehen" takes "sein", so it 
 mis: Du hättest gewartet sollen. => Du hättest warten sollen. :: With a modal verb, use two infinitives.
 exc: In a subordinate clause with two infinitives, "hätte" goes in front of them: "..., weil ich hätte warten sollen."
 G Wenn ich Zeit gehabt {hätte|wäre|würde}, wäre ich gekommen. :: "haben" takes "haben": hätte.
-G Er {wäre|hätte|würde} fast gefallen. :: "fallen" takes "sein": wäre.
+G Er {wäre|hätte|würde} fast gestürzt. :: "stürzen" takes "sein": wäre.
 G Du hättest mich {fragen sollen|gefragt sollen|fragen gesollt}. :: Two infinitives.
 G Ohne Stau {wären|hätten|würden} wir pünktlich gewesen. :: "sein" takes "sein": wären.
 G {Hätte|Wäre|Würde} ich das nur gewusst! :: "wissen" takes "haben".
@@ -186,7 +186,7 @@ G Sie tut so, als ob sie mich nicht gesehen {hätte|wäre|würde}. :: "als ob" w
 G Ich hätte dir helfen {können|gekonnt|zu können}. :: Infinitive, not participle.
 G Wenn er schneller gelaufen {wäre|hätte|würde}, hätte er gewonnen. :: "laufen" takes "sein".
 G Das {hättest|wärst|würdest} du nicht sagen dürfen. :: Modal verbs use "hätte".
-G Beinahe {hätte|wäre|würde} ich es vergessen. Gut, dass du anrufst! :: "vergessen" takes "haben" (here a participle): hätte.
+G Beinahe {hätte|wäre|wurde} ich es vergessen. Gut, dass du anrufst! :: "vergessen" takes "haben" (here a participle): hätte.
 
 U b2-4 | Formal and professional German | Formelles Deutsch | I can read and write in a formal, compact style. | nominal
 V die Maßnahme, Maßnahmen = measure / step
@@ -216,7 +216,7 @@ X Nachdem wir angekommen waren, aßen wir. (nach) => Nach unserer Ankunft aßen 
 X Während ich studierte, wohnte ich in Jena. (während + noun) => Während meines Studiums wohnte ich in Jena. / Während des Studiums wohnte ich in Jena. :: "während" is also a preposition with the genitive.
 D Telefonat mit dem Bauamt
 A: Bauamt, Lindner. = Planning office, Lindner speaking.
-B: Guten Tag, Frau Lindner. Es geht um meinen Antrag auf eine Baugenehmigung vom vierten März. = Good morning, Ms Lindner. It's about my application for a building permit dated the fourth of March.
+B: Guten Tag, Frau Lindner. Es geht um meinen Antrag auf eine Baugenehmigung vom vierten März. = Hello, Ms Lindner. It's about my application for a building permit dated the fourth of March.
 A: Einen Moment. Hier habe ich ihn. Es fehlt noch der Nachweis zum Brandschutz. = One moment. Here it is. The fire safety certificate is still missing.
 B: Den habe ich vor zwei Wochen nachgereicht. = I submitted that two weeks ago.
 A: Bei uns ist nichts eingegangen. Könnten Sie ihn mir per E-Mail zukommen lassen? = We haven't received anything. Could you send it to me by email?
@@ -307,10 +307,10 @@ exc: "zu" plus present participle means "to be done": die zu lösende Aufgabe, t
 G Das {weinende|weinte|geweinte} Kind sucht seine Mutter. :: Happening now: infinitive plus -d.
 G Ich esse gern hart {gekochte|kochende|kochte} Eier. :: Finished: past participle.
 G Die {steigenden|gestiegen|steigende} Preise machen Sorgen. :: Plural after "die": -en.
-G Ein gut {bezahlter|bezahlte|bezahlender} Job ist selten. :: "Job" is masculine after "ein": -er. Passive meaning.
+G Ein gut {bezahlter|bezahlte|bezahlten} Job ist selten. :: "Job" is masculine after "ein": -er. Passive meaning.
 G Die {im Mai veröffentlichte|veröffentlichte im Mai|im Mai veröffentlichende} Studie ist umstritten. :: Details go before the participle.
 G Vorsicht vor dem {bellenden|gebellten|bellende} Hund! :: Active, dative: -en.
 G Das {1890 gebaute|gebaute 1890|1890 bauende} Haus steht leer. :: Passive and finished: gebaut.
 G Die {zu lösende|lösende zu|zu gelöste} Aufgabe ist schwer. :: "zu" plus present participle: still to be done.
-G Der {verletzte|verletzende|verletzt} Spieler musste gehen. :: Passive: he was injured.
+G Der {verletzte|verletzt|verletzten} Spieler musste gehen. :: Passive: he was injured. After "der" in the nominative, the ending is -e.
 G Wir suchen {passende|gepasste|passend} Schuhe. :: Present participle plus plural ending -e.

@@ -3,8 +3,8 @@ export const LEVELS: Level[] = ['A1','A2','B1','B2','C1','C2'];
 export type Skill = 'vocab'|'grammar'|'listening'|'reading'|'writing'|'speaking';
 export const SKILLS: Skill[] = ['vocab','grammar','listening','reading','writing','speaking'];
 export const SKILL_NAME: Record<Skill,string> = {vocab:'Vocabulary',grammar:'Grammar',listening:'Listening',reading:'Reading',writing:'Writing',speaking:'Speaking'};
-export interface Vocab { id:string; de:string; art?:string; pl?:string; en:string[]; unit:string; level:Level; ex?:{de:string;en:string} }
-export interface Sentence { id:string; de:string[]; en:string[]; note?:string; unit:string }
+export interface Vocab { id:string; de:string; art?:string; pl?:string; en:string[]; unit:string; level:Level; ex?:{de:string;en:string}; also?:string[]; near?:string[] }
+export interface Sentence { id:string; de:string[]; en:string[]; also?:string[]; note?:string; unit:string }
 export interface Combine { id:string; prompt:string; de:string[]; why:string; unit:string }
 export interface Line { who:string; de:string; en:string }
 export interface Choice { q:string; options:string[] } // first option is correct

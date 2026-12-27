@@ -1,10 +1,13 @@
 // Answer checking and mistake explanations.
-export interface Verdict { ok:boolean; grade:'exact'|'close'|'wrong'; notes:string[]; expected:string; diff?:{w:string;ok:boolean}[] }
+export interface Verdict { alt?:boolean; ok:boolean; grade:'exact'|'close'|'wrong'; notes:string[]; expected:string; diff?:{w:string;ok:boolean}[] }
 const CONTR:[RegExp,string][]=[[/\bcan't\b/g,'can not'],[/\bcannot\b/g,'can not'],[/\bwon't\b/g,'will not'],[/\bshan't\b/g,'shall not'],[/n't\b/g,' not'],[/\bi'm\b/g,'i am'],[/\blet's\b/g,'let us'],[/'re\b/g,' are'],[/'ve\b/g,' have'],[/'ll\b/g,' will'],[/\b(i|you|he|she|it|we|they)'d\b/g,'$1 would'],[/\b(he|she|it|that|there|what|who|where|how)'s\b/g,'$1 is'],[/'s\b/g,'s']];
 const SYN:[RegExp,string][]=[[/\bapartment\b/g,'flat'],[/\bmovies?\b/g,'film'],[/\bcinema\b/g,'film'],[/\bpackage\b/g,'parcel'],[/\bvacation\b/g,'holiday'],[/\belevator\b/g,'lift'],[/\bpants\b/g,'trousers'],[/\bmom\b/g,'mum'],[/\bneighbor/g,'neighbour'],[/\bcolor/g,'colour'],[/\bfavorite/g,'favourite'],[/\bnobody\b/g,'no one'],[/\beverybody\b/g,'everyone'],[/\bphone\b/g,'call'],[/\btelephone\b/g,'call'],[/\bbicycle\b/g,'bike'],[/\btv\b/g,'television'],[/\bkids\b/g,'children'],[/\btraveling\b/g,'travelling'],[/\bcanceled\b/g,'cancelled'],[/\brubbish\b|\btrash\b|\bgarbage\b/g,'waste'],[/\bo'clock\b/g,''],[/\bok\b/g,'okay']];
 export const stripPunct=(s:string)=>s.replace(/[„“”"»«]/g,'').replace(/[’‘`´]/g,"'").replace(/[.,!?;:…–—()]/g,' ').replace(/\s+/g,' ').trim();
 export function normEn(s:string){let x=stripPunct(s).toLowerCase();for(const[a,b]of CONTR)x=x.replace(a,b);for(const[a,b]of SYN)x=x.replace(a,b);return x.replace(/\s+/g,' ').trim()}
+/** Everyday variants of the same German words count as the same: gerne/gern, geht's/geht es, zuhause/zu Hause, zu dem/zum. */
+const DE_SAME:[RegExp,string][]=[[/\bgerne\b/g,'gern'],[/(\p{L})'s(?=\s|$)/gu,'$1 es'],[/\bzuhause\b/g,'zu hause'],[/\bnachhause\b/g,'nach hause'],[/\bzu dem\b/g,'zum'],[/\bzu der\b/g,'zur'],[/\bbei dem\b/g,'beim'],[/\bvon dem\b/g,'vom'],[/\bwieviel\b/g,'wie viel']];
 export const normDe=(s:string)=>stripPunct(s).toLowerCase();
+const same=(s:string)=>{let x=normDe(s);for(const[a,b]of DE_SAME)x=x.replace(a,b);return x};
 export const foldDe=(s:string)=>s.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
 const bare=(s:string)=>s.replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss');
 export function lev(a:string,b:string){const d=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[j]=Math.min(d[j],p+1);p=t}}return d[b.length]}
@@ -37,8 +40,12 @@ export function explainDe(given:string,want:string):string[]{
   ga.forEach((y,i)=>{if(!used.has(i)&&!wb.includes(y)&&out.length<4)out.push(`“${y}” is not needed.`)});
   return out.slice(0,3)}
 const diffOf=(got:string,want:string)=>{const a=normDe(got).split(' '),b=want.split(' ');const{w}=align(a,b.map(x=>normDe(x)));return b.map((x,i)=>({w:x,ok:w[i]||!normDe(x)}))};
-export function checkDe(given:string,answers:string[],opt:{word?:boolean;art?:string}={}):Verdict{
-  const g=normDe(given);let best=answers[0],score=1e9;
+export function checkDe(given:string,answers:string[],opt:{word?:boolean;art?:string;also?:string[]}={}):Verdict{
+  const first=checkOne(given,answers,opt);if(first.ok||!opt.also?.length)return first;
+  const alt=checkOne(given,opt.also,opt);if(alt.ok)return{ok:true,grade:'close',alt:true,notes:[...(alt.notes.length?[`Your version is right too, with one correction. ${alt.notes.join(' ')}`]:[`“${alt.expected}” is right too. Above is the version from the course.`])],expected:answers[0]};
+  return first}
+function checkOne(given:string,answers:string[],opt:{word?:boolean;art?:string}={}):Verdict{
+  const g=normDe(given);if(!opt.word)for(const a of answers)if(g!==normDe(a)&&g&&same(given)===same(a))return{ok:true,grade:'exact',notes:[],expected:a};let best=answers[0],score=1e9;
   for(const a of answers){const n=normDe(a);if(g===n){const notes:string[]=[];
       if(opt.word||given.trim().length>0){const gw=stripPunct(given).split(' '),aw=stripPunct(a).split(' ');const caps=aw.filter((w,i)=>i>0&&/^\p{Lu}/u.test(w)&&gw[i]&&!/^\p{Lu}/u.test(gw[i]));const first=opt.word&&/^\p{Lu}/u.test(aw[0])&&/^\p{Ll}/u.test(gw[0]);
         if(caps.length||first)notes.push(`German nouns start with a capital letter: ${(caps.length?caps:[aw[0]]).join(', ')}.`)}
@@ -56,4 +63,4 @@ export function checkEn(given:string,answers:string[],opt:{word?:boolean}={}):Ve
     const x=g.split(' '),y=n.split(' ');if(x.length===y.length){const s:string[]=[];let bad=false;x.forEach((w,i)=>{if(w===y[i])return;if(y[i].length>=5&&lev(w,y[i])===1)s.push(`Check the spelling: “${y[i]}”, not “${w}”.`);else bad=true});if(!bad&&s.length<=1)return{ok:true,grade:'close',notes:s,expected:a}}}
   let best=answers[0],sc=1e9;for(const a of answers){const d=lev(g,cl(a));if(d<sc){sc=d;best=a}}
   const a=g.split(' '),b=cl(best).split(' ');const{w}=align(a,b);const miss=b.filter((_,i)=>!w[i]);
-  return{ok:false,grade:'wrong',notes:[!g?'You left this one empty.':miss.length&&miss.length<=3?`Look again at: ${miss.join(', ')}.`:'The meaning is different.'],expected:best}}
+  return{ok:false,grade:'wrong',notes:[!g?'You left this one empty.':miss.length&&miss.length<=3?`Look again at: ${miss.join(', ')}.`:'This doesn’t match the translation here. Other wordings can be right too, so compare the two.'],expected:best}}

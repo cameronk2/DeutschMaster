@@ -57,7 +57,7 @@ G Setz dich {doch|denn|wohl}! :: A friendly push: doch.
 G Das ist {ja|denn|ruhig} unglaublich! :: Surprise in a statement: ja.
 G Man kann es nicht ändern, es ist {halt|denn|ruhig} so. :: Resignation: halt.
 G Keine Sorge, das wird {schon|denn|ruhig} klappen. :: Reassurance: schon.
-G Du kannst {ruhig|denn|halt} das Fenster öffnen, mich stört es nicht. :: Permission: ruhig.
+G Du kannst {ruhig|denn|sehr} das Fenster öffnen, mich stört es nicht. :: Permission: ruhig.
 G Hast du kein Auto? {Doch|Ja|Eben}, aber es ist kaputt. :: Contradicting a negative question: doch.
 G Kannst du mir {mal|ja|halt} helfen? :: Makes a request casual: mal.
 G Er ist nicht da. Er ist {wohl|denn|ruhig} krank. :: An assumption: wohl.

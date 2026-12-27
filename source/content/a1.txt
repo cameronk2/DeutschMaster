@@ -170,7 +170,7 @@ mis: Das ist mein Mutter. => Das ist meine Mutter. :: "Mutter" is feminine, so "
 mis: Die Mädchen ist sechs. => Das Mädchen ist sechs. :: Words ending in -chen are always neuter, even for a girl.
 mis: Das ist nicht ein Tisch. => Das ist kein Tisch. :: "not a" is one word in German: kein.
 exc: Some words change meaning with their gender: der See is a lake, die See is the sea.
-G {Die|Der|Das} Zeitung ist von heute. :: Nouns ending in -ung are always feminine.
+G {Die|Der|Das} Zeitung ist von heute. :: Nouns ending in -ung are almost always feminine.
 G {Das|Die|Der} Mädchen heißt Lea. :: Nouns ending in -chen are always neuter.
 G Das ist {eine|ein|einen} Lampe. :: "Lampe" is feminine: eine.
 G Das ist {ein|eine|einer} Buch. :: "Buch" is neuter: ein.

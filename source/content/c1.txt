@@ -98,7 +98,7 @@ B: Das mag sein, aber das beweist noch nichts. Er könnte etwas vergessen haben.
 A: Moment mal. Da kommt die Chefin, und rate mal, was sie unter dem Arm hat. = Hang on. Here comes the boss, and guess what she's got under her arm.
 Q What does A think of Mr Pohl's statement? | A doubts it | A believes it | A hasn't heard it
 Q What is the likely explanation? | The boss had the laptop | Mr Pohl stole it | The cleaner moved it
-R Das Gedächtnis als Erzähler ;; Zwei Geschwister erinnern sich an denselben Weihnachtsabend. Der Baum soll gebrannt haben, sagt die Schwester. Der Bruder will davon nichts mitbekommen haben, dabei hätte er direkt daneben gesessen. Wer von beiden irrt? Womöglich beide. Das Gedächtnis ist kein Archiv, aus dem man unveränderte Dokumente holt. Bei jedem Abruf wird die Erinnerung neu zusammengesetzt, und dabei mag sich manches einschleichen, was man später gehört oder auf Fotos gesehen hat. Besonders tückisch ist, dass sich falsche Erinnerungen genauso echt anfühlen wie richtige. Gewissheit ist folglich kein verlässliches Indiz für Wahrheit. Für Gerichte ist das ein gravierendes Problem, für Familien vielleicht eher ein Segen: So bleibt an jedem Weihnachtsabend etwas zu diskutieren.
+R Das Gedächtnis als Erzähler ;; Zwei Geschwister erinnern sich an denselben Weihnachtsabend. Der Baum soll gebrannt haben, sagt die Schwester. Der Bruder will davon nichts mitbekommen haben, dabei hat er direkt daneben gesessen. Wer von beiden irrt? Womöglich beide. Das Gedächtnis ist kein Archiv, aus dem man unveränderte Dokumente holt. Bei jedem Abruf wird die Erinnerung neu zusammengesetzt, und dabei mag sich manches einschleichen, was man später gehört oder auf Fotos gesehen hat. Besonders tückisch ist, dass sich falsche Erinnerungen genauso echt anfühlen wie richtige. Gewissheit ist folglich kein verlässliches Indiz für Wahrheit. Für Gerichte ist das ein gravierendes Problem, für Familien vielleicht eher ein Segen: So bleibt an jedem Weihnachtsabend etwas zu diskutieren.
 P What does the text say about memories? | They are rebuilt each time | They are stored unchanged | They are always false
 P What is the brother's attitude? | He says he noticed nothing | He confirms the fire | He blames his sister
 P What tone does the ending have? | Gently ironic | Angry | Alarmed
@@ -121,7 +121,7 @@ G Sie {will|soll|darf} mich nicht gesehen haben, sagt sie. Das glaube ich nicht.
 G Das {dürfte|darf|durfte} ungefähr stimmen. :: "is probably about right".
 G Er muss nach Hause gegangen {sein|haben|werden}. :: "gehen" takes "sein".
 G Sie {kann|soll|will} es nicht gewesen sein, denn sie war nachweislich im Urlaub. :: Ruled out by a fact: kann nicht.
-G Das {mag|will|darf} sein, aber es ändert nichts. :: A concession: "that may be".
+G Das {mag|will|möchte} sein, aber es ändert nichts. :: A concession: "that may be".
 G Der Täter soll einen Hut getragen {haben|sein|werden}. :: "tragen" takes "haben".
 G Es {könnte|konnte|kannte} später regnen. :: A possibility: könnte.
 G Er will den Film schon gesehen {haben|sein|hat}. :: Past infinitive with haben.
@@ -175,19 +175,19 @@ table: Effect|Example // neutral|Ich habe das nie gesagt. // object first|Das ha
 ex: Schön ist das nicht. = It's certainly not pretty.
 ex: Sollte es regnen, fällt das Fest aus. = Should it rain, the party is cancelled.
 ex: Den Wein bringt Paul mit. = Paul is bringing the wine.
-mis: Hätte ich Zeit, ich käme. => Hätte ich Zeit, käme ich. :: Even without "wenn", the first clause counts as position one, so the main verb follows.
+mis: Hätte ich Zeit, dann ich käme. => Hätte ich Zeit, dann käme ich. :: "dann" takes first place in the main clause, so the verb follows it directly.
 mis: Nie ich habe das gesagt. => Nie habe ich das gesagt. :: Only one element may stand in front of the verb.
 mis: Er kann nicht kochen, geschweige dann backen. => Er kann nicht kochen, geschweige denn backen. :: The fixed expression is "geschweige denn".
 exc: "es" as an object can't take first place: say "Das weiß ich nicht", not "Es weiß ich nicht".
 G {Sollte|Wenn|Falls} es regnen, bleiben wir hier. :: The verb comes first and replaces "wenn".
-G Hätte ich Geld, {würde ich|ich würde|ich hätte} reisen. :: The main verb follows the first clause directly.
+G Hätte ich Geld, dann {würde ich|ich würde|ich hätte} reisen. :: "dann" takes first place, so the verb comes next.
 G Er spricht kaum Englisch, geschweige {denn|dann|als} Chinesisch. :: geschweige denn.
 G Gelesen {habe ich|ich habe|bin ich} das Buch nie. :: Participle first, helper second.
 G {Was|Das|Dass} mich wundert, ist sein Schweigen. :: A cleft sentence with "was".
 G {Ausgerechnet|Geschweige|Andernfalls} mein Chef saß neben mir im Kino! :: "my boss, of all people".
 G {Dass|Das|Was} er lügt, weiß jeder. :: A dass clause in first place.
 G Ich komme, es sei {denn|dann|dass}, ich werde krank. :: Fixed: es sei denn.
-G {Wer|Wen|Was} zu spät kommt, muss warten. :: "whoever": wer.
+G {Wer|Wen|Wem} zu spät kommt, muss warten. :: "whoever": wer.
 G So klein der Raum {ist|sein|sind}, so gemütlich ist er. :: The so clause ends with its verb.
 
 U c1-4 | Making a case | Argumentieren | I can build an argument, concede a point and draw a conclusion. | argument

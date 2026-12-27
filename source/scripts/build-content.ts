@@ -61,6 +61,11 @@ const verbs:Verb[]=R('verbs').map(l=>{const [inf,er,past,part,aux,en]=l.split('|
 const tutor:TutorEntry[]=[];
 for(const l of R('tutor')){const k=l[0],v=l.slice(2);if(k==='q'){const [a,b]=v.split(' | ');tutor.push({keys:a.split(' '),title:b,answer:'',ex:[],topic:''})}else{const e=tutor.at(-1)!;if(k==='a')e.answer=v;else if(k==='e')e.ex=v?v.split(' ; ').map(s=>{const [de,en]=pair(s);return{de,en}}):[];else if(k==='t'){e.topic=v;if(!topics.some(t=>t.id===v))err('tutor topic '+v)}}}
 for(const l of R('readings-en')){const [id,...en]=l.split(' | ');const u=units.find(u=>u.id===id);if(!u){err('reading '+id);continue}const n=sentences(u.reading.text).length;if(n!==en.length)err(`reading ${id}: ${n} German, ${en.length} English sentences`);u.reading.en=en}
+// other correct answers, synonyms and words that must not appear as wrong options for each other
+{const S=new Map(units.flatMap(u=>u.sentences).map(s=>[s.de[0],s]));const V=units.flatMap(u=>u.vocab);const fullOf=(v:Vocab)=>v.art?`${v.art} ${v.de}`:v.de;
+ for(const l of R('alts')){if(l[0]==='#')continue;if(l[0]==='~'){const g=alts(l.slice(1));for(const a of g){const v=V.filter(v=>v.de===a);if(!v.length)err('alts group '+a);for(const x of v)x.near=[...new Set([...(x.near||[]),...g.filter(b=>b!==a)])]}continue}
+  const w=l[0]==='@';const [k,a]=cut(w?l.slice(1).trim():l,' => ');if(!a)err('alts '+l);if(w){const v=V.find(v=>fullOf(v)===k);if(!v)err('alts word '+k);else v.also=alts(a)}else{const s=S.get(k);if(!s)err('alts sentence '+k);else s.also=alts(a)}}
+ for(const v of V){const own=v.en.slice(0,2).map(e=>e.toLowerCase());const syn=V.filter(x=>x!==v&&!!x.art===!!v.art&&x.en.some(e=>own.includes(e.toLowerCase()))).map(fullOf);if(syn.length)v.also=[...new Set([...(v.also||[]),...syn])].filter(x=>x!==fullOf(v))}}
 for(const u of units)if(!u.reading.en)err('no reading translation '+u.id);
 if(errs.length){console.error(errs.join('\n'));process.exit(1)}
 fs.rmSync('public/content',{recursive:true,force:true});fs.mkdirSync('public/content',{recursive:true});fs.mkdirSync('src/generated',{recursive:true});

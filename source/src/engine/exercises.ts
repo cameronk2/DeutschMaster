@@ -2,7 +2,7 @@ import type { Unit, Vocab, Sentence, Topic, GapItem, Mistake, LessonKind, Skill,
 import { stripPunct } from './check';
 export type ExType='teach'|'mc'|'mcRev'|'typeWord'|'article'|'match'|'matchAudio'|'toEn'|'toDe'|'listenPick'|'dictation'|'gap'|'cloze'|'order'|'spot'|'fix'|'combine'|'comp'|'write'|'speak'|'repeat';
 export interface Ex { id:string; type:ExType; skill:Skill; ref?:string; topic?:string; unit:string; hard?:boolean;
-  prompt?:string; de?:string; en?:string; options?:string[]; answer?:string; answers?:string[]; art?:string; pairs?:[string,string][]; tokens?:string[]; before?:string; after?:string; why?:string; ex?:{de:string;en:string};
+  prompt?:string; de?:string; en?:string; options?:string[]; answer?:string; answers?:string[]; also?:string[]; art?:string; pairs?:[string,string][]; tokens?:string[]; before?:string; after?:string; why?:string; ex?:{de:string;en:string};
   text?:{title:string;body:string;en?:string[]}; lines?:Line[]; need?:string[][]; model?:string; bad?:number[]; vocab?:Vocab }
 export const shuffle=<T,>(a:T[],r=Math.random):T[]=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 export const pick=<T,>(a:T[],n:number)=>shuffle(a).slice(0,n);
@@ -10,21 +10,21 @@ export const full=(v:Vocab)=>v.art?`${v.art} ${v.de}`:v.de;
 const ptag=(v:Vocab)=>({ref:v.id,unit:v.unit,vocab:v});
 const kindOf=(v:Vocab)=>v.art?'n':/^to /.test(v.en[0])?'v':'o';
 const clean=(s:string)=>s.replace(/\s*\([^)]*\)\s*$/,'');
-function distract(v:Vocab,pool:Vocab[],f:(x:Vocab)=>string){const own=new Set(v.en.map(e=>e.toLowerCase()));const c=pool.filter(x=>x.id!==v.id&&!x.en.some(e=>own.has(e.toLowerCase()))&&f(x)!==f(v));const same=c.filter(x=>kindOf(x)===kindOf(v));const out=new Set<string>();for(const x of [...shuffle(same),...shuffle(c)]){out.add(f(x));if(out.size===3)break}return[...out]}
+function distract(v:Vocab,pool:Vocab[],f:(x:Vocab)=>string){const own=new Set(v.en.map(e=>e.toLowerCase()));const c=pool.filter(x=>x.id!==v.id&&!v.near?.includes(x.de)&&!v.also?.includes(full(x))&&!x.en.some(e=>own.has(e.toLowerCase()))&&f(x)!==f(v));const same=c.filter(x=>kindOf(x)===kindOf(v));const out=new Set<string>();for(const x of [...shuffle(same),...shuffle(c)]){out.add(f(x));if(out.size===3)break}return[...out]}
 export const X={
  teach:(v:Vocab):Ex=>({id:v.id+':teach',type:'teach',skill:'vocab',...ptag(v)}),
  mc:(v:Vocab,pool:Vocab[]):Ex=>({id:v.id+':mc',type:'mc',skill:'vocab',...ptag(v),de:full(v),answer:v.en[0],options:shuffle([v.en[0],...distract(v,pool,x=>x.en[0])]),ex:v.ex}),
  mcRev:(v:Vocab,pool:Vocab[]):Ex=>({id:v.id+':mcr',type:'mcRev',skill:'vocab',...ptag(v),en:v.en[0],answer:full(v),options:shuffle([full(v),...distract(v,pool,full)]),ex:v.ex}),
- typeWord:(v:Vocab):Ex=>({id:v.id+':type',type:'typeWord',skill:'vocab',hard:true,...ptag(v),en:v.en.slice(0,2).join(' / '),answers:[full(v)],art:v.art,ex:v.ex}),
+ typeWord:(v:Vocab):Ex=>({id:v.id+':type',type:'typeWord',skill:'vocab',hard:true,...ptag(v),en:v.en.slice(0,2).join(' / '),answers:[full(v)],also:v.also,art:v.art,ex:v.ex}),
  article:(v:Vocab):Ex=>({id:v.id+':art',type:'article',skill:'grammar',topic:'articles',...ptag(v),de:v.de,en:v.en[0],answer:v.art!,options:['der','die','das'],why:articleWhy(v),ex:v.ex}),
  match:(vs:Vocab[]):Ex=>({id:'match:'+vs.map(v=>v.id).join(','),type:'match',skill:'vocab',unit:vs[0].unit,pairs:vs.map(v=>[full(v),v.en[0]])}),
  matchAudio:(ss:string[],unit:string):Ex=>({id:'ma:'+unit+ss[0],type:'matchAudio',skill:'listening',unit,pairs:ss.map(s=>[s,s])}),
  toEn:(s:Sentence,topic?:string):Ex=>({id:s.id+':en',type:'toEn',skill:'reading',unit:s.unit,topic,de:s.de[0],answers:s.en,why:s.note}),
- toDe:(s:Sentence,topic?:string):Ex=>({id:s.id+':de',type:'toDe',skill:'writing',hard:true,unit:s.unit,topic,en:s.en[0],answers:s.de,why:s.note}),
+ toDe:(s:Sentence,topic?:string):Ex=>({id:s.id+':de',type:'toDe',skill:'writing',hard:true,unit:s.unit,topic,en:s.en[0],answers:s.de,also:s.also,why:s.note}),
  listenPick:(s:Sentence,pool:Sentence[]):Ex=>({id:s.id+':lp',type:'listenPick',skill:'listening',unit:s.unit,de:s.de[0],en:s.en[0],answer:s.de[0],options:shuffle([s.de[0],...shuffle(pool.filter(x=>x.id!==s.id)).sort((a,b)=>Math.abs(a.de[0].length-s.de[0].length)-Math.abs(b.de[0].length-s.de[0].length)).slice(0,2).map(x=>x.de[0])])}),
  dictation:(s:{id:string;de:string;en:string;unit:string}):Ex=>({id:s.id+':dict',type:'dictation',skill:'listening',hard:true,unit:s.unit,de:s.de,en:s.en,answers:[s.de]}),
  gap:(g:GapItem,t:Topic):Ex=>({id:g.id,type:'gap',skill:'grammar',ref:'t:'+t.id,topic:t.id,unit:t.unit,before:g.before,after:g.after,answer:g.options[0],options:shuffle(g.options),why:g.why}),
- order:(s:Sentence,topic?:string):Ex=>{const w=stripPunct(s.de[0]).split(' ');return{id:s.id+':ord',type:'order',skill:'grammar',unit:s.unit,topic,en:s.en[0],answers:s.de,tokens:shuffle(w),why:s.note}},
+ order:(s:Sentence,topic?:string):Ex=>{const w=stripPunct(s.de[0]).split(' ');return{id:s.id+':ord',type:'order',skill:'grammar',unit:s.unit,topic,en:s.en[0],answers:s.de,also:s.also,tokens:shuffle(w),why:s.note}},
  spot:(m:Mistake,t:Topic):Ex|null=>{const a=clean(m.wrong).split(' '),b=clean(m.right).split(' ');if(a.length!==b.length)return null;const bad=a.map((w,i)=>w!==b[i]?i:-1).filter(i=>i>=0);if(bad.length!==1)return null;return{id:m.id+':spot',type:'spot',skill:'grammar',ref:'t:'+t.id,topic:t.id,unit:t.unit,tokens:a,bad,answer:clean(m.right),why:m.why}},
  fix:(m:Mistake,t:Topic):Ex=>({id:m.id+':fix',type:'fix',skill:'grammar',hard:true,ref:'t:'+t.id,topic:t.id,unit:t.unit,de:m.wrong,answers:[clean(m.right)],why:m.why}),
  combine:(c:Unit['combine'][0],topic?:string):Ex=>({id:c.id,type:'combine',skill:'writing',hard:true,unit:c.unit,topic,prompt:c.prompt,answers:c.de,why:c.why}),

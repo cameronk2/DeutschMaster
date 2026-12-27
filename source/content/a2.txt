@@ -199,8 +199,8 @@ G Hier {darf|muss|will} man nicht parken. Es ist verboten. :: "not allowed" is "
 G Ich muss heute {arbeiten|arbeite|zu arbeiten}. :: After a modal, use the bare infinitive.
 G Wir {wollen|will|wollt} ein Haus kaufen. :: "wir" takes the -en form.
 G Morgen ist frei. Du {musst nicht|darfst nicht|kannst nicht} früh aufstehen. :: "don't have to" is "nicht müssen".
-G {Darf|Durfte|Darfst} ich hier sitzen? :: "ich darf" asks for permission.
-G Der Arzt sagt, ich {soll|will|darf} mehr schlafen. :: Someone else's advice is expressed with "sollen".
+G {Darf|Dürft|Darfst} ich hier sitzen? :: "ich darf" asks for permission.
+G Der Arzt sagt, ich {soll|sollst|sollt} mehr schlafen. :: Someone else's advice is expressed with "sollen". The ich form is "soll", with no ending.
 G Ihr {müsst|musst|müssen} leise sein. :: "ihr" with müssen: müsst.
 G Kannst du mir das Salz {geben|gibst|gegeben}? :: The second verb is an infinitive at the end.
 G Mein Sohn {will|wollt|willt} Pilot werden. :: "er will" has no -t.
@@ -260,9 +260,9 @@ ex: Ich lade dich ein. = I'm inviting you.
 ex: Er verkauft sein Auto. = He is selling his car.
 mis: Ich aufstehe um sieben. => Ich stehe um sieben auf. :: In a main clause the prefix separates and goes to the end.
 mis: Ich muss stehen früh auf. => Ich muss früh aufstehen. :: After a modal verb, the infinitive stays together at the end.
-mis: Ich steige ver. => Ich verstehe. :: "ver-" is not separable, so the verb never splits.
+mis: Ich stehe ver. => Ich verstehe. :: "ver-" is not separable, so the verb never splits.
 exc: Some prefixes can go either way with a change of meaning: umfahren can mean to knock over (separable) or to drive around (inseparable).
-G Der Zug fährt um neun {ab|an|auf}. :: abfahren means to depart. The prefix goes to the end.
+G Der Zug fährt um neun von Gleis drei {ab|an|auf}. :: abfahren means to depart. The prefix goes to the end.
 G Ich {rufe dich an|anrufe dich|rufe an dich}. :: The verb is second and the prefix goes last.
 G Kannst du das Fenster {aufmachen|machen auf|macht auf}? :: After a modal verb the infinitive stays in one piece.
 G Er {verkauft das Rad|kauft das Rad ver|kauft ver das Rad}. :: "ver-" never separates.
@@ -314,7 +314,7 @@ B: Nein, das Wasser war zu kalt. Wir sind stundenlang am Strand gewandert. Und d
 A: Ich habe die Steuererklärung gemacht. = I did my tax return.
 Q Why didn't B swim? | The water was too cold | It was raining | There was no time
 Q What did A do at the weekend? | A tax return | A trip to the sea | A long walk
-R Ein Ausflug mit Hindernissen ;; Am Sonntag haben meine Schwester und ich einen Ausflug in den Schwarzwald gemacht. Wir sind früh aufgestanden und mit dem Zug nach Triberg gefahren. Dort haben wir die Wasserfälle gesehen und sind drei Stunden gewandert. Mittags haben wir gemerkt, dass wir das Essen im Zug vergessen haben! Zum Glück hat uns eine Familie zwei Brötchen geschenkt. Auf dem Rückweg hat der Zug eine Stunde Verspätung gehabt. Wir sind erst um elf Uhr nach Hause gekommen, aber wir haben viel gelacht.
+R Ein Ausflug mit Hindernissen ;; Am Sonntag haben meine Schwester und ich einen Ausflug in den Schwarzwald gemacht. Wir sind früh aufgestanden und mit dem Zug nach Triberg gefahren. Dort haben wir die Wasserfälle gesehen und sind drei Stunden gewandert. Mittags haben wir gemerkt, dass wir das Essen im Zug vergessen hatten! Zum Glück hat uns eine Familie zwei Brötchen geschenkt. Auf dem Rückweg hat der Zug eine Stunde Verspätung gehabt. Wir sind erst um elf Uhr nach Hause gekommen, aber wir haben viel gelacht.
 P What did they forget? | Their food | Their tickets | Their jackets
 P Why did they get home late? | The train was delayed | They hiked for too long | They got lost
 P How did they get lunch? | A family gave them rolls | They bought rolls | They went to a restaurant
@@ -406,7 +406,7 @@ G {Als|Wenn|Wann} ich jung war, wohnte ich in Ulm. :: "als" for one period in th
 G Du {warst|war|wart} gestern sehr leise. :: "du" takes -st: warst.
 G Es {gab|gibt|gegeben} damals keine Handys. :: The simple past of "es gibt" is "es gab".
 G Er {ging|gehte|gang} langsam nach Hause. :: "gehen" is strong: ging.
-G Die Kinder {mussten|müssten|musste} früh schlafen. :: Plural, and no umlaut in the past.
+G Die Kinder {mussten|müssten|musste} gestern früh ins Bett. :: Plural, and no umlaut in the past.
 G Jedes Mal, {wenn|als|wann} es regnete, blieben wir zu Hause. :: Repeated events in the past take "wenn".
 G Sie {dachte|denkte|dankte} oft an ihn. :: "denken" is mixed: dachte.
 
@@ -469,8 +469,8 @@ mis: Er wäscht ihn. (himself) => Er wäscht sich. :: "ihn" would be a different
 mis: Ich wasche mich die Hände. => Ich wasche mir die Hände. :: "die Hände" is already the direct object, so the pronoun is dative.
 exc: Some verbs exist with and without "sich": "Ich ärgere mich" (I'm annoyed), "Ich ärgere dich" (I'm annoying you).
 G Ich freue {mich|mir|sich} auf dich. :: "ich" goes with "mich" in the accusative.
-G Er interessiert {sich|ihn|ihm} für Musik. :: er, sie and es take "sich".
-G Wir treffen {uns|sich|euch} um acht. :: "wir" goes with "uns".
+G Er interessiert {sich|ihm|er} für Musik. :: er, sie and es take "sich".
+G Wir treffen {uns|sich|mich} um acht. :: "wir" goes with "uns".
 G Putzt du {dir|dich|sich} die Zähne? :: "die Zähne" is the direct object, so the pronoun is dative: dir.
 G {Beeil dich|Beeil|Beeil sich}! Der Zug kommt. :: The du command of "sich beeilen" keeps "dich".
 G Setzen Sie {sich|Sie|Ihnen} bitte. :: The polite "Sie" takes "sich".
@@ -536,7 +536,7 @@ ex: Er ist so groß wie sein Vater. = He is as tall as his father.
 mis: Das Haus ist mehr klein. => Das Haus ist kleiner. :: Always add -er. "mehr" is not used to compare adjectives.
 mis: Er ist größer wie ich. => Er ist größer als ich. :: In standard German a difference takes "als". You will hear "wie" in some regions.
 mis: Der Kaffee hier ist guter. => Der Kaffee hier ist besser. :: "gut" is irregular: gut, besser, am besten.
-exc: teuer and dunkel lose an e: teurer, dunkler. Adjectives ending in -t, -d, -s, -ß or -z usually add -est: am heißesten.
+exc: teuer and dunkel lose an e: teurer, dunkler. Adjectives ending in -t, -d, -s, -ß or -z usually add -est: am heißesten. The exception is groß: am größten.
 G Mein Zimmer ist {kleiner|mehr klein|klein} als deins. :: Add -er for a comparison.
 G Anna ist {älter|alter|ältest} als Ben. :: "alt" adds an umlaut: älter.
 G Der Zug ist schneller {als|wie|dann} der Bus. :: Differences take "als".
@@ -679,11 +679,11 @@ mis: Ich weiß nicht, wenn er kommt. (whether) => Ich weiß nicht, ob er kommt. 
 exc: und, aber, oder, denn and sondern join main clauses and do not move the verb.
 G Ich komme nicht, weil ich krank {bin|ist|war ich}. :: The verb goes to the end and matches "ich".
 G Ich glaube, dass er {recht hat|hat recht|haben recht}. :: "dass" sends the verb to the end.
-G Weißt du, {ob|wenn|dass} sie kommt? :: A yes/no question becomes "ob".
+G Ich frage mich, {ob|dass|wenn} sie heute kommt. :: A yes/no question becomes "ob".
 G Wenn es regnet, {bleiben wir|wir bleiben|bleibt wir} zu Hause. :: The main clause starts with its verb.
-G Er arbeitet, {obwohl|weil|denn} er Fieber hat. :: A contrast: although.
+G Er arbeitet, {obwohl|aber|denn} er Fieber hat. :: "obwohl" (although) sends the verb to the end. "aber" and "denn" don't.
 G Ich frage ihn, wo er {wohnt|wohnen|wohnst}. :: The verb goes to the end and matches "er".
 G Sie ist müde, {denn|weil|dass} sie hat schlecht geschlafen. :: The verb is in second place, so it must be "denn".
 G Er sagt, dass er morgen {kommen kann|kann kommen|kommt können}. :: The modal verb goes last.
-G Ruf mich an, {bevor|nachdem|ob} du losfährst. :: The call comes first: before.
-G Ich spare Geld, {damit|dass|ob} wir reisen können. :: A purpose: so that.
+G Ruf mich an, {bevor|vor|ob} du losfährst. :: "before" with a verb is "bevor". "vor" needs a noun.
+G Ich spare Geld, {damit|um|ob} wir reisen können. :: A purpose with two different subjects: damit.
