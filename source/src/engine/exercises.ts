@@ -58,6 +58,9 @@ export function buildLesson(u:Unit,t:Topic,kind:LessonKind):Ex[]{
     case'writing':return[...interleave([...u.combine.map(c=>X.combine(c,T)),...pick(S,3).map(s=>X.toDe(s,T)),X.order(S[7],T)]),X.write(u)];
     case'review':return interleave(shuffle([...pick(u.vocab,4).map(v=>X.typeWord(v)),...pick(u.vocab.filter(v=>v.art),2).map(X.article),X.match(pick(u.vocab,5)),...t.gaps.slice(6).map(g=>X.gap(g,t)),...pick(S,2).map(s=>X.toDe(s,T)),X.dictation(sent(pick(S,1)[0])),X.speak(sent(pick(S,1)[0])),...u.combine.slice(-1).map(c=>X.combine(c,T))]));
   }}
+/** Every exercise this unit can currently produce, by id. */
+export function currentEx(u:Unit,t:Topic):Map<string,Ex>{const S=u.sentences,V=u.vocab;const L=[...S.map(sent),...u.dialogue.lines.map((l,i)=>sline(l,i,u))];
+  return new Map(some([...t.gaps.map(g=>X.gap(g,t)),...t.mistakes.flatMap(m=>[X.spot(m,t),X.fix(m,t)]),...S.flatMap(s=>[X.toEn(s,t.id),X.toDe(s,t.id),X.order(s,t.id),X.listenPick(s,S)]),...L.flatMap(l=>[X.dictation(l),X.speak(l),X.repeat(l)]),...u.combine.map(c=>X.combine(c,t.id)),...u.dialogue.qs.map((q,i)=>X.comp(q,i,u,'d')),...u.reading.qs.map((q,i)=>X.comp(q,i,u,'r')),...V.flatMap(v=>[X.typeWord(v),X.mc(v,V),X.mcRev(v,V),v.art?X.article(v):null,X.cloze(v,u)])]).map(x=>[x.id,x]))}
 export type PracticeMode='vocab'|'grammar'|'listening'|'translation'|'building'|'speaking'|'mixed';
 export function buildPractice(mode:PracticeMode,units:Unit[],topics:Topic[],n=12):Ex[]{
   const S=units.flatMap(u=>u.sentences),V=units.flatMap(u=>u.vocab),L=units.flatMap(u=>u.dialogue.lines.map((l,i)=>sline(l,i,u))).filter(l=>l.de.length<80);const T=(s:{unit:string})=>units.find(u=>u.id===s.unit)?.topic;

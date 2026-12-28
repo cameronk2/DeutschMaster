@@ -58,3 +58,5 @@ table.g{border-collapse:collapse;width:100%;font-size:.93rem}.g th,.g td{text-al
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* iOS paints the area below a short page in the page colour, so it takes the colour of the feedback panel */
 html:has(.pfoot.ok){background:var(--ok-bg)!important}html:has(.pfoot.no){background:var(--no-bg)!important}
+/* iOS lays out a home-screen page that is no taller than the screen one status bar short (WebKit 237961). One status bar of extra page height gives fixed layers the full screen. No control is moved. */
+@media(display-mode:standalone){html{min-height:calc(100% + env(safe-area-inset-top))}}

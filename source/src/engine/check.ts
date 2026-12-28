@@ -40,15 +40,21 @@ export function explainDe(given:string,want:string):string[]{
   ga.forEach((y,i)=>{if(!used.has(i)&&!wb.includes(y)&&out.length<4)out.push(`“${y}” is not needed.`)});
   return out.slice(0,3)}
 const diffOf=(got:string,want:string)=>{const a=normDe(got).split(' '),b=want.split(' ');const{w}=align(a,b.map(x=>normDe(x)));return b.map((x,i)=>({w:x,ok:w[i]||!normDe(x)}))};
-export function checkDe(given:string,answers:string[],opt:{word?:boolean;art?:string;also?:string[]}={}):Verdict{
+export function checkDe(given:string,answers:string[],opt:{word?:boolean;art?:string;also?:string[];written?:boolean}={}):Verdict{
   const first=checkOne(given,answers,opt);if(first.ok||!opt.also?.length)return first;
   const alt=checkOne(given,opt.also,opt);if(alt.ok)return{ok:true,grade:'close',alt:true,notes:[...(alt.notes.length?[`Your version is right too, with one correction. ${alt.notes.join(' ')}`]:[`“${alt.expected}” is right too. Above is the version from the course.`])],expected:answers[0]};
   return first}
-function checkOne(given:string,answers:string[],opt:{word?:boolean;art?:string}={}):Verdict{
+const SUB=new Set('weil dass wenn ob obwohl als bevor nachdem während bis damit falls sobald seit solange aber sondern denn'.split(' '));
+/** Commas that the course sentence has and the typed answer doesn’t. Never makes an answer wrong. */
+function commaNotes(given:string,a:string){const at=(s:string)=>{const out:string[][]=[];const p=s.replace(/[„“”"»«]/g,'').split(',').map(x=>stripPunct(x).split(' ').filter(Boolean));let n=0;for(let i=0;i<p.length-1;i++){n+=p[i].length;out.push([String(n),p[i].at(-1)||'',p[i+1][0]||''])}return out};
+  const have=new Set(at(given).map(x=>x[0]));const miss=at(a).filter(x=>!have.has(x[0])&&x[2].toLowerCase()!=='bitte');if(!miss.length)return[];
+  const s=miss.find(x=>SUB.has(x[2]));const q=miss.map(x=>`“${x[1]}, ${x[2]}”`).join(' and ');return[s?`In writing, German needs a comma before “${s[2]}”: ${q}.`:`In writing, there is a comma here: ${q}.`]}
+function checkOne(given:string,answers:string[],opt:{word?:boolean;art?:string;written?:boolean}={}):Verdict{
   const g=normDe(given);if(!opt.word)for(const a of answers)if(g!==normDe(a)&&g&&same(given)===same(a))return{ok:true,grade:'exact',notes:[],expected:a};let best=answers[0],score=1e9;
   for(const a of answers){const n=normDe(a);if(g===n){const notes:string[]=[];
       if(opt.word||given.trim().length>0){const gw=stripPunct(given).split(' '),aw=stripPunct(a).split(' ');const caps=aw.filter((w,i)=>i>0&&/^\p{Lu}/u.test(w)&&gw[i]&&!/^\p{Lu}/u.test(gw[i]));const first=opt.word&&/^\p{Lu}/u.test(aw[0])&&/^\p{Ll}/u.test(gw[0]);
         if(caps.length||first)notes.push(`German nouns start with a capital letter: ${(caps.length?caps:[aw[0]]).join(', ')}.`)}
+      if(opt.written)notes.push(...commaNotes(given,a));
       return{ok:true,grade:'exact',notes,expected:a}}
     const d=lev(g,n);if(d<score){score=d;best=a}}
   for(const a of answers){const n=normDe(a);if(foldDe(g)===foldDe(n))return{ok:true,grade:'close',notes:['This spelling is accepted, but the version with the umlaut or ß is the usual one.'],expected:a};

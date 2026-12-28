@@ -37,6 +37,8 @@ export function recordAnswer(r:Result){if(r.ex.type==='teach')return;const{ex}=r
   day(d=>{d.sec+=r.sec;if(r.first){d.total++;if(r.ok)d.ok++;const b=d.bySkill[ex.skill]||[0,0];d.bySkill[ex.skill]=[b[0]+(r.ok?1:0),b[1]+1]}if(r.ok&&ex.skill==='speaking')d.speak++;if(r.ok&&ex.skill==='listening')d.listen++});
   const m=new Map(s.mistakes);if(!r.ok&&!['match','matchAudio','write'].includes(ex.type)){const o=m.get(ex.id);const rec={id:ex.id,ex,n:(o?.n||0)+(r.first?1:0),t:Date.now()};m.set(ex.id,rec);set({mistakes:m});save('mistakes',rec)}else if(r.ok&&r.first&&m.has(ex.id)){m.delete(ex.id);set({mistakes:m});db.del('mistakes',ex.id).catch(()=>{})}}
 /** The learner's own translation was fine: correct the record. */
+/** Swap in current copies of saved exercises. */
+export const replaceMistakes=(m:Map<string,MistakeRec>)=>{set({mistakes:m});if(m.size)save('mistakes',...m.values())};
 export function overrideLast(r:Result){const m=new Map(s.mistakes);if(m.delete(r.ex.id)){set({mistakes:m});db.del('mistakes',r.ex.id).catch(()=>{})}if(!r.first)return;const a=[...s.attempts];const l=a.at(-1);if(l?.ex===r.ex.id&&!l.ok){a[a.length-1]={...l,ok:true};set({attempts:a});save('attempts',a.at(-1));day(d=>{d.ok++;const b=d.bySkill[r.ex.skill];if(b)d.bySkill[r.ex.skill]=[b[0]+1,b[1]]})}}
 /** Turns one session into spaced-repetition reviews: each word or topic counts once, and any miss counts as forgotten. */
 export function applySrs(rs:Result[]){const best=new Map<string,{o:Outcome;ex:Ex}>();for(const r of rs){const id=r.ex.ref;if(!id||r.ex.type==='teach')continue;const p=best.get(id);const o:Outcome=!r.ok?'again':r.grade==='close'?'hard':'good';if(!p||o==='again'||(o==='hard'&&p.o==='good'))best.set(id,{o,ex:r.ex})}
