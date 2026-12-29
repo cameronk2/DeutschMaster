@@ -1,4 +1,8 @@
 import topicsAll from '../src/generated/topics.json';
+import lexAll from '../src/generated/lexicon.json';
+import verbsAll from '../src/generated/verbs.json';
+import { setExplain } from '../src/engine/explain';
+setExplain(lexAll as any,verbsAll as any);
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
 import { checkDe, checkEn } from '../src/engine/check'; import { checkGerman } from '../src/engine/grammarCheck';
 import { newCard, review, due, queue, retention } from '../src/engine/srs'; import * as E from '../src/engine/exercises';
@@ -10,7 +14,7 @@ test('German answers',()=>{
   assert.equal(checkDe('Ich gebe den Mann das Geld',['Ich gebe dem Mann das Geld.']).ok,false);
   assert.match(checkDe('Ich gebe den Mann das Geld',['Ich gebe dem Mann das Geld.']).notes[0],/dem/);
   assert.equal(checkDe('Schluessel',['Schlüssel']).ok,true); assert.equal(checkDe('schon',['schön']).ok,false);
-  assert.match(checkDe('Heute ich gehe ins Kino',['Heute gehe ich ins Kino.']).notes[0],/order/);
+  assert.match(checkDe('Heute ich gehe ins Kino',['Heute gehe ich ins Kino.']).notes[0],/order/i);
   assert.equal(checkDe('Schlüssel',['der Schlüssel'],{word:true,art:'der'}).ok,false);
   assert.equal(checkDe('ein kleiner Haus',['ein kleines Haus']).ok,false); assert.equal(checkDe('',['ja']).ok,false);
   assert.equal(checkDe('die Wohnnung',['die Wohnung'],{word:true}).grade,'close');});
@@ -36,3 +40,11 @@ test('no wrong option shares a meaning with the right one',()=>{const V=units.fl
 
 test('missing commas are named but never make an answer wrong',()=>{const a=['Ich stehe früh auf, weil ich joggen will.'];const v=checkDe('ich stehe früh auf weil ich joggen will',a,{written:true});assert.equal(v.ok,true);assert.match(v.notes.join(),/comma before “weil”: “auf, weil”/);assert.deepEqual(checkDe('Ich stehe früh auf, weil ich joggen will',a,{written:true}).notes,[]);assert.deepEqual(checkDe('ich stehe früh auf weil ich joggen will',a).notes,[]);assert.deepEqual(checkDe('Ich möchte ein Wasser bitte',['Ich möchte ein Wasser, bitte.'],{written:true}).notes,[]);assert.match(checkDe('Wenn ich Zeit habe lerne ich Deutsch',['Wenn ich Zeit habe, lerne ich Deutsch.'],{written:true}).notes.join(),/“habe, lerne”/)});
 test('saved mistakes can be matched to the current exercises',()=>{for(const u of units){const t=(topicsAll as any[]).find(t=>t.id===u.topic)!;const m=E.currentEx(u,t);assert.equal(m.get(t.mistakes[0].id+':fix')!.de,t.mistakes[0].wrong);assert.equal(m.get(t.gaps[0].id)!.answer,t.gaps[0].options[0])}});
+
+test('wrong answers get specific, true explanations',()=>{const n=(a:string,b:string)=>checkDe(a,[b]);const has=(a:string,b:string,...r:RegExp[])=>{const v=n(a,b);assert.equal(v.ok,false,a);for(const x of r)assert.match(v.notes.join(' '),x,a)};
+  has('Gestern ich haben früh verstehen','Gestern bin ich früh aufgestanden.',/first place/,/“aufstehen” forms its past with “sein”/,/“verstehen” means “to understand”/);
+  has('Ich habe gestern geeinkauft','Ich habe gestern eingekauft.',/in the middle/);has('Ich habe gestern einkaufen','Ich habe gestern eingekauft.',/basic form/);
+  has('Am Samstag gehen wir in der Stadt','Am Samstag gehen wir in die Stadt.',/feminine/,/Wohin/);has('Wir freuen uns auf dem Urlaub','Wir freuen uns auf den Urlaub.',/sich freuen auf/);assert.doesNotMatch(n('Wir freuen uns auf dem Urlaub','Wir freuen uns auf den Urlaub.').notes.join(' '),/Wohin/);
+  has('Ich helfe meinen Nachbarn','Ich helfe meinem Nachbarn.',/“helfen” takes the dative/);has('Ich lerne Deutsch weil ich möchte in Berlin arbeiten','Ich lerne Deutsch, weil ich in Berlin arbeiten möchte.',/“weil” sends the verb to the end/);
+  has('Meiner Eltern wohnen in Leipzig','Meine Eltern wohnen in Leipzig.',/plural/)});
+test('every grammar question explains each wrong option and has a translation',()=>{let k=0;for(const t of topicsAll as any[]){assert.ok(t.tip);for(const g of t.gaps){assert.ok(g.mean,g.id);for(const o of g.options.slice(1)){assert.ok(g.no[o]?.length>15,g.id+o);k++}}for(const m of t.mistakes)assert.ok(m.mean)}assert.equal(k,760)});

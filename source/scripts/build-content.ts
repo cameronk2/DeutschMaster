@@ -61,6 +61,11 @@ const verbs:Verb[]=R('verbs').map(l=>{const [inf,er,past,part,aux,en]=l.split('|
 const tutor:TutorEntry[]=[];
 for(const l of R('tutor')){const k=l[0],v=l.slice(2);if(k==='q'){const [a,b]=v.split(' | ');tutor.push({keys:a.split(' '),title:b,answer:'',ex:[],topic:''})}else{const e=tutor.at(-1)!;if(k==='a')e.answer=v;else if(k==='e')e.ex=v?v.split(' ; ').map(s=>{const [de,en]=pair(s);return{de,en}}):[];else if(k==='t'){e.topic=v;if(!topics.some(t=>t.id===v))err('tutor topic '+v)}}}
 for(const l of R('readings-en')){const [id,...en]=l.split(' | ');const u=units.find(u=>u.id===id);if(!u){err('reading '+id);continue}const n=sentences(u.reading.text).length;if(n!==en.length)err(`reading ${id}: ${n} German, ${en.length} English sentences`);u.reading.en=en}
+// hand-written explanations: the meaning of every question and why each wrong option is wrong
+{const G=new Map<string,any>(),M=new Map<string,any>(),X=new Map<string,any>(),T=new Map<string,any>();for(const t of topics){T.set(t.id,t);for(const g of t.gaps)G.set(`${g.before}{${g.options.join('|')}}${g.after}`,g);for(const m of t.mistakes)M.set(m.wrong,m)}for(const u of units)for(const c of u.combine)X.set(c.prompt,c);
+ for(const l of R('explain')){if(l[0]==='#')continue;const [k,v]=cut(l.slice(2),' => ');const o=({'!':T,g:G,m:M,x:X} as any)[l[0]]?.get(k);if(!o||!v){err('explain '+l);continue}
+  if(l[0]==='!')o.tip=v;else if(l[0]==='g'){const p=v.split(' | ');if(p.length!==o.options.length)err('explain parts '+l);o.mean=p[0];o.no=Object.fromEntries(o.options.slice(1).map((w:string,i:number)=>[w,p[i+1]]))}else o.mean=v}
+ for(const t of topics){if(!t.tip)err('no tip '+t.id);for(const x of [...t.gaps,...t.mistakes])if(!x.mean)err('no explanation '+x.id)}for(const c of X.values())if(!c.mean)err('no explanation '+c.id)}
 // other correct answers, synonyms and words that must not appear as wrong options for each other
 {const S=new Map(units.flatMap(u=>u.sentences).map(s=>[s.de[0],s]));const V=units.flatMap(u=>u.vocab);const fullOf=(v:Vocab)=>v.art?`${v.art} ${v.de}`:v.de;
  for(const l of R('alts')){if(l[0]==='#')continue;if(l[0]==='~'){const g=alts(l.slice(1));for(const a of g){const v=V.filter(v=>v.de===a);if(!v.length)err('alts group '+a);for(const x of v)x.near=[...new Set([...(x.near||[]),...g.filter(b=>b!==a)])]}continue}

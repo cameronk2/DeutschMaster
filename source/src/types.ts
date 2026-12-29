@@ -6,12 +6,12 @@ export const SKILL_NAME: Record<Skill,string> = {vocab:'Vocabulary',grammar:'Gra
 export interface Vocab { id:string; de:string; art?:string; pl?:string; en:string[]; unit:string; level:Level; ex?:{de:string;en:string}; also?:string[]; near?:string[] }
 declare global{const __BUILT__:string}
 export interface Sentence { id:string; de:string[]; en:string[]; also?:string[]; note?:string; unit:string }
-export interface Combine { id:string; prompt:string; de:string[]; why:string; unit:string }
+export interface Combine { id:string; prompt:string; de:string[]; why:string; unit:string ; mean?:string }
 export interface Line { who:string; de:string; en:string }
 export interface Choice { q:string; options:string[] } // first option is correct
-export interface GapItem { id:string; before:string; after:string; options:string[]; why:string }
-export interface Mistake { id:string; wrong:string; right:string; why:string }
-export interface Topic { id:string; title:string; area:string; level:Level; unit:string; what:string; when:string; how:string; table:string[][]; ex:{de:string;en:string}[]; mistakes:Mistake[]; exc?:string; gaps:GapItem[] }
+export interface GapItem { id:string; before:string; after:string; options:string[]; why:string; mean:string; no:Record<string,string> }
+export interface Mistake { id:string; wrong:string; right:string; why:string; mean:string }
+export interface Topic { id:string; title:string; area:string; level:Level; unit:string; what:string; when:string; how:string; table:string[][]; ex:{de:string;en:string}[]; mistakes:Mistake[]; exc?:string; tip:string; gaps:GapItem[] }
 export interface UnitMeta { id:string; level:Level; title:string; de:string; can:string; topic:string; words:number }
 export interface Unit extends UnitMeta { vocab:Vocab[]; sentences:Sentence[]; combine:Combine[]; dialogue:{title:string; lines:Line[]; qs:Choice[]}; reading:{title:string; text:string; en?:string[]; qs:Choice[]}; writing:{prompt:string; need:string[][]; model:string} }
 export interface Turn { easy:{de:string;en:string}; hard:{de:string;en:string}; hint:string; samples:{de:string;en:string}[]; keys:string[]; react:{keys:string[];de:string;en:string}[] }

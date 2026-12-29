@@ -1,5 +1,8 @@
-import { useEffect, useMemo, useRef, useState } from 'react';import lexJ from '../generated/lexicon.json';import { find, tokens, type Lex, type Found } from '../engine/lookup';import { sentences } from '../engine/split';import { Icon, Say, Art } from './kit';import { setKnownWords } from '../engine/check';import { haptic } from '../engine/speech';import * as S from '../store';
-const lex=lexJ as unknown as Lex;setKnownWords(w=>w in lex.w);
+import { useEffect, useMemo, useRef, useState } from 'react';import lexJ from '../generated/lexicon.json';import { find, tokens, type Lex, type Found } from '../engine/lookup';import { sentences } from '../engine/split';import { Icon, Say, Art } from './kit';import { setKnownWords } from '../engine/check';import { setExplain } from '../engine/explain';import { VERBS } from '../content';import { haptic } from '../engine/speech';import * as S from '../store';
+const lex=lexJ as unknown as Lex;setKnownWords(w=>w in lex.w);setExplain(lex,VERBS);
+const short=(s:string)=>s.split(';')[0].split(', ').slice(0,2).join(', ');
+/** Every word of a sentence with its meaning, fixed expressions kept together. */
+export function WordList({t}:{t:string}){const n=tokens(t).filter(x=>x.word);const seen=new Set<string>();const rows:[string,string][]=[];n.forEach((w,i)=>{const f=find(lex,t,i);if(!f)return;const h=f.hits[0];const k=f.phrase?f.phrase.text:w.t;const e=f.phrase?f.phrase.en:h?.en;if(!e||seen.has(k))return;seen.add(k);rows.push([f.phrase?k:h&&h.lemma.toLowerCase()!==w.t.toLowerCase()&&!/^(der|die|das) \1/.test(h.lemma)&&h.lemma!=='der, die, das'?`${w.t} (${h.lemma})`:w.t,short(e)])});return<dl className="wl">{rows.map(([a,b])=><div key={a}><dt lang="de">{a}</dt><dd>{b}</dd></div>)}</dl>}
 interface Pick{key:string;text:string;n:number;en?:string;f:Found}
 let cur:Pick|null=null;const subs=new Set<()=>void>();const setP=(p:Pick|null)=>{cur=p;subs.forEach(f=>f())};const usePick=()=>{const[,f]=useState(0);useEffect(()=>{const g=()=>f(x=>x+1);subs.add(g);return()=>{subs.delete(g)}},[]);return cur};
 export const closeWord=()=>{if(cur)setP(null)};

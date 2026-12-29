@@ -1,5 +1,6 @@
 // Answer checking and mistake explanations.
-export interface Verdict { alt?:boolean; ok:boolean; grade:'exact'|'close'|'wrong'; notes:string[]; expected:string; diff?:{w:string;ok:boolean}[] }
+import { explain } from './explain';
+export interface Verdict { rule?:string; alt?:boolean; ok:boolean; grade:'exact'|'close'|'wrong'; notes:string[]; expected:string; diff?:{w:string;ok:boolean}[] }
 const CONTR:[RegExp,string][]=[[/\bcan't\b/g,'can not'],[/\bcannot\b/g,'can not'],[/\bwon't\b/g,'will not'],[/\bshan't\b/g,'shall not'],[/n't\b/g,' not'],[/\bi'm\b/g,'i am'],[/\blet's\b/g,'let us'],[/'re\b/g,' are'],[/'ve\b/g,' have'],[/'ll\b/g,' will'],[/\b(i|you|he|she|it|we|they)'d\b/g,'$1 would'],[/\b(he|she|it|that|there|what|who|where|how)'s\b/g,'$1 is'],[/'s\b/g,'s']];
 const SYN:[RegExp,string][]=[[/\bapartment\b/g,'flat'],[/\bmovies?\b/g,'film'],[/\bcinema\b/g,'film'],[/\bpackage\b/g,'parcel'],[/\bvacation\b/g,'holiday'],[/\belevator\b/g,'lift'],[/\bpants\b/g,'trousers'],[/\bmom\b/g,'mum'],[/\bneighbor/g,'neighbour'],[/\bcolor/g,'colour'],[/\bfavorite/g,'favourite'],[/\bnobody\b/g,'no one'],[/\beverybody\b/g,'everyone'],[/\bphone\b/g,'call'],[/\btelephone\b/g,'call'],[/\bbicycle\b/g,'bike'],[/\btv\b/g,'television'],[/\bkids\b/g,'children'],[/\btraveling\b/g,'travelling'],[/\bcanceled\b/g,'cancelled'],[/\brubbish\b|\btrash\b|\bgarbage\b/g,'waste'],[/\bo'clock\b/g,''],[/\bok\b/g,'okay']];
 export const stripPunct=(s:string)=>s.replace(/[„“”"»«]/g,'').replace(/[’‘`´]/g,"'").replace(/[.,!?;:…–—()]/g,' ').replace(/\s+/g,' ').trim();
@@ -17,28 +18,12 @@ export const setKnownWords=(f:(w:string)=>boolean)=>{known=f};
 const spell=(got:string,right:string)=>bare(got)===bare(right)?`Watch the umlaut or ß: “${right}”, not “${got}”.`:`Check the spelling: “${right}”, not “${got}”.`;
 /** A slip of the finger, not a wrong form: same ending, long word, one letter out. */
 const slip=(a:string,b:string)=>a!==b&&!known(a)&&b.length>=5&&lev(a,b)===1&&a.slice(-2)===b.slice(-2)&&a[0]===b[0];
-const ARTS=new Set('der die das den dem des ein eine einen einem einer eines kein keine keinen keinem keiner keines mein meine meinen meinem meiner meines dein deine deinen deinem deiner sein seine seinen seinem seiner ihr ihre ihren ihrem ihrer unser unsere unseren unserem unserer'.split(' '));
-const PRON=new Set('ich du er sie es wir ihr mich dich ihn uns euch mir dir ihm ihnen sich'.split(' '));
 export function align(got:string[],want:string[]){ // LCS alignment
   const n=got.length,m=want.length,t=Array.from({length:n+1},()=>new Array(m+1).fill(0));
   for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)t[i][j]=got[i]===want[j]?t[i+1][j+1]+1:Math.max(t[i+1][j],t[i][j+1]);
   const g=new Array(n).fill(false),w=new Array(m).fill(false);let i=0,j=0;while(i<n&&j<m){if(got[i]===want[j]){g[i]=w[j]=true;i++;j++}else if(t[i+1][j]>=t[i][j+1])i++;else j++}
   return{g,w,len:t[0][0]}}
-export function explainDe(given:string,want:string):string[]{
-  const a=normDe(given).split(' ').filter(Boolean),b=normDe(want).split(' ');const out:string[]=[];
-  if(!a.length)return['You left this one empty.'];
-  if([...a].sort().join(' ')===[...b].sort().join(' '))return['All the words are right, but the order is not. Check where the verb stands.'];
-  const{g,w}=align(a,b);const ga=a.filter((_,i)=>!g[i]),wb=b.filter((_,i)=>!w[i]);const used=new Set<number>();
-  for(const x of wb){let k=ga.findIndex((y,i)=>!used.has(i)&&ARTS.has(x)&&ARTS.has(y));
-    if(k>=0){used.add(k);out.push(`You wrote “${ga[k]}”, but this needs “${x}”. The form depends on gender and case.`);continue}
-    k=ga.findIndex((y,i)=>!used.has(i)&&PRON.has(x)&&PRON.has(y));
-    if(k>=0){used.add(k);out.push(`The pronoun should be “${x}”, not “${ga[k]}”.`);continue}
-    k=ga.findIndex((y,i)=>!used.has(i)&&x.length>3&&y.slice(0,3)===x.slice(0,3));
-    if(k>=0){used.add(k);const y=ga[k];if(bare(y)===bare(x))out.push(`Watch the umlaut or ß: “${x}”, not “${y}”.`);else if(lev(y,x)<=3&&y.slice(0,-3)===x.slice(0,-3))out.push(`Check the ending: “${x}”, not “${y}”.`);else out.push(`“${y}” should be “${x}”.`);continue}
-    if(b.includes(x)&&a.includes(x)){out.push(`“${x}” is in the wrong place.`);continue}
-    k=ga.findIndex((_,i)=>!used.has(i));if(k>=0&&wb.length===ga.length){used.add(k);out.push(`Use “${x}” here instead of “${ga[k]}”.`)}else out.push(`“${x}” is missing.`)}
-  ga.forEach((y,i)=>{if(!used.has(i)&&!wb.includes(y)&&out.length<4)out.push(`“${y}” is not needed.`)});
-  return out.slice(0,3)}
+export function explainDe(given:string,want:string){const a=normDe(given).split(' ').filter(Boolean),W=stripPunct(want).split(' ');if(!a.length)return{notes:['You left this one empty.']};const r=explain(a,W.map(x=>x.toLowerCase()),W,align,stripPunct(given).split(' ').filter(Boolean));return r.notes.length?r:{...r,notes:['Compare your answer with the correct one word by word.']}}
 const diffOf=(got:string,want:string)=>{const a=normDe(got).split(' '),b=want.split(' ');const{w}=align(a,b.map(x=>normDe(x)));return b.map((x,i)=>({w:x,ok:w[i]||!normDe(x)}))};
 export function checkDe(given:string,answers:string[],opt:{word?:boolean;art?:string;also?:string[];written?:boolean}={}):Verdict{
   const first=checkOne(given,answers,opt);if(first.ok||!opt.also?.length)return first;
@@ -60,7 +45,7 @@ function checkOne(given:string,answers:string[],opt:{word?:boolean;art?:string;w
   for(const a of answers){const n=normDe(a);if(foldDe(g)===foldDe(n))return{ok:true,grade:'close',notes:['This spelling is accepted, but the version with the umlaut or ß is the usual one.'],expected:a};
     const x=g.split(' '),y=n.split(' ');if(x.length===y.length){let bad=false;const sl:string[]=[];const orig=stripPunct(a).split(' ');x.forEach((w,i)=>{if(w===y[i]||foldDe(w)===foldDe(y[i]))return;if(slip(w,y[i]))sl.push(spell(stripPunct(given).split(' ')[i]||w,orig[i]||y[i]));else bad=true});if(!bad&&sl.length<=1)return{ok:true,grade:'close',notes:sl,expected:a,diff:diffOf(given,a)}}}
   if(opt.art&&normDe(given)===normDe(answers[0]).replace(/^(der|die|das) /,''))return{ok:false,grade:'wrong',notes:[`The word is right, but learn it with its article: “${opt.art}”.`],expected:answers[0]};
-  return{ok:false,grade:'wrong',notes:explainDe(given,best),expected:best,diff:diffOf(given,best)}}
+  const x=explainDe(given,best);return{ok:false,grade:'wrong',notes:x.notes,rule:x.rule,expected:best,diff:diffOf(given,best)}}
 export function checkEn(given:string,answers:string[],opt:{word?:boolean}={}):Verdict{
   const cl=(s:string)=>{let x=normEn(s);if(opt.word)x=x.replace(/^(to|the|a|an) /,'');return x};const g=cl(given);
   const loose=(s:string)=>s.replace(/\b(the|a|an|that)\b/g,'').replace(/\s+/g,' ').trim();
